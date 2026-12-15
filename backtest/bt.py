@@ -36,7 +36,7 @@ DEFAULT = dict(sma_fast=50, sma_slow=200, use_slope=True, slope_look=20, rsi_len
                use_rule4=True, rsi_exit_on=False, rsi_exit=75.0, atr_len=14, atr_mult=2.0, rr=3.0,
                exit_below_slow=True, max_bars=60, risk_pct=1.0, max_pos_pct=100.0,
                commission=0.0005, slippage=0.02, capital=10000.0,
-               start="2010-01-01", end=None, random_entry_prob=None, seed=0)
+               start="2010-01-01", end=None, random_entry_prob=None, seed=0, allowed=None, slip_pct=None)
 
 def run(df, **kw):
     p = {**DEFAULT, **kw}
@@ -48,21 +48,23 @@ def run(df, **kw):
     idx = df.index
     start = pd.Timestamp(p["start"]); end = pd.Timestamp(p["end"]) if p["end"] else idx[-1]
     inwin = (idx >= start) & (idx <= end)
+    sigok = inwin if p["allowed"] is None else (inwin & np.asarray(p["allowed"]))
     rng = np.random.default_rng(p["seed"])
     n = len(df); cash = p["capital"]; qty = 0.0
     equity = np.full(n, np.nan); trades = []
     pending_entry = None; pending_close = None; pos = None
-    sl_cost = p["slippage"]; com = p["commission"]
+    com = p["commission"]
+    slipf = (lambda px: px * p["slip_pct"]) if p["slip_pct"] is not None else (lambda px: p["slippage"])
     for t in range(n):
         # 1) ordini in sospeso eseguiti all'apertura della barra t
         if pending_close is not None and pos is not None:
-            px = o[t] - sl_cost
+            px = o[t] - slipf(o[t])
             cash += qty * px * (1 - com)
             pos.update(exit_date=idx[t], exit_px=px, reason=pending_close, exit_i=t); trades.append(pos)
             pos = None; qty = 0.0; pending_close = None
         if pending_entry is not None:
             q, stop, tgt, sig_i = pending_entry; pending_entry = None
-            px = o[t] + sl_cost
+            px = o[t] + slipf(o[t])
             cost = q * px * (1 + com)
             if cost > cash:  # gap: riduci la quantità per non usare leva
                 q = math.floor(cash / (px * (1 + com))); cost = q * px * (1 + com)
@@ -81,7 +83,7 @@ def run(df, **kw):
             elif h[t] >= pos["tgt"]:
                 exit_px, reason = pos["tgt"], "Target"
             if exit_px is not None:
-                px = exit_px - sl_cost if "Stop" in reason else exit_px
+                px = exit_px - slipf(exit_px) if "Stop" in reason else exit_px
                 cash += qty * px * (1 - com)
                 pos.update(exit_date=idx[t], exit_px=px, reason=reason, exit_i=t); trades.append(pos)
                 pos = None; qty = 0.0
@@ -94,7 +96,7 @@ def run(df, **kw):
                 pending_close = "RSI alto"
             elif p["max_bars"] > 0 and (t - pos["entry_i"]) >= p["max_bars"]:
                 pending_close = "Tempo"
-        elif pending_entry is None and inwin[t] and t > 0 and not np.isnan(ss[t]) and not np.isnan(atr[t]):
+        elif pending_entry is None and sigok[t] and t > 0 and not np.isnan(ss[t]) and not np.isnan(atr[t]):
             if p["random_entry_prob"] is not None:
                 sig = rng.random() < p["random_entry_prob"]
             else:

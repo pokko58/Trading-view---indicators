@@ -1,0 +1,86 @@
+{
+ "strat20": {
+  "cagr_mean": 0.0785,
+  "cagr_min": 0.0453,
+  "cagr_max": 0.1023,
+  "sharpe_mean": 0.5765,
+  "mdd_mean": -0.2809,
+  "ret_per_trade": 0.0082,
+  "n": 1948.85
+ },
+ "null20": {
+  "cagr_mean": 0.0813,
+  "cagr_min": 0.037,
+  "cagr_max": 0.1124,
+  "sharpe_mean": 0.5928,
+  "mdd_mean": -0.3006,
+  "ret_per_trade": 0.0055,
+  "n": 3017.2
+ },
+ "share_null_cagr_above_strat_mean": 0.5,
+ "mc": {
+  "1000": {
+   "p_loss": 0.003,
+   "p_double": 0.957,
+   "p_halve": 0.0,
+   "p_beat_spy": 0.072,
+   "median_final": 5.4388,
+   "p5_final": 2.0621,
+   "median_mdd": -0.2774,
+   "p5_mdd": -0.4352
+  },
+  "5000": {
+   "p_loss": 0.002,
+   "p_double": 0.9614,
+   "p_halve": 0.0002,
+   "p_beat_spy": 0.0656,
+   "median_final": 5.3539,
+   "p5_final": 2.1405,
+   "median_mdd": -0.2752,
+   "p5_mdd": -0.4433
+  },
+  "10000": {
+   "p_loss": 0.0024,
+   "p_double": 0.9552,
+   "p_halve": 0.0003,
+   "p_beat_spy": 0.0714,
+   "median_final": 5.4402,
+   "p5_final": 2.0624,
+   "median_mdd": -0.2752,
+   "p5_mdd": -0.4446
+  }
+ },
+ "grid": {
+  "cagr_min": 0.0304,
+  "cagr_max": 0.0967,
+  "cagr_median": 0.0728,
+  "share_cagr_gt_spy": 0.0,
+  "sharpe_min": 0.2996,
+  "sharpe_max": 0.6999,
+  "share_sharpe_gt_spy": 0.0,
+  "by_rsi": {
+   "35": 0.0572,
+   "40": 0.078,
+   "45": 0.081
+  },
+  "by_atr": {
+   "1.5": 0.0718,
+   "2.0": 0.0695,
+   "3.0": 0.0888
+  },
+  "by_rr": {
+   "2.0": 0.0718,
+   "3.0": 0.078,
+   "4.0": 0.0754
+  },
+  "best": {
+   "rsi": 45.0,
+   "atr": 3.0,
+   "rr": 3.0,
+   "cagr": 0.0967,
+   "sharpe": 0.6999,
+   "mdd": -0.2841,
+   "avgR": 0.2282
+  }
+ }
+}
