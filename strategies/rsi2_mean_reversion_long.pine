@@ -1,0 +1,78 @@
+//@version=6
+// =============================================================================
+// RSI(2) Mean Reversion — SOLO LONG
+// -----------------------------------------------------------------------------
+// Idea: in un titolo in trend rialzista, compra gli ipervenduti estremi di
+// breve periodo e rivendi al primo rimbalzo (tenuta media ~5 giorni).
+//
+// INGRESSO (a chiusura di barra, eseguito all'apertura successiva):
+//   R1  Trend:        close > SMA(200)            (0 = filtro disattivato)
+//   R2  Ipervenduto:  RSI(2) < 10
+// USCITA (a chiusura di barra, eseguita all'apertura successiva):
+//   Modalità "SMA":    close > SMA(5)             (default)
+//   Modalità "RSI":    RSI(2) > 70
+//   Modalità "Giorni": dopo N barre
+//   Sempre:            uscita a tempo dopo 10 barre
+//   Opzionale:         stop di emergenza % sotto il prezzo medio di carico
+//
+// Backtest Python (Disney e S&P 500 2010-2026): il vantaggio lordo esiste
+// ma è piccolo (~0,15-0,30% per trade) e i costi lo annullano facilmente.
+// =============================================================================
+strategy("RSI(2) Mean Reversion - Long Only", shorttitle = "RSI2 MR Long", overlay = true,
+     initial_capital = 10000,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 100,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     slippage = 2, pyramiding = 0, margin_long = 100, margin_short = 100)
+
+// ---------------------------------------------------------------- INPUT -----
+grpE = "Ingresso"
+trendLen = input.int(200, "SMA di trend (0 = nessun filtro)", minval = 0, group = grpE)
+rsiLen   = input.int(2, "Periodo RSI", minval = 2, group = grpE)
+rsiEntry = input.float(10.0, "Compra se RSI sotto", minval = 1, maxval = 50, step = 1, group = grpE)
+
+grpX = "Uscita"
+exitMode = input.string("SMA", "Modalità di uscita", options = ["SMA", "RSI", "Giorni"], group = grpX)
+exitSma  = input.int(5, "SMA di uscita", minval = 2, group = grpX)
+exitRsi  = input.float(70.0, "Esci se RSI sopra", minval = 30, maxval = 99, group = grpX)
+holdDays = input.int(5, "Barre di tenuta (modalità Giorni)", minval = 1, group = grpX)
+maxBars  = input.int(10, "Uscita a tempo dopo N barre (0 = off)", minval = 0, group = grpX)
+stopPct  = input.float(0.0, "Stop di emergenza % (0 = off)", minval = 0, maxval = 50, step = 0.5, group = grpX)
+
+grpD = "Periodo di backtest"
+startTime = input.time(timestamp("01 Jan 2010 00:00 +0000"), "Dal", group = grpD)
+endTime   = input.time(timestamp("31 Dec 2099 00:00 +0000"), "Al", group = grpD)
+
+// ---------------------------------------------------------------- DATI ------
+smaRaw   = ta.sma(close, math.max(trendLen, 1))
+trendSma = trendLen > 0 ? smaRaw : na
+exitMa   = ta.sma(close, exitSma)
+rsi      = ta.rsi(close, rsiLen)
+inWindow = time >= startTime and time <= endTime
+
+// ---------------------------------------------------------------- REGOLE ----
+trendOk    = trendLen == 0 or (not na(trendSma) and close > trendSma)
+longSignal = inWindow and strategy.position_size == 0 and trendOk and rsi < rsiEntry
+
+if longSignal
+    strategy.entry("Long", strategy.long)
+
+inTrade     = strategy.position_size > 0
+barsInTrade = inTrade ? bar_index - strategy.opentrades.entry_bar_index(0) : 0
+
+if inTrade and stopPct > 0
+    strategy.exit("Stop", from_entry = "Long", stop = strategy.position_avg_price * (1 - stopPct / 100))
+
+if inTrade
+    if exitMode == "SMA" and close > exitMa
+        strategy.close("Long", comment = "Close > SMA")
+    else if exitMode == "RSI" and rsi > exitRsi
+        strategy.close("Long", comment = "RSI alto")
+    else if exitMode == "Giorni" and barsInTrade + 1 >= holdDays
+        strategy.close("Long", comment = "Giorni")
+    else if maxBars > 0 and barsInTrade + 1 >= maxBars
+        strategy.close("Long", comment = "Tempo")
+
+// ---------------------------------------------------------------- GRAFICO ---
+plot(trendSma, "SMA trend", color.new(color.blue, 0), 2)
+plot(exitMa, "SMA uscita", color.new(color.orange, 0), 1)
+plotshape(longSignal, "Segnale long", shape.triangleup, location.belowbar, color.new(color.green, 0), size = size.small)
