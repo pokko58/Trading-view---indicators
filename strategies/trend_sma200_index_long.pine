@@ -1,0 +1,47 @@
+//@version=6
+// =============================================================================
+// Trend following sull'indice — SOLO LONG (pensata per SPY / ETF S&P 500)
+// -----------------------------------------------------------------------------
+// Investito al 100% quando il prezzo è sopra la media mobile, altrimenti liquido.
+//   Modalità "Giornaliera": close > SMA(200) controllato ogni giorno
+//   Modalità "Mensile":     close di fine mese > SMA(10) delle chiusure mensili
+// Segnale a chiusura, ordine eseguito all'apertura successiva.
+// Backtest Python 2001-2026 su SPY: rendimento inferiore al Buy & Hold,
+// ma drawdown massimo circa dimezzato (-25% contro -55%).
+// =============================================================================
+strategy("Trend SMA - Index Long Only", shorttitle = "Trend Index", overlay = true,
+     initial_capital = 10000,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 100,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     slippage = 2, pyramiding = 0, margin_long = 100, margin_short = 100)
+
+mode      = input.string("Mensile", "Modalità", options = ["Giornaliera", "Mensile"])
+dailyLen  = input.int(200, "SMA giornaliera (giorni)", minval = 10)
+monthLen  = input.int(10, "SMA mensile (mesi)", minval = 2)
+startTime = input.time(timestamp("01 Jan 2001 00:00 +0000"), "Dal")
+
+smaD = ta.sma(close, dailyLen)
+// SMA mensile dei soli mesi già chiusi (idioma senza repainting: [1] + lookahead_on)
+mSma = request.security(syminfo.tickerid, "M", ta.sma(close, monthLen)[1], lookahead = barmerge.lookahead_on)
+// Primo giorno del nuovo mese: close[1] è la chiusura dell'ultimo giorno del mese precedente.
+// L'ordine parte all'apertura successiva (1 giorno dopo rispetto al backtest Python).
+newMonth = month(time) != month(time[1])
+
+inWindow = time >= startTime
+bullD = close > smaD
+bullM = close[1] > mSma
+
+if inWindow
+    if mode == "Giornaliera"
+        if bullD and strategy.position_size == 0
+            strategy.entry("Long", strategy.long)
+        if not bullD and strategy.position_size > 0
+            strategy.close("Long", comment = "Sotto SMA")
+    else if newMonth
+        if bullM and strategy.position_size == 0
+            strategy.entry("Long", strategy.long)
+        if not bullM and strategy.position_size > 0
+            strategy.close("Long", comment = "Sotto SMA mensile")
+
+plot(mode == "Giornaliera" ? smaD : mSma, "SMA di trend", color.new(color.blue, 0), 2)
+bgcolor(strategy.position_size > 0 ? color.new(color.green, 92) : color.new(color.gray, 92), title = "Investito / liquido")

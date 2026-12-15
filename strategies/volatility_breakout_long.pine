@@ -1,0 +1,60 @@
+//@version=6
+// =============================================================================
+// Breakout di volatilità — SOLO LONG
+// -----------------------------------------------------------------------------
+// INGRESSO (chiusura, eseguito all'apertura successiva), tutte vere:
+//   1. Trend:     close > SMA(200)
+//   2. Squeeze:   negli ultimi 5 giorni la larghezza delle Bande di Bollinger (20, 2)
+//                 è stata nel 20% più basso degli ultimi 126 giorni
+//   3. Breakout:  close > massima chiusura dei 50 giorni precedenti
+// USCITA (chiusura -> apertura successiva), la prima delle due:
+//   - close < SMA(50)
+//   - trailing: close < massima chiusura dall'ingresso - 3 x ATR(14)
+// Backtest Python su S&P 500 storico 2010-2026 (portafoglio 10 titoli):
+// CAGR ~7-8%, Sharpe ~0,6, sotto il Buy & Hold SPY (13,4%, 0,82).
+// =============================================================================
+strategy("Volatility Breakout - Long Only", shorttitle = "Vol Breakout", overlay = true,
+     initial_capital = 10000,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 100,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     slippage = 2, pyramiding = 0, margin_long = 100, margin_short = 100)
+
+trendLen  = input.int(200, "SMA di trend", minval = 20)
+bbLen     = input.int(20, "Periodo Bollinger", minval = 5)
+pctLook   = input.int(126, "Finestra percentile squeeze", minval = 20)
+pctLevel  = input.float(20, "Squeeze: percentile massimo", minval = 1, maxval = 50)
+sqzRecent = input.int(5, "Squeeze negli ultimi N giorni", minval = 1)
+hhLen     = input.int(50, "Breakout: massimo di N giorni", minval = 5)
+exitLen   = input.int(50, "Uscita: SMA", minval = 5)
+atrMult   = input.float(3.0, "Trailing: ATR x (0 = off)", minval = 0, step = 0.5)
+startTime = input.time(timestamp("01 Jan 2010 00:00 +0000"), "Dal")
+
+smaT  = ta.sma(close, trendLen)
+basis = ta.sma(close, bbLen)
+dev   = ta.stdev(close, bbLen)
+bbw   = 4 * dev / basis
+rank  = ta.percentrank(bbw, pctLook)
+sqz   = ta.highest(rank <= pctLevel ? 1 : 0, sqzRecent) == 1
+hh    = ta.highest(close, hhLen)[1]
+smaX  = ta.sma(close, exitLen)
+atr   = ta.atr(14)
+
+longSignal = time >= startTime and strategy.position_size == 0 and close > smaT and sqz and close > hh
+if longSignal
+    strategy.entry("Long", strategy.long)
+
+var float hiClose = na
+if strategy.position_size > 0
+    hiClose := na(hiClose) ? close : math.max(hiClose, close)
+else
+    hiClose := na
+
+trailHit = atrMult > 0 and strategy.position_size > 0 and close < hiClose - atrMult * atr
+if strategy.position_size > 0 and (close < smaX or trailHit)
+    strategy.close("Long", comment = trailHit ? "Trailing" : "Sotto SMA50")
+
+plot(smaT, "SMA trend", color.new(color.blue, 0), 2)
+plot(smaX, "SMA uscita", color.new(color.orange, 0), 1)
+plot(strategy.position_size > 0 and atrMult > 0 ? hiClose - atrMult * atr : na, "Trailing", color.new(color.red, 0), 1, plot.style_linebr)
+plotshape(longSignal, "Breakout", shape.triangleup, location.belowbar, color.new(color.green, 0), size = size.small)
+bgcolor(sqz ? color.new(color.purple, 90) : na, title = "Squeeze")
