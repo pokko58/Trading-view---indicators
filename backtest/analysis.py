@@ -1,7 +1,7 @@
 import sys, itertools, json
-sys.path.insert(0, "/tmp/bt/src")
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bt import *
-D = "/tmp/bt/data/"
+D = sys.argv[1] if len(sys.argv) > 1 else "data/"  # cartella con DIS.json, SPY.json, URTH.json (Yahoo chart API)
 dis = load(D + "DIS.json"); spy = load(D + "SPY.json"); urth = load(D + "URTH.json")
 out = {}
 def bh(df, start="2010-01-01", end=None):
@@ -47,7 +47,7 @@ for re_, am, rr in itertools.product([30, 35, 40, 45, 50], [1.5, 2.0, 2.5, 3.0],
     ts = trade_stats(t); st = stats(e)
     grid.append(dict(rsi=re_, atr=am, rr=rr, n=ts["n"], avgR=ts.get("avgR", np.nan), pf=ts.get("pf", np.nan),
                      win=ts.get("win_rate", np.nan), cagr=st["cagr"], mdd=st["mdd"]))
-g = pd.DataFrame(grid); g.to_csv("/tmp/bt/grid.csv", index=False)
+g = pd.DataFrame(grid); g.to_csv("grid_DIS.csv", index=False)
 out["grid_summary"] = dict(n_combos=len(g), share_avgR_pos=round((g.avgR > 0).mean(), 3),
                            share_pf_gt_1_2=round((g.pf > 1.2).mean(), 3),
                            median_avgR=round(g.avgR.median(), 3), best=g.sort_values("avgR").iloc[-1].round(3).to_dict(),
@@ -102,5 +102,5 @@ for rp in [1, 10]:
 out["montecarlo"] = mc
 # probabilità di 8+ perdite consecutive in 34 trade con win rate osservato
 out["base"]["trade_list_R"] = [round(x, 2) for x in R]
-json.dump(out, open("/tmp/bt/results.json", "w"), indent=1, default=str)
+json.dump(out, open("results_DIS.json", "w"), indent=1, default=str)
 print(json.dumps(out, indent=1, default=str))
