@@ -1,0 +1,127 @@
+//@version=6
+// =============================================================================
+// SMA + RSI Pullback — SOLO LONG
+// -----------------------------------------------------------------------------
+// Idea: comprare i ritracciamenti (pullback) dentro un trend rialzista.
+//   Dati   -> prezzo, SMA veloce, SMA lenta, RSI, ATR
+//   Regole -> 4 condizioni di ingresso, tutte vere sulla stessa barra chiusa
+//   Ordini -> ingresso a mercato all'apertura della barra successiva,
+//             stop su ATR, target a multiplo R, uscite di trend/tempo
+//
+// REGOLE DI INGRESSO (tutte vere):
+//   R1  Trend di lungo periodo:  close > SMA lenta (default 200)
+//   R2  Struttura del trend:     SMA veloce (50) > SMA lenta (200)
+//                                e (opzionale) SMA lenta in salita
+//   R3  Pullback finito:         RSI(14) incrocia AL RIALZO la soglia (default 40)
+//   R4  Conferma (opzionale):    candela rialzista (close > open)
+//
+// USCITE (la prima che si verifica):
+//   Stop loss  = prezzo segnale - ATR x moltiplicatore (fisso per tutto il trade)
+//   Target     = prezzo segnale + R:R x rischio
+//   Trend rotto: chiusura sotto la SMA lenta (opzionale)
+//   RSI alto:    RSI sopra soglia di uscita (opzionale, off di default)
+//   Tempo:       dopo N barre senza aver toccato stop/target (0 = off)
+//
+// Nessuna posizione short. Nessuna leva (margin_long = 100).
+// Commissioni e slippage sono inclusi: modificali nelle Proprietà della strategia.
+// =============================================================================
+strategy("SMA + RSI Pullback - Long Only", shorttitle = "SMA-RSI Long", overlay = true,
+     initial_capital = 10000,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     slippage = 2, pyramiding = 0, margin_long = 100, margin_short = 100)
+
+// ---------------------------------------------------------------- INPUT -----
+grpT = "1. Trend (SMA)"
+smaFastLen = input.int(50, "SMA veloce", minval = 5, group = grpT)
+smaSlowLen = input.int(200, "SMA lenta", minval = 20, group = grpT)
+useSlope   = input.bool(true, "Richiedi SMA lenta in salita", group = grpT)
+slopeLook  = input.int(20, "Barre per misurare la pendenza", minval = 1, group = grpT)
+
+grpR = "2. RSI"
+rsiLen    = input.int(14, "Periodo RSI", minval = 2, group = grpR)
+rsiEntry  = input.float(40.0, "Ingresso: RSI risale sopra", minval = 5, maxval = 60, step = 1, group = grpR)
+useRule4  = input.bool(true, "Conferma: candela rialzista (close > open)", group = grpR)
+rsiExitOn = input.bool(false, "Uscita quando RSI è alto", group = grpR)
+rsiExit   = input.float(75.0, "Uscita: RSI sopra", minval = 50, maxval = 95, step = 1, group = grpR)
+
+grpX = "3. Stop, target e uscite"
+atrLen        = input.int(14, "Periodo ATR", minval = 1, group = grpX)
+atrMult       = input.float(2.0, "Stop = ATR x", minval = 0.5, step = 0.25, group = grpX)
+rr            = input.float(3.0, "Target = rischio x (R:R)", minval = 0.5, step = 0.5, group = grpX)
+exitBelowSlow = input.bool(true, "Esci se chiude sotto la SMA lenta", group = grpX)
+maxBars       = input.int(60, "Uscita a tempo dopo N barre (0 = off)", minval = 0, group = grpX)
+
+grpS = "4. Dimensione della posizione"
+riskPct   = input.float(1.0, "Rischio per trade (% del capitale)", minval = 0.1, maxval = 10, step = 0.1, group = grpS)
+maxPosPct = input.float(100.0, "Esposizione massima (% del capitale)", minval = 1, maxval = 100, step = 5, group = grpS)
+allowFrac = input.bool(false, "Quantità frazionarie (crypto / forex)", group = grpS)
+
+grpD = "5. Periodo di backtest"
+startTime = input.time(timestamp("01 Jan 2010 00:00 +0000"), "Dal", group = grpD)
+endTime   = input.time(timestamp("31 Dec 2099 00:00 +0000"), "Al", group = grpD)
+
+// ---------------------------------------------------------------- DATI ------
+smaFast  = ta.sma(close, smaFastLen)
+smaSlow  = ta.sma(close, smaSlowLen)
+rsi      = ta.rsi(close, rsiLen)
+atr      = ta.atr(atrLen)
+inWindow = time >= startTime and time <= endTime
+
+// ---------------------------------------------------------------- REGOLE ----
+rule1 = close > smaSlow
+rule2 = smaFast > smaSlow and (not useSlope or smaSlow > smaSlow[slopeLook])
+rule3 = ta.crossover(rsi, rsiEntry)
+rule4 = not useRule4 or close > open
+
+flat       = strategy.position_size == 0
+longSignal = inWindow and flat and rule1 and rule2 and rule3 and rule4
+
+// ---------------------------------------------------------------- ORDINI ----
+var float stopPx = na
+var float tgtPx  = na
+
+// Nessuna posizione e nessun nuovo segnale: azzera i livelli del trade precedente.
+if flat and not longSignal
+    stopPx := na
+    tgtPx  := na
+
+if longSignal
+    float sl          = close - atrMult * atr
+    float riskPerUnit = close - sl
+    if riskPerUnit > 0
+        // Dimensione: perdi al massimo riskPct% del capitale se lo stop viene colpito,
+        // senza superare maxPosPct% del capitale investito nel titolo.
+        float qtyRisk = strategy.equity * riskPct / 100 / riskPerUnit
+        float qtyCap  = strategy.equity * maxPosPct / 100 / close
+        float qtyRaw  = math.min(qtyRisk, qtyCap)
+        float qty     = allowFrac ? math.floor(qtyRaw * 1e6) / 1e6 : math.floor(qtyRaw)
+        if qty > 0
+            stopPx := sl
+            tgtPx  := close + rr * riskPerUnit
+            strategy.entry("Long", strategy.long, qty = qty, comment = "Long")
+
+// Stop e target: ordini attivi dal momento in cui l'ingresso viene eseguito.
+if not na(stopPx)
+    strategy.exit("SL/TP", from_entry = "Long", stop = stopPx, limit = tgtPx,
+         comment_loss = "Stop", comment_profit = "Target")
+
+// Uscite discrezionali a chiusura di barra.
+inTrade     = strategy.position_size > 0
+barsInTrade = inTrade ? bar_index - strategy.opentrades.entry_bar_index(0) : 0
+
+if inTrade
+    if exitBelowSlow and close < smaSlow
+        strategy.close("Long", comment = "Trend rotto")
+    else if rsiExitOn and rsi > rsiExit
+        strategy.close("Long", comment = "RSI alto")
+    else if maxBars > 0 and barsInTrade >= maxBars
+        strategy.close("Long", comment = "Tempo")
+
+// ---------------------------------------------------------------- GRAFICO ---
+plot(smaFast, "SMA veloce", color.new(color.orange, 0), 2)
+plot(smaSlow, "SMA lenta", color.new(color.blue, 0), 2)
+plot(inTrade ? stopPx : na, "Stop", color.new(color.red, 0), 1, plot.style_linebr)
+plot(inTrade ? tgtPx : na, "Target", color.new(color.green, 0), 1, plot.style_linebr)
+plotshape(longSignal, "Segnale long", shape.triangleup, location.belowbar, color.new(color.green, 0), size = size.small)
+bgcolor(rule1 and rule2 ? color.new(color.green, 93) : na, title = "Trend rialzista (R1+R2)")
