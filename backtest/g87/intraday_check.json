@@ -1,0 +1,28 @@
+{
+ "60m": {
+  "trades": 32527,
+  "tickers": 80,
+  "tv_daily_pct": 0.449,
+  "tv_intraday_pct": 0.204,
+  "eod_trailing_pct": -0.07,
+  "tv_daily_long": 0.578,
+  "tv_intra_long": 0.333,
+  "tv_daily_short": 0.397,
+  "tv_intra_short": 0.151,
+  "win_daily": 0.814,
+  "win_intra": 0.823
+ },
+ "5m": {
+  "trades": 2638,
+  "tickers": 80,
+  "tv_daily_pct": 0.441,
+  "tv_intraday_pct": 0.02,
+  "eod_trailing_pct": -0.231,
+  "tv_daily_long": 0.504,
+  "tv_intra_long": 0.131,
+  "tv_daily_short": 0.42,
+  "tv_intra_short": -0.018,
+  "win_daily": 0.804,
+  "win_intra": 0.815
+ }
+}
