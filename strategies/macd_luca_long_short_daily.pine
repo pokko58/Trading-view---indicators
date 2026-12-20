@@ -1,0 +1,126 @@
+//@version=6
+strategy("MACD Luca - Long/Short, ancorata a Daily, soglie allentate", overlay=true, default_qty_type=strategy.percent_of_equity, default_qty_value=100)
+
+// === PARAMETRI MACD ===
+fastLength   = input(12, "Fast length")
+slowLength   = input(26, "Slow length")
+MACDLength   = input(9, "MACD length")
+
+// === PARAMETRI RSI (soglie allentate) ===
+rsiLength      = input.int(14, "RSI Length (giorni)")
+rsiLongLevel   = input.int(50, "RSI sotto questo livello per LONG")
+rsiShortLevel  = input.int(50, "RSI sopra questo livello per SHORT")
+
+// === PARAMETRI SMA (FILTRO DI TREND) ===
+smaLength = input.int(200, "Lunghezza Media Mobile (giorni)")
+
+// === SCELTA MODALITÀ STOP/TP ===
+slTpMode = input.string("ATR", "Modalità Stop/TP", options=["Punti fissi", "ATR"])
+
+// === PARAMETRI PUNTI FISSI ===
+slPoints = input.float(5.0, "Stop Loss (punti)", minval=0.01)
+tpPoints = input.float(15.0, "Take Profit (punti)", minval=0.01)
+
+// === PARAMETRI ATR (alternativa) ===
+atrLength  = input(14, "ATR length (giorni)")
+atrMultSL  = input.float(2.0, "ATR multiplier - Stop Loss")
+atrMultTP  = input.float(4.0, "ATR multiplier - Take Profit")
+
+// === FUNZIONE DI SUPPORTO: TUTTO CALCOLATO SU BASE DAILY ===
+calcDaily(src, fastLen, slowLen, sigLen, rsiLen, smaLen, atrLen) =>
+    mLine   = ta.ema(src, fastLen) - ta.ema(src, slowLen)
+    sLine   = ta.ema(mLine, sigLen)
+    d       = mLine - sLine
+    r       = ta.rsi(src, rsiLen)
+    s       = ta.sma(src, smaLen)
+    a       = ta.atr(atrLen)
+    [d, r, s, a]
+
+// === RICHIESTA DATI ANCORATI AL DAILY (indipendentemente dal timeframe del grafico) ===
+[delta, rsiValue, smaValue, atrValue] = request.security(syminfo.tickerid, "D", calcDaily(close, fastLength, slowLength, MACDLength, rsiLength, smaLength, atrLength), lookahead=barmerge.lookahead_off)
+
+// Prezzo di chiusura daily (per confrontarlo con la SMA200 daily in modo coerente)
+closeDaily = request.security(syminfo.tickerid, "D", close, lookahead=barmerge.lookahead_off)
+
+rsiOkLong    = rsiValue < rsiLongLevel
+rsiOkShort   = rsiValue > rsiShortLevel
+trendOkLong  = closeDaily > smaValue
+trendOkShort = closeDaily < smaValue
+
+// === CONDIZIONI DI ENTRATA ===
+noPositionOpen = strategy.position_size == 0
+
+macdCrossUp   = ta.crossover(delta, 0)
+macdCrossDown = ta.crossunder(delta, 0)
+
+longCondition  = macdCrossUp   and rsiOkLong  and trendOkLong  and noPositionOpen
+shortCondition = macdCrossDown and rsiOkShort and trendOkShort and noPositionOpen
+
+if (longCondition)
+    strategy.entry("MacdLE", strategy.long, comment="MacdLE")
+
+if (shortCondition)
+    strategy.entry("MacdSE", strategy.short, comment="MacdSE")
+
+// === CALCOLO DISTANZA STOP/TP IN BASE ALLA MODALITÀ SCELTA ===
+slDistance = slTpMode == "Punti fissi" ? slPoints : atrValue * atrMultSL
+tpDistance = slTpMode == "Punti fissi" ? tpPoints : atrValue * atrMultTP
+
+longStopPrice   = strategy.position_avg_price - slDistance
+longTakePrice   = strategy.position_avg_price + tpDistance
+shortStopPrice  = strategy.position_avg_price + slDistance
+shortTakePrice  = strategy.position_avg_price - tpDistance
+
+if strategy.position_size > 0
+    strategy.exit("MacdLX", "MacdLE", stop=longStopPrice, limit=longTakePrice)
+
+if strategy.position_size < 0
+    strategy.exit("MacdSX", "MacdSE", stop=shortStopPrice, limit=shortTakePrice)
+
+// === PLOT SMA200 DAILY SUL GRAFICO ===
+plot(smaValue, title="SMA 200 (Daily)", color=color.blue, linewidth=2)
+
+// === SFONDO COLORATO QUANDO LA POSIZIONE È APERTA ===
+bgcolor(strategy.position_size > 0 ? color.new(color.green, 90) : strategy.position_size < 0 ? color.new(color.red, 90) : na, title="Posizione attiva")
+
+// === MARKER VISIVI DI INGRESSO ===
+plotshape(longCondition, title="Long Entry", style=shape.triangleup, location=location.belowbar, color=color.green, size=size.small, text="LONG", textcolor=color.white)
+plotshape(shortCondition, title="Short Entry", style=shape.triangledown, location=location.abovebar, color=color.red, size=size.small, text="SHORT", textcolor=color.white)
+
+// === LINEE STOP LOSS / TAKE PROFIT VISIBILI MENTRE LA POSIZIONE È APERTA ===
+plot(strategy.position_size > 0 ? longStopPrice  : na, title="Long SL",  color=color.red,   style=plot.style_linebr, linewidth=1)
+plot(strategy.position_size > 0 ? longTakePrice  : na, title="Long TP",  color=color.green, style=plot.style_linebr, linewidth=1)
+plot(strategy.position_size < 0 ? shortStopPrice : na, title="Short SL", color=color.red,   style=plot.style_linebr, linewidth=1)
+plot(strategy.position_size < 0 ? shortTakePrice : na, title="Short TP", color=color.green, style=plot.style_linebr, linewidth=1)
+
+// === CALCOLO STATISTICHE PER LA TABELLA ===
+totalTrades   = strategy.closedtrades
+winTrades     = strategy.wintrades
+winRate       = totalTrades > 0 ? (winTrades / totalTrades) * 100 : 0
+grossProfit   = strategy.grossprofit
+grossLoss     = strategy.grossloss
+profitFactor  = grossLoss > 0 ? grossProfit / grossLoss : na
+maxDD         = strategy.max_drawdown
+netProfit     = strategy.netprofit
+
+// === TABELLA RIEPILOGO SU GRAFICO ===
+var table statsTable = table.new(position.top_right, 2, 7, border_width=1)
+if barstate.islast
+    table.cell(statsTable, 0, 0, "Statistica", bgcolor=color.gray, text_color=color.white)
+    table.cell(statsTable, 1, 0, "Valore", bgcolor=color.gray, text_color=color.white)
+    table.cell(statsTable, 0, 1, "Trade totali", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 1, str.tostring(totalTrades), bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 0, 2, "Win rate %", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 2, str.tostring(winRate, "#.##"), bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 0, 3, "Profit Factor", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 3, na(profitFactor) ? "n/a" : str.tostring(profitFactor, "#.##"), bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 0, 4, "Max Drawdown", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 4, str.tostring(maxDD, "#.##"), bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 0, 5, "Net Profit", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 5, str.tostring(netProfit, "#.##"), bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 0, 6, "Timeframe grafico", bgcolor=color.new(color.black, 70))
+    table.cell(statsTable, 1, 6, timeframe.period, bgcolor=color.new(color.black, 70))
+
+// === DEBUG ===
+plot(delta, title="MACD Delta (Daily)", display=display.data_window)
+plot(rsiValue, title="RSI (Daily)", display=display.data_window)
