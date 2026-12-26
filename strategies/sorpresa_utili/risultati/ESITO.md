@@ -18,3 +18,6 @@ Anche SHOCK e UTILI falliscono: extra netto -3,2% (t -3,2) e -2,2% (t -2,7).
 - Se fossero prezzi sbagliati poi rientrati, il ritorno resterebbe nei panieri. Anche con tutte e 89 dentro `D BASE` l'effetto sarebbe al massimo 2,5%/anno: l'extra netto salirebbe a circa zero, lontano da t > 3.
 - Se fossero rialzi veri concentrati nei titoli del segnale, il risultato migliorerebbe. È poco credibile: su 634 operazioni la migliore ha reso +84,6%.
 - Il log non dice quali titoli fossero, quindi questa è una stima, non una verifica caso per caso.
+
+## Limite scoperto dopo
+Il test comprendeva anche società estere, che a volte hanno i bilanci in un'altra valuta: questo può falsare le soglie sulla dimensione della sorpresa (panieri `U` e `D 0.2%`). Il paniere principale `D BASE` guarda solo se l'utile è cresciuto e non usa quelle soglie, quindi il verdetto non cambia.
