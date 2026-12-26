@@ -1,0 +1,54 @@
+2010-11-09 00:00:00 Launching analysis for 9bacebc1585691bfd5d022debc3cd0ae with LEAN Engine v2.5.0.0.18369
+2010-11-09 00:00:00 Algorithm starting warm up...
+2010-12-02 00:00:00 Processing algorithm warm-up request 5%...
+2010-12-31 00:00:00 Processing algorithm warm-up request 12%...
+2011-01-29 00:00:00 Processing algorithm warm-up request 19%...
+2011-02-12 00:00:00 Processing algorithm warm-up request 22%...
+2011-03-15 00:00:00 Processing algorithm warm-up request 29%...
+2011-04-09 00:00:00 Processing algorithm warm-up request 35%...
+2011-05-12 00:00:00 Processing algorithm warm-up request 43%...
+2011-06-16 00:00:00 Processing algorithm warm-up request 52%...
+2011-07-22 00:00:00 Processing algorithm warm-up request 60%...
+2011-09-07 00:00:00 Processing algorithm warm-up request 71%...
+2011-10-26 00:00:00 Processing algorithm warm-up request 83%...
+2011-11-16 00:00:00 Processing algorithm warm-up request 88%...
+2011-12-28 00:00:00 Processing algorithm warm-up request 98%...
+2012-01-03 00:00:00 Algorithm finished warming up.
+2013-01-01 00:00:00 REPORT v1 PROVA DOPPIO BASE
+2013-01-01 00:00:00 FINE cap12988 mesi11 sharpe1.56 spy0.92 alpha13.1%/a t1.53 beta1.13 espo0.84 comm77 rifiutati0
+2013-01-01 00:00:00 OPER n34 vinte25 mediaV16.4 mediaP-13.1 extraSPY5.99% t1.85
+2013-01-01 00:00:00 CASO batte90% cap5/50/95 10101/11355/13384
+2013-01-01 00:00:00 DATI titoli3810 universo2028 bilanci10036 anomalie1
+2013-01-01 00:00:00 P D 0.2% ev431 n100 ex4.3%/a t1.1 netto2.3 t0.6
+2013-01-01 00:00:00 P D 120g ev518 n234 ex3.6%/a t1.4 netto2.6 t1.0
+2013-01-01 00:00:00 P D 20g ev616 n49 ex-2.4%/a t-0.2 netto-8.1 t-0.8
+2013-01-01 00:00:00 P D BASE ev592 n138 ex3.4%/a t0.9 netto1.5 t0.4
+2013-01-01 00:00:00 P D grandi ev293 n66 ex-1.5%/a t-0.4 netto-2.5 t-0.6
+2013-01-01 00:00:00 P D liquide ev474 n111 ex1.4%/a t0.4 netto0.1 t0.0
+2013-01-01 00:00:00 P D piccole ev301 n72 ex8.4%/a t1.7 netto5.7 t1.2
+2013-01-01 00:00:00 P D vol2 ev804 n184 ex3.9%/a t1.0 netto1.9 t0.5
+2013-01-01 00:00:00 P D vol5 ev276 n64 ex1.5%/a t0.3 netto-0.5 t-0.1
+2013-01-01 00:00:00 P D z2 ev729 n175 ex2.4%/a t0.8 netto0.5 t0.1
+2013-01-01 00:00:00 P D z4 ev438 n99 ex1.7%/a t0.4 netto-0.3 t-0.1
+2013-01-01 00:00:00 P NEGATIVO ev494 n110 ex5.2%/a t0.9 netto3.2 t0.6
+2013-01-01 00:00:00 P S 120g ev1101 n545 ex-1.7%/a t-1.0 netto-2.8 t-1.7
+2013-01-01 00:00:00 P S 20g ev1435 n116 ex-4.8%/a t-1.2 netto-11.0 t-2.6
+2013-01-01 00:00:00 P S BASE ev1324 n319 ex-1.9%/a t-0.8 netto-4.0 t-1.7
+2013-01-01 00:00:00 P S grandi ev610 n144 ex-4.0%/a t-1.8 netto-5.1 t-2.3
+2013-01-01 00:00:00 P S piccole ev721 n176 ex-0.7%/a t-0.2 netto-3.5 t-1.0
+2013-01-01 00:00:00 P S z2 ev1772 n445 ex-1.5%/a t-0.7 netto-3.6 t-1.8
+2013-01-01 00:00:00 P S z4 ev946 n220 ex-1.5%/a t-0.7 netto-3.6 t-1.6
+2013-01-01 00:00:00 P U 0.2% ev2667 n738 ex2.2%/a t2.4 netto0.0 t0.0
+2013-01-01 00:00:00 P U 1% ev1082 n275 ex6.7%/a t2.2 netto4.3 t1.4
+2013-01-01 00:00:00 P U BASE ev1702 n455 ex4.0%/a t2.4 netto1.7 t1.0
+2013-01-01 00:00:00 P U grandi ev710 n185 ex3.2%/a t1.0 netto2.0 t0.7
+2013-01-01 00:00:00 P U piccole ev999 n270 ex4.6%/a t1.7 netto1.5 t0.5
+2013-01-01 00:00:00 Q D BASE 2010-2014 ex3.4 t0.9 netto1.5 t0.4
+2013-01-01 00:00:00 Q S BASE 2010-2014 ex-1.9 t-0.8 netto-4.0 t-1.7
+2013-01-01 00:00:00 Q U BASE 2010-2014 ex4.0 t2.4 netto1.7 t1.0
+2013-01-01 00:00:00 Q NEGATIVO 2010-2014 ex5.2 t0.9 netto3.2 t0.6
+2013-01-01 00:00:00 M 28/39 33/40 57/34 -19/-7 -89/-89 98/70 34/8 80/24 43/29 21/-9 -23/-10 
+2013-01-01 00:00:00 T -209S29 40D86 392D86 155D86 24D86 -41D86 101D86 30D86 345D86 252D86 -237S24 59D86 -262S52 -228S72 111D86 -27D86 -115D86 86D86 -4D86 800D86 244D86 296D86 101D86 38D86 101D85 
+2013-01-01 00:00:00 T 201D85 306D85 137D85 50D85 147D87 -55D87 28D87 3D87 46D90 
+2013-01-01 00:00:00 FINE REPORT
+2013-01-01 00:00:00 Algorithm Id:(9bacebc1585691bfd5d022debc3cd0ae) completed in 57.96 seconds at 63k data points per second. Processing total of 3,648,362 data points.
