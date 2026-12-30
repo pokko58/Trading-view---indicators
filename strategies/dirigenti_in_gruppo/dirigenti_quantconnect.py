@@ -1,7 +1,6 @@
 # region imports
 from AlgorithmImports import *
 import math
-import re
 from bisect import bisect_right
 import numpy as np
 from collections import defaultdict
@@ -11,25 +10,28 @@ from collections import defaultdict
 #  STRATEGIA DIRIGENTI CHE COMPRANO IN GRUPPO (azioni USA, solo test, mai ordini reali)
 #  Le uniche righe da cambiare tra un test e l'altro sono queste 2.
 # =====================================================================
-PERIODO = "PROVA"          # "PROVA" (solo controllo dei dati: nessun acquisto, nessun rendimento)
-                           # "IN_SAMPLE" (luglio 2014 - 2021)
-                           # "OUT_OF_SAMPLE" (2022-2026): si apre UNA volta sola, alla fine
+PERIODO = "PROVA"          # "PROVA" (2012, solo controllo dei dati: nessun acquisto o rendimento)
+                           # "IN_SAMPLE" (luglio 2006 - 2019)
+                           # "OUT_OF_SAMPLE" (2020 - settembre 2026): UNA volta sola, alla fine
 COSTI = "BASE"             # "OTTIMISTICO" | "BASE" | "STRESS"
 # =====================================================================
 
-DATE = {"PROVA": ((2014, 7, 1), (2022, 6, 30)),
-        "IN_SAMPLE": ((2014, 7, 1), (2021, 12, 31)),
-        "OUT_OF_SAMPLE": ((2022, 1, 3), (2026, 11, 30))}
+DATE = {"PROVA": ((2012, 1, 3), (2012, 12, 31)),
+        "IN_SAMPLE": ((2006, 7, 3), (2019, 12, 31)),
+        "OUT_OF_SAMPLE": ((2020, 1, 2), (2026, 9, 30))}
+# Acquisti dei dirigenti: dati ufficiali e gratuiti della SEC, ridotti a un file per anno.
+# Riga: data di deposito, titolo, persona, giorni tra acquisto e deposito, dollari, prezzo
+DATI = ("https://raw.githubusercontent.com/pokko58/Trading-view---indicators/decb78e5ef098c21f4e6a024872919d45e647de8"
+        "/strategies/dirigenti_in_gruppo/dati_sec/{}.csv")
 MOLTIPLICA_COSTI = {"OTTIMISTICO": 0.5, "BASE": 1.0, "STRESS": 2.0}[COSTI]
 
 # Regole fissate il 30/12/2026, prima di qualsiasi risultato
 PREZZO_MIN = 5.0
 SCAMBI_MIN = 1_000_000     # dollari al giorno, media a 50 giorni
-RITARDO = 3                # giorni di borsa di attesa: la legge concede 2 giorni per comunicare
 FINESTRA = 21              # acquisti dell'ultimo mese di borsa
 DIRIGENTI_MIN = 2          # persone diverse che comprano
 VALORE_MIN = 10_000        # dollari spesi da ognuna
-TOLLERANZA = 0.05          # prezzo pagato vicino a quello di mercato: esclude premi e opzioni
+TOLLERANZA = 0.10          # prezzo pagato vicino a quello di mercato, altrimenti si scarta
 GEMELLI = 5                # titoli simili senza acquisti, per ogni segnale
 DURATA = 126               # giorni di borsa in posizione (circa 6 mesi)
 STOP = 0.30                # uscita se la chiusura e' il 30% sotto l'ingresso
@@ -38,10 +40,6 @@ SALTO = (-0.75, 3.0)       # movimenti di un giorno oltre questi limiti vanno co
 PICCOLA = 2_000_000_000    # sotto questa capitalizzazione e' una societa' piccola
 N_CASO = 200               # portafogli casuali di confronto
 MAX_TITOLI = 40000
-CODICI_DAL = datetime(2021, 5, 14).date()   # da qui i dati dicono anche il tipo di operazione
-# Fondi, trust e societa' non sono dirigenti che usano soldi propri
-ENTE = re.compile(r"\b(LLC|LP|LLP|INC|CORP|LTD|FUNDS?|PARTNERS|PARTNERSHIP|CAPITAL|TRUST|HOLDINGS?"
-                  r"|MANAGEMENT|GROUP|INVEST\w*|ADVISORS?|ASSOCIATES|PLC|COMPANY|BANK|GMBH|ESOP)\b")
 
 
 def slippage(scambi):
@@ -81,7 +79,7 @@ class Stato:
         self.var = 0.0
         self.scambi = 0.0
         self.chiusure = {}      # ultime chiusure non rettificate, per giorno di borsa
-        self.righe = []         # acquisti e vendite dei dirigenti
+        self.righe = []         # acquisti dei dirigenti
         self.massimi = []       # massimo di ognuna delle ultime 52 settimane
         self.sospetto = False
         self.cap = 0.0
@@ -137,7 +135,6 @@ class DirigentiInGruppo(QCAlgorithm):
         self.esposizione = []
         self.rifiutati = 0
         self.calendario = []                    # date dei giorni di borsa visti
-        self.in_attesa = []                     # righe appena arrivate sui dirigenti
         self.ultima_decisione = 0
         self.conta_universo = []
         self.anomalie = 0                       # salti non confermati il giorno dopo: scartati
@@ -145,7 +142,7 @@ class DirigentiInGruppo(QCAlgorithm):
         self.qualita = defaultdict(lambda: defaultdict(int))    # anno -> conteggi
         self.titoli_anno = defaultdict(set)
         self.titoli_righe = defaultdict(set)
-        self.ritardi = defaultdict(int)
+        self.nomi_visti = set()
         self.esempi = []
 
         rng = np.random.default_rng(20261225)
@@ -159,8 +156,7 @@ class DirigentiInGruppo(QCAlgorithm):
         self.universe_settings.resolution = Resolution.DAILY
         self.universe_settings.leverage = 1
         self.add_universe(self.seleziona)
-        self.add_universe(QuiverInsiderTradingUniverse, "QuiverInsiderTradingUniverse",
-                          Resolution.DAILY, self.ricevi_dirigenti)
+        self.scarica(max(2006, inizio[0] - 1), fine[0])
         self.set_warm_up(timedelta(days=420))
 
     # ============================================================ ogni giorno
@@ -226,7 +222,7 @@ class DirigentiInGruppo(QCAlgorithm):
             s.n += 1
         mercato = somma / conta if conta else 0.0
 
-        self.leggi_dirigenti()
+        self.leggi_dirigenti(visti)
         if PERIODO != "PROVA":
             self.aggiorna_panieri(mercato)
             self.aggiorna_caso()
@@ -256,88 +252,61 @@ class DirigentiInGruppo(QCAlgorithm):
         return list(voluti | set(self.posizioni))
 
     # ----------------------------------------------------------- dirigenti
-    def ricevi_dirigenti(self, dati):
-        for x in dati:
-            try:
-                self.in_attesa.append((x.symbol, x.time.date(), x.name or "", x.shares,
-                                       x.price_per_share, self.codice(x), self.deposito(x)))
-            except Exception as e:
-                self.qualita[0]["errori"] += 1
-                self.esempi.append(f"ERRORE {e}"[:150])
-        return []
+    def scarica(self, da, a):
+        self.sec, self.prossima = [], 0
+        for anno in range(da, a + 1):
+            testo = self.download(DATI.format(anno)) or ""
+            prima = len(self.sec)
+            for riga in testo.splitlines():
+                c = riga.split(",")
+                if len(c) == 6 and c[0].isdigit():
+                    self.sec.append((datetime.strptime(c[0], "%Y%m%d").date(), c[1], c[2],
+                                     int(c[3]), float(c[4]), float(c[5])))
+            if len(self.sec) - prima < 100:
+                raise ValueError(f"DATI SEC {anno} NON SCARICATI ({len(testo)} caratteri)")
+        self.sec.sort(key=lambda x: x[0])
 
-    @staticmethod
-    def codice(x):
-        """P acquisto, S vendita, A altro, None se non disponibile."""
-        if x.time.date() < CODICI_DAL:
-            return None
-        c = int(x.transaction_code)
-        return "P" if c == 2 else "S" if c == -1 else "A"
-
-    @staticmethod
-    def deposito(x):
-        if x.time.date() < CODICI_DAL or x.file_date.year < 2000 or x.date.year < 2000:
-            return None
-        return x.date.date(), x.file_date.date()
-
-    def leggi_dirigenti(self):
-        """Riconosce acquisti e vendite sul mercato confrontando il prezzo con la chiusura."""
-        righe, self.in_attesa = self.in_attesa, []
-        for simbolo, giorno, nome, azioni, prezzo, codice, date in righe:
-            q = self.qualita[giorno.year]
+    def leggi_dirigenti(self, visti):
+        """Usa solo gli acquisti gia' depositati alla SEC entro il giorno dei prezzi."""
+        ieri, nuove = self.calendario[-1], []
+        while self.prossima < len(self.sec) and self.sec[self.prossima][0] <= ieri:
+            nuove.append(self.sec[self.prossima])
+            self.prossima += 1
+        if PERIODO == "PROVA":
+            self.nomi_visti.update(s.symbol.value for s, _ in visti)
+        if not nuove:
+            return
+        # il titolo si riconosce dal nome che aveva quel giorno
+        nomi = {"".join(c for c in f.symbol.value if c.isalnum()): s for s, f in visti}
+        for deposito, nome, persona, indietro, dollari, prezzo in nuove:
+            q = self.qualita[deposito.year]
             q["righe"] += 1
-            s = self.stati.get(simbolo)
+            s = nomi.get(nome)
             if s is None:
                 continue
             q["note"] += 1
-            self.titoli_righe[giorno.year].add(s.i)
-            if not azioni or not prezzo or prezzo <= 0:
-                q["senza"] += 1
+            # il prezzo dichiarato deve somigliare alla chiusura di quel giorno
+            g = bisect_right(self.calendario, deposito - timedelta(days=indietro))
+            vicini = [s.chiusure[k] for k in (g - 1, g) if k in s.chiusure]
+            if not vicini:
+                q["vecchie"] += 1
                 continue
-            azioni, prezzo = float(azioni), float(prezzo)
-            q["negative"] += azioni < 0
-            g = bisect_right(self.calendario, giorno)       # giorno di borsa della riga
-            scarti = [abs(prezzo / s.chiusure[g - k] - 1) if g - k in s.chiusure else 9.0
-                      for k in range(6)]
-            vicino = min(scarti) <= TOLLERANZA
-            if azioni > 0:
-                q["compra"] += 1
-                q["compra vicino"] += vicino
-            if vicino:
-                era = "dopo" if codice else "prima"
-                self.ritardi[era, "tot"] += 1
-                for k in range(6):
-                    self.ritardi[era, k] += scarti[k] <= 0.005
-            if codice:
-                q["P"] += codice == "P"
-                q["P vicino"] += codice == "P" and vicino and azioni > 0
-                q["codice " + ("+" if azioni > 0 else "-") + codice] += 1
-            if date:
-                q["date"] += 1
-                q["riga=operazione"] += giorno == date[0]
-                q["riga=deposito"] += giorno == date[1]
-                q["deposito dopo riga"] += date[1] > giorno
-                q["deposito>riga+2"] += (date[1] - giorno).days > 4
-            if simbolo.value == "JPM" and "DIMON" in nome.upper() and azioni > 0 and vicino:
-                self.esempi.append(f"JPM {giorno} {azioni:.0f}x{prezzo:.2f}")
-            persona = " ".join(nome.upper().replace(".", "").replace(",", " ").split())
-            if not vicino or not persona or ENTE.search(persona):
+            if min(abs(prezzo / v - 1) for v in vicini) > TOLLERANZA:
+                q["prezzo diverso"] += 1
                 continue
-            if codice and codice != ("P" if azioni > 0 else "S"):
-                continue
-            if date and (date[1] - giorno).days > 4:    # comunicata in ritardo: non si usa
-                continue
-            riga = (g, persona, azioni, prezzo)
-            if riga not in s.righe:
-                s.righe.append(riga)
+            q["buone"] += 1
+            self.titoli_righe[deposito.year].add(s.i)
+            if nome == "JPM" and dollari > 1e6:
+                self.esempi.append(f"JPM {deposito} {dollari:.0f}$ a {prezzo:.2f}")
+            s.righe.append((self.oggi, persona, dollari, prezzo))
 
-    def gruppo(self, s, ritardo=RITARDO, finestra=FINESTRA, verso=1):
-        """(persone, dollari) che hanno operato nella finestra; 0 se non c'e' nulla di nuovo."""
+    def gruppo(self, s, ritardo=0, finestra=FINESTRA):
+        """(persone, dollari) che hanno comprato nella finestra; 0 se non c'e' nulla di nuovo."""
         spesa, prezzi, nuova = defaultdict(float), set(), False
-        for g, persona, azioni, prezzo in s.righe:
+        for g, persona, dollari, prezzo in s.righe:
             eta = self.oggi - g
-            if azioni * verso > 0 and ritardo <= eta < ritardo + finestra:
-                spesa[persona] += abs(azioni) * prezzo
+            if ritardo <= eta < ritardo + finestra:
+                spesa[persona] += dollari
                 prezzi.add(round(prezzo, 4))
                 nuova = nuova or eta < ritardo + self.oggi - self.ultima_decisione
         n = sum(v >= VALORE_MIN for v in spesa.values())
@@ -361,8 +330,7 @@ class DirigentiInGruppo(QCAlgorithm):
             self.evento("D tre", i, n >= 3)
             self.evento("D 10g", i, self.gruppo(s, finestra=10)[0] >= DIRIGENTI_MIN)
             self.evento("D 42g", i, self.gruppo(s, finestra=42)[0] >= DIRIGENTI_MIN)
-            self.evento("D tardi", i, self.gruppo(s, ritardo=RITARDO + 5)[0] >= DIRIGENTI_MIN)
-            self.evento("VENDITE", i, self.gruppo(s, verso=-1)[0] >= DIRIGENTI_MIN)
+            self.evento("D tardi", i, self.gruppo(s, ritardo=5)[0] >= DIRIGENTI_MIN)
             if n < DIRIGENTI_MIN:
                 continue
             self.evento("D BASE", i)
@@ -577,7 +545,7 @@ class DirigentiInGruppo(QCAlgorithm):
         finale = self.portfolio.total_portfolio_value
         caso = np.sort(self.caso_cassa + self.caso_valore.sum(axis=1))
         batte = float((caso < finale).mean())
-        self.scrivi(f"REPORT DIRIGENTI v1 {PERIODO} {COSTI}")
+        self.scrivi(f"REPORT DIRIGENTI v2 {PERIODO} {COSTI}")
         y = [a - c for _, a, _, c in self.mesi]
         x = [b - c for _, _, b, c in self.mesi]
         alpha, beta, t_alpha = regressione(y, x)
@@ -606,18 +574,18 @@ class DirigentiInGruppo(QCAlgorithm):
                         f"ex{m:.1f}%/a t{t:.1f} netto{netto:.1f} t{t_netto:.1f}")
             if nome == base:
                 self.set_summary_statistic("Extra netto annuo", f"{netto:.1f}%")
-                self.set_summary_statistic("t dell'extra netto (serve > 2, poi conferma)", f"{t_netto:.2f}")
+                self.set_summary_statistic("t dell'extra netto (serve > 3)", f"{t_netto:.2f}")
         # I dirigenti aggiungono qualcosa rispetto a titoli simili?
         righe, altri = self.mesi_panieri.get(base, []), self.mesi_panieri.get("GEMELLI", [])
         diff = {m: r for m, r, _ in altri}
         diff = [(m, r - diff[m]) for m, r, _ in righe if m in diff]
-        for da, a in ((2014, 2026), (2014, 2017), (2018, 2021), (2022, 2024), (2025, 2026)):
+        for da, a in ((2006, 2026), (2006, 2012), (2013, 2019), (2020, 2022), (2023, 2026)):
             v = [x for m, x in diff if da <= m[0] <= a]
             if len(v) >= 12:
                 m, t = media_t(v)
                 self.scrivi(f"X BASE-GEMELLI {da}-{a} {m * 1200:.1f}%/a t{t:.2f}")
-        for nome in (base, "GEMELLI", "D tardi", "VENDITE"):
-            for da, a in ((2014, 2017), (2018, 2021), (2022, 2024), (2025, 2026)):
+        for nome in (base, "GEMELLI", "D tardi"):
+            for da, a in ((2006, 2012), (2013, 2019), (2020, 2022), (2023, 2026)):
                 righe = [r for r in self.mesi_panieri.get(nome, []) if da <= r[0][0] <= a]
                 if len(righe) >= 12:
                     m, t, netto, t_netto = self.sintesi(nome, righe)
@@ -631,29 +599,24 @@ class DirigentiInGruppo(QCAlgorithm):
 
     def rapporto_dati(self):
         """Solo qualita' dei dati: nessun rendimento."""
-        self.scrivi(f"REPORT DIRIGENTI v1 {PERIODO} DATI titoli{len(self.stati)} "
-                    f"errori{self.qualita.pop(0, {}).get('errori', 0)}")
+        self.scrivi(f"REPORT DIRIGENTI v2 {PERIODO} DATI titoli{len(self.stati)} sec{len(self.sec)}")
         morto = {s.i for s in self.per_indice if self.oggi - s.giorno > 10}
         for anno in sorted(self.qualita):
             q = self.qualita[anno]
             vivi, morti = self.titoli_anno[anno] - morto, self.titoli_anno[anno] & morto
             con = self.titoli_righe[anno]
             pc = lambda a, b: f"{100 * a / b:.0f}%" if b else "-"
-            self.scrivi(f"A {anno} righe{q['righe']} note{q['note']} senza{pc(q['senza'], q['note'])} "
-                        f"neg{pc(q['negative'], q['note'] - q['senza'])} compra{q['compra']} "
-                        f"vicino{pc(q['compra vicino'], q['compra'])} "
-                        f"copreVivi{pc(len(con & vivi), len(vivi))}/{len(vivi)} "
-                        f"copreSpariti{pc(len(con & morti), len(morti))}/{len(morti)}")
-            if q["date"] or q["codice +P"]:
-                self.scrivi(f"C {anno} " + " ".join(f"{k}:{q[k]}" for k in (
-                    "codice +P", "codice +S", "codice +A", "codice -P", "codice -S", "codice -A",
-                    "P", "P vicino", "date", "riga=operazione", "riga=deposito",
-                    "deposito dopo riga", "deposito>riga+2")))
-        for era in ("prima", "dopo"):
-            n = self.ritardi[era, "tot"]
-            if n:
-                self.scrivi(f"G {era} n{n} prezzo uguale alla chiusura di k giorni prima: "
-                            + " ".join(f"{k}={100 * self.ritardi[era, k] / n:.1f}%" for k in range(6)))
+            self.scrivi(f"A {anno} " + " ".join(f"{k}{q[k]}" for k in (
+                            "righe", "note", "vecchie", "prezzo diverso", "buone"))
+                        + f" copreVivi{pc(len(con & vivi), len(vivi))}/{len(vivi)}"
+                        + f" copreSpariti{pc(len(con & morti), len(morti))}/{len(morti)}")
+        if PERIODO == "PROVA":
+            coppie = (("PCLN", "BKNG"), ("COH", "TPR"), ("UTX", "RTX"), ("FB", "META"))
+            self.scrivi("NOMI " + " ".join(f"{a}:{a in self.nomi_visti}/{b}:{b in self.nomi_visti}"
+                                           for a, b in coppie))
+            buone = sum(q["buone"] for q in self.qualita.values())
+            self.scrivi(f"ESITO: {'DATI ARRIVATI' if buone > 1000 else 'DATI INSUFFICIENTI'}, "
+                        f"{buone} acquisti riconosciuti")
         for e in self.esempi[:6]:
             self.scrivi("E " + e)
 

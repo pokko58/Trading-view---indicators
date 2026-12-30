@@ -2,6 +2,8 @@
 
 Fissati il 30/12/2026, prima di qualsiasi risultato reale. Solo soldi finti.
 
+**Versione 2 (30-31/12/2026).** I dati previsti all'inizio (Quiver su QuantConnect) richiedono una licenza a pagamento. Ora si usano quelli ufficiali e gratuiti della SEC, dal 2006. Nessun rendimento era stato visto, quindi periodi e soglie sono stati fissati di nuovo: con più anni si torna a t > 3, come nelle due prove precedenti.
+
 ## Idea e ragione economica
 Comprare azioni USA quando almeno due persone tra dirigenti e consiglieri comprano, con soldi loro e nello stesso mese, azioni della propria società. Chi dirige può vendere per tanti motivi (casa, tasse, diversificare), ma compra quasi solo se pensa che il prezzo salirà. Se lo fanno in più persone è meno probabile che sia un caso.
 
@@ -15,48 +17,44 @@ Comprare azioni USA quando almeno due persone tra dirigenti e consiglieri compra
 | Voce | Regola |
 |---|---|
 | Titoli | Azioni USA, prezzo almeno 5 $, scambi medi almeno 1 milione $ al giorno, almeno 252 giorni di storia. Società non USA escluse |
-| Acquisto valido | Azioni ricevute, prezzo pagato entro il 5% da una delle ultime 6 chiusure (esclude premi e opzioni), compratore persona fisica (esclusi fondi, trust, società) |
+| Acquisto valido | Modulo Form 4, codice ufficiale P (acquisto sul mercato), fatto da dirigente o consigliere persona fisica, comunicato entro 10 giorni. Il prezzo dichiarato deve stare entro il 10% dalla chiusura di quel giorno o del precedente |
 | Segnale | Almeno 2 persone diverse, almeno 10.000 $ ciascuna, negli ultimi 21 giorni di borsa. Se il prezzo è identico per tutti è scartato (piano aziendale o collocamento) |
-| Ritardo | Un acquisto si usa solo dopo 3 giorni di borsa: la legge ne concede 2 per comunicarlo |
+| Data usata | Quella di deposito alla SEC, quando il pubblico può leggerlo. Mai quella dell'acquisto |
 | Decisione | Una volta a settimana sui dati di venerdì, ordine all'apertura di martedì |
 | Portafoglio | 10.000 $, 20 posizioni da circa il 5%, precedenza a chi ha speso di più rispetto al valore della società, nessuna leva |
 | Uscita | Dopo 126 giorni di borsa (6 mesi), oppure dopo una chiusura il 30% sotto l'ingresso |
 | Costi | 0,10 / 0,25 / 0,50% per lato secondo gli scambi, più commissioni IBKR. OTTIMISTICO dimezza, STRESS raddoppia lo slippage |
 
 ## Periodi
-I dati di QuantConnect iniziano ad aprile 2014: meno dei 10-15 anni voluti, è un limite.
-- PROVA (2014-06/2022): solo qualità dei dati. Non compra e non mostra rendimenti, quindi non consuma nessun periodo.
-- IN_SAMPLE: luglio 2014 - 2021 (7 anni e mezzo).
-- OUT_OF_SAMPLE: 2022 - novembre 2026 (circa 40%), aperto una volta sola.
+- PROVA (2012): solo qualità dei dati. Non compra e non mostra rendimenti.
+- IN_SAMPLE: luglio 2006 - 2019 (13 anni e mezzo, circa due terzi).
+- OUT_OF_SAMPLE: 2020 - settembre 2026 (circa un terzo), aperto una volta sola.
 
 ## Controllo dei dati (PROVA): quando ci si ferma
-1. Le righe "neg" (vendite) devono esserci in ogni anno. Se prima del 2021 non si distinguono acquisti e vendite, il test non si fa.
-2. Dopo maggio 2021 i dati dicono il tipo di operazione. Nel 2022, `P vicino` diviso gli acquisti riconosciuti dal prezzo (`compra` per `vicino`) dice quanti sono acquisti veri; `P vicino` diviso `P` dice quanti ne perdiamo. La soglia del 5% si può cambiare solo per questo motivo e solo prima di vedere rendimenti.
-3. Le righe G dicono se la data è quella dell'operazione o della comunicazione. Se è quella dell'operazione e più del 5% delle comunicazioni arriva con oltre 4 giorni di ritardo, il paniere principale diventa "D tardi" (8 giorni di attesa).
-4. La copertura delle società poi sparite deve essere simile a quella delle altre: altrimenti c'è survivorship bias e il risultato vale meno.
+1. Se gli acquisti riconosciuti sono meno di 1.000 nel test, il collegamento tra nomi SEC e titoli non funziona e va corretto.
+2. Se "prezzo diverso" supera il 20% delle righe collegate, si controlla l'abbinamento prima di guardare i rendimenti.
+3. La copertura delle società poi sparite deve essere simile a quella delle altre.
+4. La riga NOMI controlla che i titoli rinominati abbiano il nome dell'epoca (PCLN, COH, UTX), altrimenti si perderebbero proprio quelli.
 
 ## Criteri di promozione IN_SAMPLE (servono tutti, costi BASE)
-1. Paniere D BASE meglio dell'universo al netto dei costi con **t > 2**.
+1. Paniere D BASE meglio dell'universo al netto dei costi con **t > 3**.
 2. Differenza D BASE - GEMELLI (titoli con scambi e calo simili, senza acquisti) con **t > 2**.
-3. Extra netto positivo sia nel 2014-2017 sia nel 2018-2021.
+3. Extra netto positivo sia nel 2006-2012 sia nel 2013-2019.
 4. Almeno 7 varianti vicine su 8 con extra netto positivo: uno, tre, 10g, 42g, dura63, dura252, liquide, tardi.
 5. D tardi (una settimana di attesa in più) conserva almeno metà dell'extra netto: se sparisce, il guadagno è di chi arriva prima di noi oppure è un errore di date.
 6. Il portafoglio batte il 95% dei 200 portafogli casuali.
 
-Solo se passano tutti si apre una volta l'OUT_OF_SAMPLE, che deve dare **t > 1,65** per D BASE netto e differenza positiva sui GEMELLI. Per il paper trading, sull'intero 2014-2026 il portafoglio deve anche superare l'S&P 500 con dividendi per rendimento e Sharpe, rendere almeno il 10% l'anno e restare in utile sull'universo con costi STRESS.
-
-### Perché t > 2 e non t > 3 come nelle due prove precedenti
-La soglia cambia perché sono pochi anni: con 7 anni e mezzo un t di 3 sarebbe quasi irraggiungibile anche per un effetto vero. In cambio la conferma sul secondo periodo ha una soglia propria. Per una strategia senza valore, la probabilità di superare t > 2 e poi t > 1,65 è circa 0,11%, simile a quella del solo t > 3 (0,13%). Rispetto a prima, quando dopo il t > 3 era prevista comunque la prova sul secondo periodo, il primo cancello è più facile: lo dichiaro. Le due strategie precedenti sarebbero state bocciate anche così (t -1,9 e 0,6).
+Solo se passano tutti si apre una volta l'OUT_OF_SAMPLE, che deve dare **t > 1,65** per D BASE netto e differenza positiva sui GEMELLI. Per il paper trading, sull'intero 2006-2026 il portafoglio deve anche superare l'S&P 500 con dividendi per rendimento e Sharpe, rendere almeno il 10% l'anno e restare in utile sull'universo con costi STRESS.
 
 ## Limiti noti
-- Pochi anni e quasi tutti di mercato in rialzo; l'effetto deve essere forte per vedersi.
-- Prima di maggio 2021 gli acquisti sono riconosciuti dal prezzo, non dal codice ufficiale.
-- Le vendite (paniere VENDITE) prima del 2021 possono includere azioni trattenute per le tasse: servono solo da informazione.
+- I dati SEC sono quelli scritti dai dirigenti nei moduli: possono contenere errori. Circa il 2% ha un simbolo mancante ed è perso.
+- I titoli si collegano per nome: chi ha sbagliato a scriverlo si perde, ma il controllo sul prezzo evita abbinamenti sbagliati.
+- La SEC non distingue qui gli acquisti programmati in anticipo da quelli decisi al momento.
 - Tasse e cambio euro/dollaro non inclusi.
 
 ## Collaudo fatto (dati finti, vero motore LEAN)
-- 292 ordini su 292 eseguiti al prezzo di apertura più lo slippage previsto, più 4 chiusure per titoli tolti dalla borsa.
-- 75 ingressi su 75 ricontrollati a parte: sempre almeno 2 persone e comunicazione già pubblica.
-- Vantaggio inserito apposta: trovato (t 9). Nessun vantaggio: t netto tra -0,3 e 1,7 in quattro prove.
-- Rialzo inserito solo nei due giorni dopo il primo acquisto, prima che sia usabile: non catturato (t 0,0).
-- Il controllo delle date distingue correttamente data dell'operazione e data della comunicazione.
+- 289 ordini controllati: 284 al prezzo di apertura più lo slippage previsto, 5 chiusure di titoli tolti dalla borsa.
+- 154 ingressi su 154 ricontrollati a parte: sempre almeno 2 persone e modulo già pubblico.
+- Vantaggio inserito apposta: trovato (t 9). Nessun vantaggio: t netto tra -0,4 e 1,4 in quattro prove.
+- Rialzo inserito solo nei due giorni dopo il primo acquisto, prima che sia usabile: non catturato (t 0,2).
+- Il motore scarica davvero i dati SEC dal nostro archivio GitHub, e i file sono identici all'originale.
