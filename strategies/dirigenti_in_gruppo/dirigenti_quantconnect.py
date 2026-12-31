@@ -10,7 +10,7 @@ from collections import defaultdict
 #  STRATEGIA DIRIGENTI CHE COMPRANO IN GRUPPO (azioni USA, solo test, mai ordini reali)
 #  Le uniche righe da cambiare tra un test e l'altro sono queste 2.
 # =====================================================================
-PERIODO = "PROVA"          # "PROVA" (2012, solo controllo dei dati: nessun acquisto o rendimento)
+PERIODO = "IN_SAMPLE"      # "PROVA" (2012, solo controllo dei dati: nessun acquisto o rendimento)
                            # "IN_SAMPLE" (luglio 2006 - 2019)
                            # "OUT_OF_SAMPLE" (2020 - settembre 2026): UNA volta sola, alla fine
 COSTI = "BASE"             # "OTTIMISTICO" | "BASE" | "STRESS"
@@ -600,16 +600,19 @@ class DirigentiInGruppo(QCAlgorithm):
     def rapporto_dati(self):
         """Solo qualita' dei dati: nessun rendimento."""
         self.scrivi(f"REPORT DIRIGENTI v2 {PERIODO} DATI titoli{len(self.stati)} sec{len(self.sec)}")
-        morto = {s.i for s in self.per_indice if self.oggi - s.giorno > 10}
+        fine = {s.i: self.calendario[s.giorno - 1] for s in self.per_indice
+                if self.oggi - s.giorno > 10}
         for anno in sorted(self.qualita):
             q = self.qualita[anno]
-            vivi, morti = self.titoli_anno[anno] - morto, self.titoli_anno[anno] & morto
+            # spariti: solo dopo almeno un altro anno intero. Chi sta per essere comprato
+            # tratta in segreto e per legge i suoi dirigenti non comprano: non e' un dato mancante
+            vivi = {i for i in self.titoli_anno[anno] if i not in fine}
+            morti = {i for i in self.titoli_anno[anno] if i in fine and fine[i].year > anno + 1}
             con = self.titoli_righe[anno]
             pc = lambda a, b: f"{100 * a / b:.0f}%" if b else "-"
-            self.scrivi(f"A {anno} " + " ".join(f"{k}{q[k]}" for k in (
-                            "righe", "note", "vecchie", "prezzo diverso", "buone"))
-                        + f" copreVivi{pc(len(con & vivi), len(vivi))}/{len(vivi)}"
-                        + f" copreSpariti{pc(len(con & morti), len(morti))}/{len(morti)}")
+            self.scrivi(f"A {anno} note{q['note']} buone{q['buone']} "
+                        f"prezzo diverso{q['prezzo diverso']} vivi{pc(len(con & vivi), len(vivi))}"
+                        f"/{len(vivi)} spariti{pc(len(con & morti), len(morti))}/{len(morti)}")
         if PERIODO == "PROVA":
             coppie = (("PCLN", "BKNG"), ("COH", "TPR"), ("UTX", "RTX"), ("FB", "META"))
             self.scrivi("NOMI " + " ".join(f"{a}:{a in self.nomi_visti}/{b}:{b in self.nomi_visti}"

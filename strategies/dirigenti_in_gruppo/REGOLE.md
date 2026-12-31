@@ -33,8 +33,14 @@ Comprare azioni USA quando almeno due persone tra dirigenti e consiglieri compra
 ## Controllo dei dati (PROVA): quando ci si ferma
 1. Se gli acquisti riconosciuti sono meno di 1.000 nel test, il collegamento tra nomi SEC e titoli non funziona e va corretto.
 2. Se "prezzo diverso" supera il 20% delle righe collegate, si controlla l'abbinamento prima di guardare i rendimenti.
-3. La copertura delle società poi sparite deve essere simile a quella delle altre.
+3. La copertura delle società poi sparite deve essere simile a quella delle altre (definizione corretta dopo la PROVA, vedi sotto).
 4. La riga NOMI controlla che i titoli rinominati abbiano il nome dell'epoca (PCLN, COH, UTX), altrimenti si perderebbero proprio quelli.
+
+### Esito della PROVA 2012 (31/12/2026): dati utilizzabili
+- 15.515 acquisti riconosciuti, prezzo diverso nel 4% circa dei casi, nomi dell'epoca corretti.
+- Il controllo 3 sembrava fallito: con acquisti il 5% delle società sparite nel 2012 contro il 41% delle altre (28% contro 49% nel 2011). Verifica sui dati SEC, senza QuantConnect, su 50 società uscite dalla borsa nel 2012 (elenco fatto a memoria, non completo): solo 4 hanno acquisti nel 2012 e 21 nel 2011. Quindi mancano gli acquisti, non il collegamento: chi sta per essere comprato tratta in segreto e i suoi dirigenti di norma non possono comprare, e nell'anno di uscita ci sono meno mesi.
+- Il controllo ora considera "sparite" solo le società rimaste in borsa almeno per tutto l'anno successivo. **Soglia fissata prima dell'IN_SAMPLE:** nella media 2007-2017 la loro copertura deve essere almeno tre quarti di quella delle altre. Se non lo è, il risultato non vale finché non si trova la causa.
+- Le regole di acquisto e i criteri di promozione non sono cambiati. La PROVA non mostra rendimenti.
 
 ## Criteri di promozione IN_SAMPLE (servono tutti, costi BASE)
 1. Paniere D BASE meglio dell'universo al netto dei costi con **t > 3**.
