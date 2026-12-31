@@ -1,0 +1,34 @@
+# Cosa avevano in comune i titoli vincenti: regole fissate prima dei risultati (31/12/2026)
+
+File: `vincenti_quantconnect.py` (QuantConnect, piano gratuito). È uno studio: non compra niente.
+
+## Domanda
+Quali caratteristiche, **note prima della salita**, distinguono le azioni che hanno reso almeno il 20% l'anno per 5 anni (10.000 che diventano 24.883) da tutte le altre?
+
+## Come funziona
+- Una fotografia l'anno a fine aprile, dal 2000 al 2014, di tutte le azioni di società USA con almeno un anno di storia, prezzo >= 5 $ e scambi medi >= 1 mln $/giorno. Sono comprese quelle poi fallite, acquisite o delistate.
+- Cinque anni dopo si guarda il rendimento, dividendi compresi. Chi esce dalla Borsa resta fermo all'ultimo prezzo.
+- 17 tratti, più tre gruppi: tutti i tratti insieme, tecnologia, i filtri iniziali di Luca. Per ogni tratto si prende il 20% dei titoli con il valore più alto.
+- Le righe `(DOPO)` usano la crescita futura: servono a capire, non a scegliere.
+
+## Quando un tratto "regge"
+Tutte queste condizioni insieme:
+1. gruppo A (fotografie 2000-2004): probabilità di trovare un vincente almeno 1,25 volte quella generale, e rendimento medio superiore;
+2. lo stesso nel gruppo B (2009-2014), che non ha anni in comune con A;
+3. probabilità superiore a quella generale in almeno tre fotografie su quattro;
+4. aumento superiore a quello che un tratto inventato raggiunge solo 3 volte su 1000 (500 tratti a caso).
+
+`SCELTI IN A`: i tratti buoni nel solo gruppo A, uniti a pesi uguali e giudicati su B.
+
+## Cosa NON dimostra
+- Un tratto che regge è un'ipotesi, non una strategia: mancano costi, portafoglio e uscite. Va scritta una strategia e giudicata una volta sola sul 2020-2026, mai guardato finora.
+- Le finestre di 5 anni si sovrappongono: 15 fotografie valgono circa 3-4 periodi indipendenti.
+- Gli anni 2004-2019 non sono del tutto puliti: alcuni tratti sono già stati visti nei test precedenti.
+- I tratti a caso non si muovono in gruppo come i titoli veri (per esempio tutti i piccoli insieme): il confronto è quindi un po' generoso.
+- La copertura dei bilanci prima del 2004 è da verificare: la riga `F` di ogni anno la mostra.
+- Nazione e settore potrebbero essere quelli attribuiti oggi. Un crollo dell'ultimo giorno prima del delisting può sfuggire.
+
+## Controlli sul codice (dati finti)
+- Motore LEAN 2.5.18356: fotografia 2009 con 227 titoli, 30,4% di vincenti, media x2,03; il calcolo separato dà 227, 30,4%, x2,04.
+- Il legame inserito apposta viene trovato. In 4 serie casuali di soli dati a caso nessun tratto supera l'esame.
+- Questi numeri provano il codice, non dicono nulla sul mercato.
