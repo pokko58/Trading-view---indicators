@@ -1,0 +1,8 @@
+2022-03-01 00:00:00 Launching analysis for 564fa8c1ac3aeecc3b73a59ff73668a8 with LEAN Engine v2.5.0.0.18381
+2022-03-01 00:00:00 MODO A (elenco, modo vecchio): chiamate 0, righe 0
+2022-03-01 00:00:00 MODO B (elenco, modo nuovo): chiamate 0, righe 0
+2022-03-01 00:00:00 MODO C (titolo per titolo): chiamate 0, righe 0
+2022-03-01 00:00:00 MODO K (controllo Congresso): chiamate 0, righe 0
+2022-03-01 00:00:00 ESITO: NESSUN DATO SUI DIRIGENTI
+2022-03-01 00:00:00 Runtime Error: The current user does not have a subscription for JPM,#0,JPM,Daily,QuiverInsiderTrading,Trade,Adjusted,OpenInterest data.Please license the dataset from https://qnt.co/datasets for your organization. in CloudDataPermissionManager.cs:line 104
+2022-03-01 00:00:00 Algorithm Id:(564fa8c1ac3aeecc3b73a59ff73668a8) completed in 0.36 seconds at 0k data points per second. Processing total of 0 data points.
