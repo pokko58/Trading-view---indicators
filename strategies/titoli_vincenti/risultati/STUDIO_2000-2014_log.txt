@@ -1,0 +1,73 @@
+1998-06-01 00:00:00 Launching analysis for 5d818af34f468846f926bcc77972e17a with LEAN Engine v2.5.0.0.18387
+2019-06-01 00:00:00 REPORT VINCENTI v4 STUDIO titoli5825 nonUSA754 anomalie66 confermati149
+2019-06-01 00:00:00 F 2000 n1175 vinc18.2% media x1.64 mediana x1.36 SPY x0.88 crolli21% usciti5% dati92% min0% NVRx14 RYLx13 CHCSx12 ADVPx12
+2019-06-01 00:00:00 F 2001 n1197 vinc22.3% media x1.87 mediana x1.59 SPY x1.17 crolli10% usciti8% dati92% min0% HOCx11 USGx11 CTSHx10 CELGx10
+2019-06-01 00:00:00 F 2002 n1339 vinc19.6% media x1.84 mediana x1.57 SPY x1.47 crolli7% usciti11% dati98% min85% BLUDx21 CELGx12 CTSHx12 CLFx10
+2019-06-01 00:00:00 F 2003 n1234 vinc28.2% media x2.17 mediana x1.73 SPY x1.66 crolli6% usciti13% dati98% min84% AAPLx25 SWNx22 MONx16 JOYGx14
+2019-06-01 00:00:00 F 2004 n1656 vinc4.0% media x1.05 mediana x0.93 SPY x0.84 crolli25% usciti15% dati98% min84% SWNx11 ISRGx10 AAPLx9 ILMNx8
+2019-06-01 00:00:00 F 2005 n1661 vinc7.5% media x1.40 mediana x1.27 SPY x1.15 crolli11% usciti14% dati98% min83% PCLNx11 NFLXx9 ISRGx8 TRAx8
+2019-06-01 00:00:00 F 2006 n1872 vinc5.3% media x1.23 mediana x1.12 SPY x1.13 crolli15% usciti15% dati97% min83% PCLNx22 NFLXx8 TRAx7 DECKx7
+2019-06-01 00:00:00 F 2007 n1973 vinc4.3% media x1.10 mediana x1.00 SPY x1.03 crolli19% usciti14% dati97% min83% PCLNx13 GMCRx10 ALXNx8 CMGx6
+2019-06-01 00:00:00 F 2008 n1922 vinc10.9% media x1.49 mediana x1.31 SPY x1.27 crolli9% usciti13% dati97% min83% VRUSx19 LCAPAx13 REGNx10 GMCRx8
+2019-06-01 00:00:00 F 2009 n1635 vinc44.6% media x2.72 mediana x2.33 SPY x2.40 crolli2% usciti13% dati98% min86% VRUSx29 LCAPAx25 REGNx23 URIx16
+2019-06-01 00:00:00 F 2010 n1897 vinc20.9% media x1.94 mediana x1.70 SPY x1.93 crolli4% usciti15% dati98% min87% MKLx29 MDVx23 REGNx19 LMTRx12
+2019-06-01 00:00:00 F 2011 n1926 vinc12.9% media x1.61 mediana x1.48 SPY x1.73 crolli9% usciti16% dati98% min86% MDVx9 DPZx8 REGNx8 HAx8
+2019-06-01 00:00:00 F 2012 n1911 vinc23.2% media x1.94 mediana x1.76 SPY x1.91 crolli5% usciti17% dati97% min86% NFLXx11 HAx11 TSLAx10 DLPHx9
+2019-06-01 00:00:00 F 2013 n1997 vinc18.1% media x1.81 mediana x1.59 SPY x1.84 crolli6% usciti18% dati97% min86% NVDAx18 ABMDx16 ANACx14 DLPHx12
+2019-06-01 00:00:00 F 2014 n2186 vinc11.6% media x1.55 mediana x1.38 SPY x1.72 crolli9% usciti20% dati97% min84% TREEx12 ABMDx11 NVDAx10 DLPHx9
+2019-06-01 00:00:00 CASO 500 tratti inventati: passano0.0% aumento 95%x1.08 99.7%x1.11 max x1.11
+2019-06-01 00:00:00 T PICCOLA | A x1.28 +1.4%/a | B x1.01 -0.8%/a | anni x1.13 -0.2%/a 11/15 mediana-0.15 crolli17% n341
+2019-06-01 00:00:00 T UTILI/P | A x1.32 +4.0%/a | B x1.10 +0.7%/a | anni x1.16 +1.6%/a 10/15 mediana+0.12 crolli9% n340
+2019-06-01 00:00:00 T FCF/P | A x1.22 +3.9%/a | B x1.15 +1.3%/a | anni x1.15 +1.8%/a 9/15 mediana+0.13 crolli8% n340
+2019-06-01 00:00:00 T PATRIM/P | A x1.44 +4.7%/a | B x1.00 +1.0%/a | anni x1.15 +1.8%/a 9/15 mediana+0.12 crolli9% n340
+2019-06-01 00:00:00 T VENDITE/P | A x1.52 +5.6%/a | B x1.31 +2.0%/a | anni x1.38 +3.1%/a 12/15 mediana+0.18 crolli8% n340 REGGE
+2019-06-01 00:00:00 T ROIC | A x0.84 -1.2%/a | B x1.15 +0.7%/a | anni x1.05 +0.3%/a 10/15 mediana-0.02 crolli9% n295
+2019-06-01 00:00:00 T LORDO/ATT | A x0.94 -0.0%/a | B x1.16 +0.7%/a | anni x1.12 +0.9%/a 11/15 mediana+0.02 crolli9% n291
+2019-06-01 00:00:00 T MARG FCF | A x0.76 -1.5%/a | B x0.88 -0.4%/a | anni x0.81 -1.0%/a 2/15 mediana-0.02 crolli10% n339
+2019-06-01 00:00:00 T CRESC 1a | A x0.83 -3.2%/a | B x0.88 -1.4%/a | anni x0.92 -1.6%/a 6/15 mediana-0.22 crolli17% n336
+2019-06-01 00:00:00 T CRESC 3a | A x1.11 -0.4%/a | B x1.03 +0.4%/a | anni x1.06 -0.0%/a 11/13 mediana-0.09 crolli13% n320
+2019-06-01 00:00:00 T POCO DEB | A x0.75 -4.2%/a | B x0.93 -1.0%/a | anni x0.92 -1.6%/a 7/15 mediana-0.23 crolli15% n340
+2019-06-01 00:00:00 T POCO INV | A x1.09 +1.1%/a | B x1.09 +0.5%/a | anni x1.09 +0.6%/a 9/15 mediana+0.04 crolli11% n338
+2019-06-01 00:00:00 T RIACQUISTI | A x1.08 +2.3%/a | B x1.28 +1.9%/a | anni x1.17 +1.7%/a 10/15 mediana+0.13 crolli7% n340
+2019-06-01 00:00:00 T RICERCA | A x0.54 -7.5%/a | B x1.18 +1.6%/a | anni x0.95 -1.5%/a 8/15 mediana-0.22 crolli18% n339
+2019-06-01 00:00:00 T MOMENTUM | A x0.98 -1.7%/a | B x0.88 -2.1%/a | anni x0.93 -1.6%/a 8/15 mediana-0.17 crolli16% n341
+2019-06-01 00:00:00 T VIC MAX | A x1.18 +2.3%/a | B x0.81 -1.4%/a | anni x0.93 +0.2%/a 5/15 mediana+0.05 crolli7% n341
+2019-06-01 00:00:00 T CALMA | A x1.13 +2.3%/a | B x0.85 +0.0%/a | anni x0.92 +0.9%/a 4/15 mediana+0.17 crolli3% n341
+2019-06-01 00:00:00 T TUTTI INSIEME | A x1.22 +3.2%/a | B x1.09 +0.6%/a | anni x1.12 +1.5%/a 10/15 mediana+0.11 crolli7% n340
+2019-06-01 00:00:00 T TECNOLOGIA | A x0.58 -7.0%/a | B x1.18 +0.4%/a | anni x0.93 -2.0%/a 6/15 mediana-0.17 crolli13% n245
+2019-06-01 00:00:00 T FILTRI LUCA | A x0.59 -2.2%/a | B x1.09 -0.3%/a | anni x0.97 -0.4%/a 6/13 mediana-0.05 crolli8% n43
+2019-06-01 00:00:00 T (DOPO) VENDITE | A x1.78 +6.6%/a | B x1.65 +6.1%/a | anni x1.78 +6.3%/a 15/15 mediana+0.31 crolli8% n289 REGGE
+2019-06-01 00:00:00 T (DOPO) UTILI | A x2.32 +11.5%/a | B x1.88 +7.6%/a | anni x2.18 +9.3%/a 15/15 mediana+0.66 crolli2% n246 REGGE
+2019-06-01 00:00:00 SCELTI IN A PICCOLA,UTILI/P,PATRIM/P,VENDITE/P | A x1.54 +5.6%/a | B x1.13 +1.0%/a prob24.7% contro21.9% crolli6%
+2019-06-01 00:00:00 SETTORI SCELTI IN A, visti in B: PICCOLA,UTILI/P,PATRIM/P,VENDITE/P | scelte2303 vincenti543
+2019-06-01 00:00:00 S MATERIE PRIME scelte133 vincenti30 (22.6%) | tutto il settore 489 (17.8%)
+2019-06-01 00:00:00 S CONSUMI CICLICI scelte274 vincenti66 (24.1%) | tutto il settore 1327 (26.4%)
+2019-06-01 00:00:00 S FINANZA scelte419 vincenti78 (18.6%) | tutto il settore 1522 (16.4%)
+2019-06-01 00:00:00 S IMMOBILIARE scelte58 vincenti6 (10.3%) | tutto il settore 752 (12.1%)
+2019-06-01 00:00:00 S CONSUMI DI BASE scelte107 vincenti31 (29.0%) | tutto il settore 520 (24.6%)
+2019-06-01 00:00:00 S SALUTE scelte168 vincenti65 (38.7%) | tutto il settore 1218 (29.8%)
+2019-06-01 00:00:00 S SERVIZI PUBBLICI scelte78 vincenti19 (24.4%) | tutto il settore 390 (14.4%)
+2019-06-01 00:00:00 S COMUNICAZIONI scelte72 vincenti15 (20.8%) | tutto il settore 424 (23.3%)
+2019-06-01 00:00:00 S ENERGIA scelte86 vincenti30 (34.9%) | tutto il settore 659 (12.9%)
+2019-06-01 00:00:00 S INDUSTRIA scelte493 vincenti134 (27.2%) | tutto il settore 1764 (23.8%)
+2019-06-01 00:00:00 S TECNOLOGIA scelte224 vincenti35 (15.6%) | tutto il settore 1496 (25.3%)
+2019-06-01 00:00:00 S SENZA SETTORE scelte191 vincenti34 (17.8%) | tutto il settore 991 (13.1%)
+2019-06-01 00:00:00 SETTORI CRITERI TROVATI, tutti gli anni: VENDITE/P | scelte5100 vincenti1115
+2019-06-01 00:00:00 S MATERIE PRIME scelte348 vincenti81 (23.3%) | tutto il settore 1038 (18.6%)
+2019-06-01 00:00:00 S CONSUMI CICLICI scelte1206 vincenti258 (21.4%) | tutto il settore 3032 (19.9%)
+2019-06-01 00:00:00 S FINANZA scelte248 vincenti61 (24.6%) | tutto il settore 3209 (11.2%)
+2019-06-01 00:00:00 S IMMOBILIARE scelte28 vincenti4 (14.3%) | tutto il settore 1535 (14.4%)
+2019-06-01 00:00:00 S CONSUMI DI BASE scelte361 vincenti70 (19.4%) | tutto il settore 1160 (17.8%)
+2019-06-01 00:00:00 S SALUTE scelte374 vincenti125 (33.4%) | tutto il settore 2820 (20.5%)
+2019-06-01 00:00:00 S SERVIZI PUBBLICI scelte221 vincenti29 (13.1%) | tutto il settore 925 (10.2%)
+2019-06-01 00:00:00 S COMUNICAZIONI scelte126 vincenti24 (19.0%) | tutto il settore 966 (14.6%)
+2019-06-01 00:00:00 S ENERGIA scelte259 vincenti75 (29.0%) | tutto il settore 1336 (19.6%)
+2019-06-01 00:00:00 S INDUSTRIA scelte1225 vincenti287 (23.4%) | tutto il settore 3780 (17.8%)
+2019-06-01 00:00:00 S TECNOLOGIA scelte384 vincenti55 (14.3%) | tutto il settore 3674 (15.2%)
+2019-06-01 00:00:00 S SENZA SETTORE scelte320 vincenti46 (14.4%) | tutto il settore 2106 (10.7%)
+2019-06-01 00:00:00 DOPO A mediane: vincenti vendite+15.3%/a prezzo/vendite+12.4%/a utili+24.8%/a | altri vendite+8.5%/a prezzo/vendite-6.6%/a utili+6.1%/a
+2019-06-01 00:00:00 DOPO B mediane: vincenti vendite+8.4%/a prezzo/vendite+15.1%/a utili+13.6%/a | altri vendite+4.6%/a prezzo/vendite+0.9%/a utili+3.0%/a
+2019-06-01 00:00:00 DOPO tutti mediane: vincenti vendite+10.7%/a prezzo/vendite+14.0%/a utili+17.1%/a | altri vendite+5.5%/a prezzo/vendite-2.9%/a utili+2.9%/a
+2019-06-01 00:00:00 SUPERATI VENDITE/P
+2019-06-01 00:00:00 FINE REPORT
+2019-06-01 00:00:00 Algorithm Id:(5d818af34f468846f926bcc77972e17a) completed in 321.11 seconds at 117k data points per second. Processing total of 37,536,708 data points.
