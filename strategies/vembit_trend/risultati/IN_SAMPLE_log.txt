@@ -1,0 +1,30 @@
+TRADE 69 per anno 11.0 win 0.51 medio 13.06% vincita 33.33% perdita -7.81% PF 4.39 t (mesi) 2.45 durata giorni 25.5
+perdite di fila 5 | senza i 5 migliori 5.02% | stop toccati 0.28
+BTC 35 medio 9.46%
+ETH 34 medio 16.76%
+2018 2020 33 medio 18.53%
+2021 2024 36 medio 8.04%
+ottimistico 13.08% stress 12.21%
+TENERE FERMO 50/50 {'cagr': 0.336, 'dd': -0.879, 'sharpe': 0.771, 'sortino': 1.087, 'vol': 0.766}
+rischio 0.01 {'cagr': 0.144, 'dd': -0.164, 'sharpe': 1.067, 'sortino': 1.521, 'vol': 0.135} | stress {'cagr': 0.134, 'dd': -0.169, 'sharpe': 0.99, 'sortino': 1.399, 'vol': 0.136}
+rischio 0.02 {'cagr': 0.285, 'dd': -0.313, 'sharpe': 1.067, 'sortino': 1.521, 'vol': 0.27} | stress {'cagr': 0.261, 'dd': -0.321, 'sharpe': 0.99, 'sortino': 1.399, 'vol': 0.272}
+rischio 0.03 {'cagr': 0.415, 'dd': -0.445, 'sharpe': 1.067, 'sortino': 1.521, 'vol': 0.405} | stress {'cagr': 0.374, 'dd': -0.457, 'sharpe': 0.99, 'sortino': 1.399, 'vol': 0.408}
+rischio 0.05 {'cagr': 0.608, 'dd': -0.665, 'sharpe': 1.067, 'sortino': 1.521, 'vol': 0.675} | stress {'cagr': 0.527, 'dd': -0.681, 'sharpe': 0.99, 'sortino': 1.399, 'vol': 0.681}
+anni a rischio 1% {2018: -5.3, 2019: 11.8, 2020: 40.5, 2021: 36.6, 2022: -2.4, 2023: 8.8, 2024: 7.7}
+percentile contro spostamenti a caso 0.994
+{'N': 60} medio 9.27% sharpe 1.04 True
+{'N': 180} medio 12.86% sharpe 1.01 True
+{'N': 240} medio 10.86% sharpe 0.83 True
+{'M': 30} medio 7.53% sharpe 1.12 True
+{'M': 90} medio 17.78% sharpe 0.97 True
+{'M': 120} medio 21.84% sharpe 0.96 True
+{'S': 0.05} medio 10.63% sharpe 1.11 True
+{'S': 0.15} medio 13.61% sharpe 1.05 True
+{'tf': '1h', 'N': 480, 'M': 240} medio 12.78% sharpe 1.04 True
+{'tf': '1D', 'N': 20, 'M': 10} medio 16.51% sharpe 0.95 True
+varianti ok 10
+stesse 120/60 candele ma a 15 min BTC 615 lordo 0.192% netto 0.132%
+stesse 120/60 candele ma a 15 min ETH 582 lordo 0.683% netto 0.623%
+finestre 30 giorni in guadagno 0.42
+finestre 90 giorni in guadagno 0.61
+finestre 180 giorni in guadagno 0.74

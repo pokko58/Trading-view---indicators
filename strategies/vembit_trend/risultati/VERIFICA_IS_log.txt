@@ -1,0 +1,9 @@
+trade 69 win 0.51 medio netto 13.06% senza i 5 migliori 5.02% {'size': {'BTC': 35, 'ETH': 34}, 'mean': {'BTC': 0.0946, 'ETH': 0.1676}}
+t per mese 2.45
+rischio 0.01 {'finale': 22739, 'cagr': np.float64(0.14), 'dd': np.float64(-0.121), 'sharpe': np.float64(1.18)} | stress {'finale': 21530, 'cagr': np.float64(0.13), 'dd': np.float64(-0.125), 'sharpe': np.float64(1.1)}
+rischio 0.02 {'finale': 45811, 'cagr': np.float64(0.276), 'dd': np.float64(-0.192), 'sharpe': np.float64(1.25)} | stress {'finale': 41286, 'cagr': np.float64(0.255), 'dd': np.float64(-0.199), 'sharpe': np.float64(1.16)}
+rischio 0.03 {'finale': 84592, 'cagr': np.float64(0.407), 'dd': np.float64(-0.27), 'sharpe': np.float64(1.3)} | stress {'finale': 72823, 'cagr': np.float64(0.374), 'dd': np.float64(-0.28), 'sharpe': np.float64(1.21)}
+tenere fermo 50/50 {'finale': 50850, 'cagr': np.float64(0.297), 'dd': np.float64(-0.881), 'sharpe': np.float64(0.73)}
+anni, rischio 1% {2018: -5.0, 2019: 11.8, 2020: 39.3, 2021: 34.5, 2022: -2.2, 2023: 8.7, 2024: 7.6}
+percentile contro spostamenti a caso 1.0
+finestre in guadagno {30: 0.42, 90: 0.61, 180: 0.74}
