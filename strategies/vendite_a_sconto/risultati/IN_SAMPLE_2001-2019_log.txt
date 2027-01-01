@@ -1,0 +1,43 @@
+1999-11-09 00:00:00 Launching analysis for 58eff1c8ac41afb772b99e3990c8e89f with LEAN Engine v2.5.0.0.18387
+1999-11-09 00:00:00 Algorithm starting warm up...
+1999-12-02 00:00:00 Processing algorithm warm-up request 5%...
+2000-01-04 00:00:00 Processing algorithm warm-up request 13%...
+2000-02-02 00:00:00 Processing algorithm warm-up request 20%...
+2000-03-08 00:00:00 Processing algorithm warm-up request 28%...
+2000-04-13 00:00:00 Processing algorithm warm-up request 37%...
+2000-05-10 00:00:00 Processing algorithm warm-up request 43%...
+2000-06-23 00:00:00 Processing algorithm warm-up request 54%...
+2000-08-04 00:00:00 Processing algorithm warm-up request 64%...
+2000-09-15 00:00:00 Processing algorithm warm-up request 74%...
+2000-10-21 00:00:00 Processing algorithm warm-up request 82%...
+2000-11-30 00:00:00 Processing algorithm warm-up request 92%...
+2001-01-02 00:00:00 Algorithm finished warming up.
+2020-01-01 00:00:00 REPORT VENDITE v1 IN_SAMPLE BASE titoli5936 anomalie48 confermati137 sospetti63
+2020-01-01 00:00:00 STRATEGIA mesi227 CAGR11.7% vol21.9% sharpe0.52 sortino0.80 calo_mensile-58% calmar0.20
+2020-01-01 00:00:00 SPY mesi227 CAGR6.8% vol15.9% sharpe0.36 sortino0.51 calo_mensile-53% calmar0.13
+2020-01-01 00:00:00 MSCI WORLD mesi94 CAGR10.0% vol11.8% sharpe0.76 sortino1.11 calo_mensile-14% calmar0.70
+2020-01-01 00:00:00 FINE cap83172 calo_giornaliero-60% beta1.18 alpha4.6%/a comm99 rifiutati0 in_portafoglio29
+2020-01-01 00:00:00 CASO la copia simulata (81853) batte91% dei portafogli a caso 5/50/95 40166/59318/88610
+2020-01-01 00:00:00 OPER chiuse38 vinte45% mediaV437% mediaP-44% PF7.99 extraSPY139.6% t1.6 giorni2059
+2020-01-01 00:00:00 REVISIONI 2001:1171/0 2001:1189/26 2002:1334/26 2003:1232/28 2004:1651/30 2005:1654/30 2006:1867/30 2007:1966/28 2008:1910/28 2009:1617/18 2010:1883/30 2011:1906/29 2012:1891/29 2013:1973/30 2014:2143/30 2015:2264/30 2016:2223/28 2017:2336/29 2018:2351/27 2019:2280/27
+2020-01-01 00:00:00 P UNIVERSO CAGR9.6% giri23%
+2020-01-01 00:00:00 P BASE 20% CAGR12.5% giri40% extra+3.2%/a t2.3 | 2001-2009 +6.9 t3.0 | 2010-2019 -0.2 t-0.1
+2020-01-01 00:00:00 P piu' a sconto 10% CAGR13.1% giri45% extra+4.1%/a t2.3 | 2001-2009 +8.5 t3.0 | 2010-2019 +0.1 t0.0
+2020-01-01 00:00:00 P 30% CAGR11.9% giri35% extra+2.4%/a t2.2 | 2001-2009 +5.4 t2.9 | 2010-2019 -0.2 t-0.2
+2020-01-01 00:00:00 P solo grandi CAGR11.2% giri37% extra+1.4%/a t1.1 | 2001-2009 +3.5 t1.5 | 2010-2019 -0.4 t-0.3
+2020-01-01 00:00:00 P solo piccole CAGR12.9% giri48% extra+4.0%/a t2.1 | 2001-2009 +8.6 t2.9 | 2010-2019 -0.2 t-0.1
+2020-01-01 00:00:00 P senza finanza CAGR12.4% giri40% extra+3.2%/a t2.1 | 2001-2009 +7.1 t2.9 | 2010-2019 -0.3 t-0.2
+2020-01-01 00:00:00 P con stop -30% CAGR10.0% giri69% extra+0.1%/a t0.0 | 2001-2009 +5.3 t1.7 | 2010-2019 -4.7 t-2.8
+2020-01-01 00:00:00 P CARE 20% CAGR5.2% giri39% extra-3.7%/a t-2.1 | 2001-2009 -7.1 t-2.3 | 2010-2019 -0.7 t-0.4
+2020-01-01 00:00:00 P COPIA CAGR11.7% giri6% extra+2.5%/a t1.2 | 2001-2009 +3.5 t1.1 | 2010-2019 +1.6 t0.6
+2020-01-01 00:00:00 ANNI strategia/SPY 2001:22/-9 2002:-13/-20 2003:40/24 2004:22/10 2005:25/7 2006:13/14 2007:-8/4 2008:-33/-34 2009:36/25 2010:20/14 2011:11/2 2012:24/17 2013:36/28 2014:13/14 2015:-4/-0 2016:19/14 2017:17/22 2018:-7/-5 2019:19/26
+2020-01-01 00:00:00 M 117 -76 -80 186 4 -17 33 -3 -178 86 112 74 48 51 53 8 -82 -63 -160 -6 -58 25 80 -11 -73 -60 11 92 123 69 32 88 -23 30 27 45 -15 44 -7 -47 13 30 -12 -11 61 25 117 15 -5 29 
+2020-01-01 00:00:00 M -23 -25 79 22 78 30 0 -56 65 38 77 -24 32 8 3 -23 -41 18 10 23 37 8 54 3 9 45 42 -27 -80 -7 -16 6 -72 -26 21 -46 9 22 7 -120 -23 74 -115 -211 -143 197 -54 -163 136 175 98 
+2020-01-01 00:00:00 M -43 124 -15 18 -33 36 82 -59 25 87 52 -107 -35 88 -54 69 36 32 75 30 60 57 -6 -28 36 -60 -63 -153 224 35 19 85 22 27 -39 -96 57 -6 53 39 18 3 68 102 1 23 -34 51 -14 84 -42 
+2020-01-01 00:00:00 M 54 -5 98 5 -71 57 39 10 32 22 -50 70 -72 95 -5 16 -11 68 11 -29 35 -13 -11 -54 3 42 -4 -66 -88 35 26 -6 5 -19 36 31 23 -19 143 20 -25 9 -48 24 4 39 -10 6 97 51 27 -5 36 -56 
+2020-01-01 00:00:00 M -36 75 51 -4 39 36 -32 -69 4 -98 108 1 -6 -2 -58 61 5 -35 25 73 10 
+2020-01-01 00:00:00 T -46 21 -36 -36 -18 -17 28 5 -56 -63 46 61 -19 -56 260 -10 -90 -42 -77 -67 -5 389 242 -74 84 -85 -42 -13 374 308 -27 387 81 1562 3140 423 -52 23 
+2020-01-01 00:00:00 FINE REPORT
+2020-01-01 00:00:00 Algorithm Id:(58eff1c8ac41afb772b99e3990c8e89f) completed in 383.49 seconds at 98k data points per second. Processing total of 37,577,644 data points.
+2020-01-01 00:00:00 Due to numerical precision issues in the factor file, data for the following symbols was adjust to a later starting date: [PTGI, 12/30/2050], [URTH, 1/11/2012]
+2020-01-01 00:00:00 The starting dates for the following symbols have been adjusted to match their map files first date: [URTH, 2012-01-12]
