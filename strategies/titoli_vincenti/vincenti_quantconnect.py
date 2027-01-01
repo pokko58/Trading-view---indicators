@@ -10,7 +10,7 @@ from collections import defaultdict
 #  hanno reso almeno il 20% l'anno per 5 anni? (solo studio: non compra niente)
 #  L'unica riga da cambiare e' questa.
 # =====================================================================
-PERIODO = "PROVA"          # "PROVA" (2008-2010, controlla solo i dati, nessun risultato)
+PERIODO = "STUDIO"         # "PROVA" (2008-2010, controlla solo i dati, nessun risultato)
                            # "STUDIO" (fotografie 2000-2014, risultati fino ad aprile 2019)
 # =====================================================================
 
@@ -229,7 +229,7 @@ class TitoliVincenti(QCAlgorithm):
             debito = debito if debito == debito else 0.0
             cassa = cassa if cassa == cassa else 0.0
         if vendite == vendite:
-            ricerca = ricerca if ricerca == ricerca else 0.0
+            ricerca = abs(ricerca) if ricerca == ricerca else 0.0     # qui le spese hanno il meno
         if libero == libero and emesse != emesse:
             emesse = 0.0
         cresc1 = dividi(vendite, prima[0]) - 1
@@ -333,7 +333,7 @@ class TitoliVincenti(QCAlgorithm):
             self.scrivi("ERRORI " + str(dict(list(self.errori.items())[:3]))[:300])
         if PERIODO == "PROVA":
             return
-        self.scrivi(f"REPORT VINCENTI v3 {PERIODO} titoli{len(self.stati)} nonUSA{len(self.esclusi)} "
+        self.scrivi(f"REPORT VINCENTI v4 {PERIODO} titoli{len(self.stati)} nonUSA{len(self.esclusi)} "
                     f"anomalie{self.anomalie} confermati{self.confermati}")
         for a, r in sorted(self.finiti.items()):
             copre = np.isfinite(r["pos"]).mean(axis=1)
