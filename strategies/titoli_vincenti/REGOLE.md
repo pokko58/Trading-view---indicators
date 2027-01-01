@@ -20,6 +20,13 @@ Tutte queste condizioni insieme:
 
 `SCELTI IN A`: i tratti buoni nel solo gruppo A, uniti a pesi uguali e giudicati su B.
 
+## Divisione per settore (aggiunta il 01/01/2027, prima di qualsiasi risultato)
+I criteri si cercano su tutto il mercato. Poi le società che li rispettano sono divise negli 11 settori Morningstar: quante sono, quante sono diventate vincenti e, per confronto, la quota di vincenti di tutto il settore. Due tabelle:
+- `SCELTI IN A, visti in B`: criteri scelti sul 2000-2004, società del 2009-2014. È la più onesta.
+- `CRITERI TROVATI, tutti gli anni`: solo i criteri che reggono. Se nessuno regge, non c'è niente da dividere.
+
+"Rispettare i criteri" vuol dire stare nel 20% migliore dell'anno con la media, a pesi uguali, dei criteri. I numeri sommano le fotografie, quindi la stessa società può contare in più anni. La tabella descrive: scegliere dopo i settori migliori sarebbe una nuova ipotesi da verificare.
+
 ## Cosa NON dimostra
 - Un tratto che regge è un'ipotesi, non una strategia: mancano costi, portafoglio e uscite. Va scritta una strategia e giudicata una volta sola sul 2020-2026, mai guardato finora.
 - Le finestre di 5 anni si sovrappongono: 15 fotografie valgono circa 3-4 periodi indipendenti.
@@ -31,4 +38,5 @@ Tutte queste condizioni insieme:
 ## Controlli sul codice (dati finti)
 - Motore LEAN 2.5.18356: fotografia 2009 con 227 titoli, 30,4% di vincenti, media x2,03; il calcolo separato dà 227, 30,4%, x2,04.
 - Il legame inserito apposta viene trovato. In 4 serie casuali di soli dati a caso nessun tratto supera l'esame.
+- La divisione per settore coincide con un ricalcolo separato in 5 serie su 5 (per esempio 521 società scelte, 178 vincenti).
 - Questi numeri provano il codice, non dicono nulla sul mercato.

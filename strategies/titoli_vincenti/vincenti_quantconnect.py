@@ -14,7 +14,7 @@ PERIODO = "PROVA"          # "PROVA" (2008-2010, controlla solo i dati, nessun r
                            # "STUDIO" (fotografie 2000-2014, risultati fino ad aprile 2019)
 # =====================================================================
 
-# Regole fissate il 31/12/2026, prima di qualsiasi risultato
+# Regole fissate il 31/12/2026 (divisione per settore aggiunta il 01/01/2027), prima dei risultati
 DATE = {"PROVA": ((2008, 1, 2), (2010, 6, 30)),
         "STUDIO": ((1998, 6, 1), (2019, 5, 31))}
 PRIMA_FOTO, ULTIMA_FOTO = 2000, 2014    # una fotografia l'anno, a fine aprile
@@ -33,6 +33,9 @@ MAX_TITOLI = 40000
 TRATTI = ["PICCOLA", "UTILI/P", "FCF/P", "PATRIM/P", "VENDITE/P", "ROIC", "LORDO/ATT",
           "MARG FCF", "CRESC 1a", "CRESC 3a", "POCO DEB", "POCO INV", "RIACQUISTI",
           "RICERCA", "MOMENTUM", "VIC MAX", "CALMA"]
+SETTORI = {101: "MATERIE PRIME", 102: "CONSUMI CICLICI", 103: "FINANZA", 104: "IMMOBILIARE",
+           205: "CONSUMI DI BASE", 206: "SALUTE", 207: "SERVIZI PUBBLICI", 308: "COMUNICAZIONI",
+           309: "ENERGIA", 310: "INDUSTRIA", 311: "TECNOLOGIA"}
 
 
 def numero(x):
@@ -196,14 +199,14 @@ class TitoliVincenti(QCAlgorithm):
             righe.append(tratti)
             chi.append(s.i)
             luca.append(passa)
-            settori.append(int(f.asset_classification.morningstar_sector_code) == 311)
+            settori.append(int(f.asset_classification.morningstar_sector_code))
         if PERIODO == "PROVA":
             return self.rapporto_prova(anno, np.array(righe), chi, settori, luca)
         self.chiudi(anno - ANNI)
         if len(chi) >= 100 and PRIMA_FOTO <= anno <= ULTIMA_FOTO:
             stati = [self.per_indice[i] for i in chi]
             self.foto[anno] = dict(
-                chi=np.array(chi), x=np.array(righe), tech=np.array(settori),
+                chi=np.array(chi), x=np.array(righe), sett=np.array(settori),
                 luca=np.array(luca), p0=np.array([s.ultimo for s in stati]),
                 spy=self.securities[self.spy].price)
 
@@ -263,7 +266,7 @@ class TitoliVincenti(QCAlgorithm):
         validi = np.isfinite(posizioni).sum(axis=0)
         somma = np.nansum(posizioni, axis=0)
         gruppi["TUTTI INSIEME"] = quinto_alto(np.where(validi >= 10, somma / np.maximum(validi, 1), np.nan))
-        gruppi["TECNOLOGIA"] = f["tech"]
+        gruppi["TECNOLOGIA"] = f["sett"] == 311
         gruppi["FILTRI LUCA"] = f["luca"]
         # Cosa e' successo DOPO: vendite, utili e prezzo pagato per ogni dollaro di vendite
         dopo = np.full((n, 3), np.nan)
@@ -290,7 +293,7 @@ class TitoliVincenti(QCAlgorithm):
             n=n, vinc=float(vince.mean()), media=float(m.mean()), mediana=float(np.median(m)),
             crolli=float((m < 0.5).mean()),
             usciti=float(np.mean([s.giorno < self.oggi - 1 for s in stati])),
-            spy=self.securities[self.spy].price / f["spy"], esiti=esiti, caso=np.array(caso),
+            spy=self.securities[self.spy].price / f["spy"], esiti=esiti, caso=np.array(caso), sett=f["sett"],
             pos=posizioni, m=m, vince=vince, dopo=dopo,
             top=" ".join(f"{stati[j].symbol.value}x{m[j]:.0f}" for j in migliori))
 
@@ -330,7 +333,7 @@ class TitoliVincenti(QCAlgorithm):
             self.scrivi("ERRORI " + str(dict(list(self.errori.items())[:3]))[:300])
         if PERIODO == "PROVA":
             return
-        self.scrivi(f"REPORT VINCENTI v1 {PERIODO} titoli{len(self.stati)} nonUSA{len(self.esclusi)} "
+        self.scrivi(f"REPORT VINCENTI v3 {PERIODO} titoli{len(self.stati)} nonUSA{len(self.esclusi)} "
                     f"anomalie{self.anomalie} confermati{self.confermati}")
         for a, r in sorted(self.finiti.items()):
             copre = np.isfinite(r["pos"]).mean(axis=1)
@@ -350,6 +353,11 @@ class TitoliVincenti(QCAlgorithm):
                         + (f" {t['positivi']}/{t['anni']} mediana{t['mediana']:+.2f} crolli{t['crolli']:.0%} n{t['n']:.0f}"
                            if t else "") + (" REGGE" if ok else ""))
         self.scelti_in_a()
+        trovati = [k for k, nome in enumerate(TRATTI) if nome in superati]
+        if trovati:
+            self.per_settore("CRITERI TROVATI, tutti gli anni", trovati, tutti)
+        else:
+            self.scrivi("SETTORI CRITERI TROVATI: nessun criterio ha retto, niente da dividere")
         for nome, anni in (("A", GRUPPO_A), ("B", GRUPPO_B), ("tutti", tutti)):
             self.cosa_e_successo(nome, anni)
         self.set_summary_statistic("Tratti che reggono", ", ".join(superati) or "nessuno")
@@ -376,6 +384,14 @@ class TitoliVincenti(QCAlgorithm):
                     f"99.7%x{np.quantile(lt, .997):.2f} max x{lt.max():.2f}")
         return float(np.quantile(lt, .997))
 
+    def unisci(self, criteri, anno):
+        """I titoli migliori secondo i criteri indicati, uniti a pesi uguali."""
+        p = self.finiti[anno]["pos"][criteri]
+        validi = np.isfinite(p).sum(axis=0)
+        voto = np.where(validi * 2 >= len(criteri), np.nansum(p, axis=0) / np.maximum(validi, 1), np.nan)
+        voto[validi == 0] = np.nan
+        return quinto_alto(voto)
+
     def scelti_in_a(self):
         """Prova onesta: tratti scelti guardando solo A, uniti a pesi uguali, giudicati su B."""
         scelti = [k for k, nome in enumerate(TRATTI) if self.regge(self.riassumi(nome, GRUPPO_A))]
@@ -384,17 +400,32 @@ class TitoliVincenti(QCAlgorithm):
         esiti = {}
         for a in list(GRUPPO_A) + list(GRUPPO_B):
             r = self.finiti.get(a)
-            if r is None:
-                continue
-            p = r["pos"][scelti]
-            validi = np.isfinite(p).sum(axis=0)
-            voto = np.where(validi * 2 >= len(scelti), np.nansum(p, axis=0) / np.maximum(validi, 1), np.nan)
-            voto[validi == 0] = np.nan
-            esiti[a] = self.misura(quinto_alto(voto), r["m"], r["vince"])
+            if r is not None:
+                esiti[a] = self.misura(self.unisci(scelti, a), r["m"], r["vince"])
         a, b = self.riassumi("", GRUPPO_A, esiti), self.riassumi("", GRUPPO_B, esiti)
         self.scrivi("SCELTI IN A " + ",".join(TRATTI[k] for k in scelti)
                     + f" | A {self.breve(a)} | B {self.breve(b)}"
                     + (f" prob{b['prob']:.1%} contro{b['prob_u']:.1%} crolli{b['crolli']:.0%}" if b else ""))
+        self.per_settore("SCELTI IN A, visti in B", scelti, GRUPPO_B)
+
+    def per_settore(self, titolo, criteri, anni):
+        """Le societa' che rispettano i criteri, divise per settore: quante sono e quante vincono.
+        I numeri sommano le fotografie: la stessa societa' puo' contare in piu' anni."""
+        anni = [a for a in anni if a in self.finiti]
+        if not anni:
+            return
+        sett = np.concatenate([self.finiti[a]["sett"] for a in anni])
+        vince = np.concatenate([self.finiti[a]["vince"] for a in anni])
+        g = np.concatenate([self.unisci(criteri, a) for a in anni])
+        self.scrivi(f"SETTORI {titolo}: {','.join(TRATTI[k] for k in criteri)} | "
+                    f"scelte{g.sum()} vincenti{(g & vince).sum()}")
+        for c, nome in list(SETTORI.items()) + [(None, "SENZA SETTORE")]:
+            qui = ~np.isin(sett, list(SETTORI)) if c is None else sett == c
+            if not qui.any():
+                continue
+            n, v = int((g & qui).sum()), int((g & qui & vince).sum())
+            self.scrivi(f"S {nome} scelte{n} vincenti{v}" + (f" ({v / n:.1%})" if n else "")
+                        + f" | tutto il settore {qui.sum()} ({vince[qui].mean():.1%})")
 
     def cosa_e_successo(self, nome, anni):
         r = [self.finiti[a] for a in anni if a in self.finiti]
@@ -412,8 +443,10 @@ class TitoliVincenti(QCAlgorithm):
         if len(chi) == 0:
             return self.scrivi(f"PROVA {anno} nessun titolo letto")
         copre = np.isfinite(x).mean(axis=0)
-        self.scrivi(f"PROVA {anno} titoli{len(chi)} tecnologia{np.mean(settori):.0%} filtriLuca{int(np.sum(luca))} "
+        self.scrivi(f"PROVA {anno} titoli{len(chi)} filtriLuca{int(np.sum(luca))} "
                     f"usati_in_totale{len(self.stati)}")
+        self.scrivi("SETTORI " + " ".join(f"{t}:{settori.count(c)}" for c, t in SETTORI.items())
+                    + f" SENZA:{sum(c not in SETTORI for c in settori)}")
         self.scrivi("COPERTURA " + " ".join(f"{t}:{c:.0%}" for t, c in zip(TRATTI, copre)))
         self.scrivi("MEDIANE " + " ".join(f"{t}:{m:.3g}" for t, m in zip(TRATTI, np.nanmedian(x, axis=0))))
         for j, i in enumerate(chi):
