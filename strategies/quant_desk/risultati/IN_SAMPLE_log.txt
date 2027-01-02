@@ -1,0 +1,43 @@
+
+## strev 1 su 7 [False, False, False, False, False, True, False]
+{'idea': 'strev', 'copertura': 0.9998, 'extra': -0.0072, 't': -0.399, 'lordo': 0.0117, 't_lordo': 0.6421, 'giro_mese': 1.5803, 'extra_2000_09': -0.0082, 'extra_2010_18': -0.0062, 'mesi': 228, 'costi_doppi': [-0.0262, -1.4488], 'coda': [-0.0218, -1.5096], 'dsr': 0.0041, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': -0.0836, 'port_costi_doppi': -0.0038, 'port_senza_minimo': 0.0844, 'sharpe_ic95': [-0.1682, 0.7198], 'top5_quota': 0.0929, 'utile': 19470.6129}
+var {'dieci': [-0.0209, -0.8707], 'trenta': [-0.0025, -0.183], 'meta': [-0.0115, -0.6977], 'trim': [0.0076, 0.4388]}
+port {'cagr': 0.059, 'vol': 0.272, 'sharpe': 0.287, 'sortino': 0.414, 'mdd': -0.762, 'calmar': 0.077, 'beta': 1.208, 'alpha': 0.018, 't_alpha': 0.566, 'anno_max': 0.428, 'anno_min': -0.445, 'operazioni': 3908, 'investito': 0.953}
+caso {'persistenza': -0.004, 'cagr_mediano': 0.065, 'cagr_p95': 0.088, 'batte_cagr': 0.33, 'batte_sharpe': 0.25, 'operazioni': 4101.51}
+fasi {'rialzo': {'semestri': 18, 'quota': 1.88, 'media': 0.124, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': -0.142, 'media': -0.008, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': -0.739, 'media': -0.074, 'spy': -0.109}}
+
+## bab 0 su 7 [False, False, False, False, False, False, False]
+{'idea': 'bab', 'copertura': 0.9962, 'extra': -0.0257, 't': -1.0428, 'lordo': -0.0234, 't_lordo': -0.9506, 'giro_mese': 0.1876, 'extra_2000_09': -0.0305, 'extra_2010_18': -0.0203, 'mesi': 228, 'costi_doppi': [-0.0279, -1.1351], 'coda': [0.0091, 0.2814], 'dsr': 0.0005, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': -0.225, 'port_costi_doppi': 0.0962, 'port_senza_minimo': 0.0973, 'sharpe_ic95': [0.1684, 1.0881], 'top5_quota': 0.1114, 'utile': 47914.6462}
+var {'dieci': [-0.0236, -0.8219], 'trenta': [-0.0187, -0.8853], 'meta': [-0.026, -1.0675], 'trim': [-0.0259, -1.2125]}
+port {'cagr': 0.097, 'vol': 0.136, 'sharpe': 0.633, 'sortino': 0.892, 'mdd': -0.318, 'calmar': 0.304, 'beta': 0.475, 'alpha': 0.062, 't_alpha': 2.715, 'anno_max': 0.398, 'anno_min': -0.184, 'operazioni': 63, 'investito': 0.949}
+caso {'persistenza': 0.987, 'cagr_mediano': 0.092, 'cagr_p95': 0.111, 'batte_cagr': 0.665, 'batte_sharpe': 0.995, 'operazioni': 76.62}
+fasi {'rialzo': {'semestri': 18, 'quota': 0.738, 'media': 0.076, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': 0.249, 'media': 0.039, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': 0.013, 'media': 0.011, 'spy': -0.109}}
+
+## high52w 0 su 7 [False, False, False, False, False, False, False]
+{'idea': 'high52w', 'copertura': 0.9962, 'extra': -0.043, 't': -2.0104, 'lordo': -0.0309, 't_lordo': -1.4351, 'giro_mese': 1.0142, 'extra_2000_09': -0.0623, 'extra_2010_18': -0.0216, 'mesi': 228, 'costi_doppi': [-0.0552, -2.5903], 'coda': [0.0283, 0.8236], 'dsr': 0.0, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': -0.4478, 'port_costi_doppi': 0.0327, 'port_senza_minimo': 0.0635, 'sharpe_ic95': [-0.1611, 0.7353], 'top5_quota': 0.1212, 'utile': 15933.2353}
+var {'dieci': [-0.0763, -3.1459], 'trenta': [-0.0321, -1.6956], 'meta': [-0.0284, -1.384], 'trim': [-0.0372, -1.9243]}
+port {'cagr': 0.051, 'vol': 0.167, 'sharpe': 0.289, 'sortino': 0.402, 'mdd': -0.5, 'calmar': 0.103, 'beta': 0.753, 'alpha': 0.011, 't_alpha': 0.581, 'anno_max': 0.34, 'anno_min': -0.371, 'operazioni': 1599, 'investito': 0.999}
+caso {'persistenza': 0.759, 'cagr_mediano': 0.09, 'cagr_p95': 0.108, 'batte_cagr': 0.0, 'batte_sharpe': 0.0, 'operazioni': 1069.695}
+fasi {'rialzo': {'semestri': 18, 'quota': 1.42, 'media': 0.08, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': 0.099, 'media': 0.009, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': -0.519, 'media': -0.046, 'spy': -0.109}}
+
+## illiq 5 su 7 [False, True, True, True, True, True, False]
+{'idea': 'illiq', 'copertura': 0.9997, 'extra': 0.0425, 't': 1.9425, 'lordo': 0.0475, 't_lordo': 2.1723, 'giro_mese': 0.4155, 'extra_2000_09': 0.0751, 'extra_2010_18': 0.0063, 'mesi': 228, 'costi_doppi': [0.0375, 1.7132], 'coda': [-0.0384, -2.3654], 'dsr': 0.4545, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': 0.5008, 'port_costi_doppi': 0.1327, 'port_senza_minimo': 0.1337, 'sharpe_ic95': [0.1569, 1.0752], 'top5_quota': 0.2127, 'utile': 97784.2316}
+var {'dieci': [0.0556, 1.9207], 'trenta': [0.0286, 1.8379], 'meta': [0.0495, 2.3367], 'trim': [0.0437, 1.9884]}
+port {'cagr': 0.133, 'vol': 0.212, 'sharpe': 0.622, 'sortino': 0.888, 'mdd': -0.566, 'calmar': 0.236, 'beta': 0.966, 'alpha': 0.084, 't_alpha': 3.597, 'anno_max': 0.641, 'anno_min': -0.327, 'operazioni': 95, 'investito': 0.923}
+caso {'persistenza': 0.954, 'cagr_mediano': 0.093, 'cagr_p95': 0.112, 'batte_cagr': 0.995, 'batte_sharpe': 0.99, 'operazioni': 239.125}
+fasi {'rialzo': {'semestri': 18, 'quota': 1.025, 'media': 0.148, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': 0.029, 'media': 0.011, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': -0.054, 'media': -0.002, 'spy': -0.109}}
+
+## retskew 3 su 7 [False, False, True, True, False, True, False]
+{'idea': 'retskew', 'copertura': 0.9993, 'extra': -0.0011, 't': -0.1085, 'lordo': 0.0094, 't_lordo': 0.9049, 'giro_mese': 0.8784, 'extra_2000_09': 0.002, 'extra_2010_18': -0.0046, 'mesi': 228, 'costi_doppi': [-0.0117, -1.1191], 'coda': [-0.0125, -1.1207], 'dsr': 0.0088, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': -0.0234, 'port_costi_doppi': 0.1033, 'port_senza_minimo': 0.1242, 'sharpe_ic95': [0.1037, 1.0603], 'top5_quota': 0.0822, 'utile': 70896.9522}
+var {'dieci': [0.0041, 0.2947], 'trenta': [-0.0004, -0.0466], 'meta': [0.0139, 1.3188], 'trim': [0.0091, 0.9486]}
+port {'cagr': 0.116, 'vol': 0.193, 'sharpe': 0.585, 'sortino': 0.821, 'mdd': -0.582, 'calmar': 0.2, 'beta': 0.904, 'alpha': 0.068, 't_alpha': 3.539, 'anno_max': 0.404, 'anno_min': -0.342, 'operazioni': 1828, 'investito': 0.976}
+caso {'persistenza': 0.598, 'cagr_mediano': 0.087, 'cagr_p95': 0.104, 'batte_cagr': 0.995, 'batte_sharpe': 1.0, 'operazioni': 1700.49}
+fasi {'rialzo': {'semestri': 18, 'quota': 1.097, 'media': 0.138, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': 0.027, 'media': 0.007, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': -0.124, 'media': -0.019, 'spy': -0.109}}
+
+## insieme 2 su 7 [False, False, False, True, False, True, False]
+{'idea': 'insieme', 'copertura': 0.9961, 'extra': -0.0077, 't': -0.4353, 'lordo': 0.0022, 't_lordo': 0.1271, 'giro_mese': 0.8286, 'extra_2000_09': -0.0043, 'extra_2010_18': -0.0115, 'mesi': 228, 'costi_doppi': [-0.0176, -0.9984], 'coda': [-0.0201, -0.8119], 'dsr': 0.0031, 'dsr_soglia_annua': 0.5222, 'sharpe_extra_annuo': -0.0968, 'port_costi_doppi': 0.1094, 'port_senza_minimo': 0.1173, 'sharpe_ic95': [0.2243, 1.1355], 'top5_quota': 0.1583, 'utile': 67928.5702}
+var {'dieci': [-0.0016, -0.0753], 'trenta': [-0.0075, -0.4785], 'meta': [0.0038, 0.223], 'trim': [0.0076, 0.4549]}
+port {'cagr': 0.114, 'vol': 0.152, 'sharpe': 0.684, 'sortino': 0.973, 'mdd': -0.456, 'calmar': 0.25, 'beta': 0.639, 'alpha': 0.072, 't_alpha': 3.54, 'anno_max': 0.358, 'anno_min': -0.229, 'operazioni': 646, 'investito': 0.986}
+caso {'persistenza': 0.718, 'cagr_mediano': 0.089, 'cagr_p95': 0.109, 'batte_cagr': 0.98, 'batte_sharpe': 1.0, 'operazioni': 1229.635}
+fasi {'rialzo': {'semestri': 18, 'quota': 0.78, 'media': 0.095, 'spy': 0.109}, 'laterale': {'semestri': 12, 'quota': 0.158, 'media': 0.029, 'spy': 0.009}, 'ribasso': {'semestri': 9, 'quota': 0.062, 'media': 0.024, 'spy': -0.109}}
+SPY {'cagr': 0.048, 'vol': 0.192, 'sharpe': 0.256, 'sortino': 0.362, 'mdd': -0.552, 'calmar': 0.087, 'beta': 1.0, 'alpha': 0.0, 't_alpha': 1.43, 'anno_max': 0.323, 'anno_min': -0.368}
