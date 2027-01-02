@@ -12,5 +12,5 @@
 Altri fatti utili:
 - Perdita massima giornaliera -64%, contro -41% della versione A con lo stop. Le due versioni sono però investite in modo diverso (97% contro 54%).
 - La regola dei 2 anni non aiuta: non vendere mai (MAI) dà +2,4%/anno sull'universo, contro +1,9% di DI_FILA. La differenza è piccola e nessuna delle due è significativa (t 1,8 e 1,4).
-- CONTROLLO fa quasi come DI_FILA sui segnali (+2,1%, t 1,6). Nei portafogli casuali batte SPY nel 94% dei casi, ma solo in 5 partenze su 13.
-- In 16 anni ci sono state 13 chiusure, di cui 7 delistati. Il portafoglio dipende da pochi titoli: uno ancora aperto è a +1.177% e uno delistato a +674%.
+- CONTROLLO fa quasi come DI_FILA sui segnali (+2,1%, t 1,6). Nei portafogli casuali batte SPY nel 94% dei casi, ma solo in 6 partenze su 13.
+- In 16 anni ci sono state 13 chiusure, di cui 8 delistati e 5 per la regola dei 2 anni. Il portafoglio dipende da pochi titoli: uno ancora aperto è a +1.177% e uno delistato a +674%.
