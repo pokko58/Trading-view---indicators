@@ -1,0 +1,44 @@
+//@version=6
+// EMA 50/200 + RSI 14 + ATR 14, solo long, grafico GIORNALIERO.
+// ESITO DEL BACKTEST (2000-2026, S&P 500 storico): NON PROMOSSA. Serve a vedere e verificare i segnali, non per soldi veri.
+// Regole: close > EMA200, EMA50 > EMA200, minimo vicino alla EMA50 negli ultimi N giorni, RSI risale sopra 50, candela positiva.
+// Ordine a mercato all'apertura dopo. Stop e target misurati dal prezzo davvero pagato.
+strategy("EMA-RSI Pullback Long", overlay = true, initial_capital = 10000, pyramiding = 0,
+     commission_type = strategy.commission.percent, commission_value = 0.1, margin_long = 100)
+
+fastLen  = input.int(50, "EMA veloce", minval = 5)
+slowLen  = input.int(200, "EMA lenta", minval = 20)
+rsiLen   = input.int(14, "Periodo RSI", minval = 2)
+rsiLevel = input.float(50, "RSI risale sopra")
+rsiMax   = input.float(75, "Non comprare con RSI sopra")
+atrLen   = input.int(14, "Periodo ATR", minval = 1)
+atrMult  = input.float(2, "Stop = ATR x", minval = 0.5, step = 0.25)
+rr       = input.float(2, "Target = rischio x", minval = 2, step = 0.5)
+window   = input.int(10, "Correzione negli ultimi N giorni", minval = 1)
+tol      = input.float(0.5, "Vicinanza alla EMA veloce (ATR)", minval = 0, step = 0.25)
+riskPct  = input.float(1, "Rischio per operazione (%)", minval = 0.1, maxval = 1, step = 0.1)
+maxPos   = input.float(20, "Massimo investito nel titolo (%)", minval = 1, maxval = 100)
+
+emaF = ta.ema(close, fastLen)
+emaS = ta.ema(close, slowLen)
+rsi  = ta.rsi(close, rsiLen)
+atr  = ta.atr(atrLen)
+
+trend     = close > emaS and emaF > emaS
+touch     = low <= emaF + tol * atr
+pullback  = nz(ta.barssince(touch), 100000) < window
+crossRsi  = ta.crossover(rsi, rsiLevel)
+goLong    = barstate.isconfirmed and bar_index >= slowLen and trend and pullback and crossRsi and close > open and rsi <= rsiMax
+
+if goLong and strategy.position_size == 0
+    risk = atrMult * atr
+    qty  = math.floor(math.min(strategy.equity * riskPct / 100 / risk, strategy.equity * maxPos / 100 / close))
+    if qty > 0
+        strategy.entry("Long", strategy.long, qty = qty)
+        // loss e profit sono distanze dal prezzo di ingresso, in tick
+        strategy.exit("Uscita", "Long", loss = math.round(risk / syminfo.mintick), profit = math.round(rr * risk / syminfo.mintick), comment_loss = "Stop", comment_profit = "Target")
+
+plot(emaF, "EMA veloce", color.orange)
+plot(emaS, "EMA lenta", color.blue)
+plotshape(goLong, "Segnale", shape.triangleup, location.belowbar, color.green, size = size.small)
+alertcondition(goLong, "Segnale di acquisto", "EMA-RSI Pullback: segnale su {{ticker}} a {{close}}")

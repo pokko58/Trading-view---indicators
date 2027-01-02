@@ -1,0 +1,114 @@
+{'intervalli': 1258, 'senza_prezzi': 428, 'altro_titolo': 116, 'usati': 714, 'copertura_giorni': 0.7251322045577739} 615 bloccati75 31
+{'2000': 230, '2001': 240, '2002': 248, '2003': 256, '2004': 262, '2005': 267, '2006': 281, '2007': 294, '2008': 309, '2009': 322, '2010': 331, '2011': 337, '2012': 350, '2013': 361, '2014': 370, '2015': 381, '2016': 400, '2017': 418, '2018': 429, '2019': 439, '2020': 449, '2021': 455, '2022': 463, '2023': 471, '2024': 476, '2025': 482, '2026': 490}
+SEG IS 2000-2018 ottimistico n=49351.000 win=0.400 R=0.174 t_R=4.770 extra=0.017 t_extra=1.982 pf=1.275 durata=20.618 R_base=0.173 win_base=0.400
+SEG IS 2000-2018 base n=49351.000 win=0.400 R=0.139 t_R=3.802 extra=0.018 t_extra=2.076 pf=1.212 durata=20.618 R_base=0.135 win_base=0.400
+SEG IS 2000-2018 stress n=49351.000 win=0.400 R=0.063 t_R=1.717 extra=0.020 t_extra=2.277 pf=1.089 durata=20.618 R_base=0.054 win_base=0.400
+SEG 2000-2009 ottimistico n=19861.000 win=0.383 R=0.124 t_R=2.356 extra=0.019 t_extra=1.590 pf=1.191 durata=21.476 R_base=0.129 win_base=0.384
+SEG 2000-2009 base n=19861.000 win=0.383 R=0.092 t_R=1.756 extra=0.020 t_extra=1.635 pf=1.138 durata=21.476 R_base=0.096 win_base=0.384
+SEG 2000-2009 stress n=19861.000 win=0.383 R=0.024 t_R=0.459 extra=0.021 t_extra=1.731 pf=1.034 durata=21.476 R_base=0.024 win_base=0.384
+SEG 2010-2018 ottimistico n=29490.000 win=0.412 R=0.209 t_R=4.179 extra=0.016 t_extra=1.318 pf=1.333 durata=20.040 R_base=0.201 win_base=0.409
+SEG 2010-2018 base n=29490.000 win=0.412 R=0.170 t_R=3.416 extra=0.017 t_extra=1.400 pf=1.263 durata=20.040 R_base=0.160 win_base=0.409
+SEG 2010-2018 stress n=29490.000 win=0.412 R=0.089 t_R=1.777 extra=0.019 t_extra=1.576 pf=1.128 durata=20.040 R_base=0.073 win_base=0.409
+SEG OOS 2019-2026 ottimistico n=27288.000 win=0.390 R=0.141 t_R=2.964 extra=0.012 t_extra=0.883 pf=1.220 durata=19.532 R_base=0.110 win_base=0.380
+SEG OOS 2019-2026 base n=27288.000 win=0.390 R=0.110 t_R=2.311 extra=0.013 t_extra=0.946 pf=1.167 durata=19.532 R_base=0.077 win_base=0.380
+SEG OOS 2019-2026 stress n=27288.000 win=0.389 R=0.043 t_R=0.909 extra=0.014 t_extra=1.080 pf=1.062 durata=19.532 R_base=0.007 win_base=0.379
+SEG 2000-2026 ottimistico n=76639.000 win=0.397 R=0.162 t_R=5.604 extra=0.015 t_extra=2.086 pf=1.255 durata=20.231 R_base=0.150 win_base=0.393
+SEG 2000-2026 base n=76639.000 win=0.397 R=0.128 t_R=4.437 extra=0.016 t_extra=2.198 pf=1.196 durata=20.231 R_base=0.114 win_base=0.393
+SEG 2000-2026 stress n=76639.000 win=0.397 R=0.056 t_R=1.925 extra=0.018 t_extra=2.438 pf=1.080 durata=20.231 R_base=0.037 win_base=0.392
+PORT IS 2000-2018 cagr=0.041 cagr_min=0.004 cagr_max=0.086 vol=0.156 sharpe=0.236 sortino=0.330 mdd=-0.500 calmar=0.085 beta=0.573 alpha=0.008 t_alpha=0.326 n=1840.840 win=0.393 media_win=0.094 media_loss=-0.055 pf=1.121 exp=0.004 durata=20.025 serie_win=12.100 serie_loss=36.540 esposizione=0.923 turnover=23.548 anno_max=0.350 anno_min=-0.370
+  CASO cagr=0.039 cagr_min=-0.010 cagr_max=0.088 vol=0.161 sharpe=0.217 sortino=0.302 mdd=-0.511 calmar=0.078 beta=0.586 alpha=0.006 t_alpha=0.217 n=1953.940 win=0.390 media_win=0.094 media_loss=-0.054 pf=1.109 exp=0.004 durata=19.206 serie_win=12.520 serie_loss=36.010 esposizione=0.926 turnover=24.610 anno_max=0.355 anno_min=-0.368 freq=0.053 batte_cagr=0.565 batte_sharpe=0.585 p95_cagr=0.068
+  SPY cagr=0.048 vol=0.192 sharpe=0.259 sortino=0.366 mdd=-0.552 calmar=0.088 anno_max=0.323 anno_min=-0.368
+  PANIERE cagr=0.113 vol=0.204 sharpe=0.549 sortino=0.785 mdd=-0.560 calmar=0.201 beta=1.011 alpha=0.061 t_alpha=4.400 anno_max=0.470 anno_min=-0.336
+PORT 2000-2009 cagr=-0.009 cagr_min=-0.058 cagr_max=0.060 vol=0.166 sharpe=-0.136 sortino=-0.187 mdd=-0.500 calmar=-0.016 beta=0.495 alpha=-0.017 t_alpha=-0.440 n=931.440 win=0.362 media_win=0.108 media_loss=-0.064 pf=0.973 exp=-0.001 durata=21.022 serie_win=9.680 serie_loss=36.540 esposizione=0.910 turnover=21.571 anno_max=0.224 anno_min=-0.370
+  CASO cagr=-0.007 cagr_min=-0.109 cagr_max=0.103 vol=0.169 sharpe=-0.117 sortino=-0.158 mdd=-0.515 calmar=-0.010 beta=0.480 alpha=-0.015 t_alpha=-0.352 n=1017.930 win=0.363 media_win=0.109 media_loss=-0.062 pf=0.981 exp=0.000 durata=19.506 serie_win=10.810 serie_loss=36.330 esposizione=0.909 turnover=23.357 anno_max=0.298 anno_min=-0.375 freq=0.055 batte_cagr=0.510 batte_sharpe=0.470 p95_cagr=0.036
+  SPY cagr=-0.009 vol=0.224 sharpe=-0.048 sortino=-0.068 mdd=-0.552 calmar=-0.017 anno_max=0.282 anno_min=-0.368
+  PANIERE cagr=0.097 vol=0.237 sharpe=0.396 sortino=0.571 mdd=-0.560 calmar=0.173 beta=0.994 alpha=0.105 t_alpha=4.176 anno_max=0.470 anno_min=-0.336
+PORT 2010-2018 cagr=0.102 cagr_min=0.056 cagr_max=0.151 vol=0.145 sharpe=0.713 sortino=1.005 mdd=-0.219 calmar=0.476 beta=0.769 alpha=0.015 t_alpha=0.488 n=901.860 win=0.423 media_win=0.081 media_loss=-0.045 pf=1.252 exp=0.008 durata=18.665 serie_win=11.660 serie_loss=19.860 esposizione=0.937 turnover=25.759 anno_max=0.342 anno_min=-0.091
+  CASO cagr=0.091 cagr_min=0.032 cagr_max=0.164 vol=0.153 sharpe=0.621 sortino=0.874 mdd=-0.219 calmar=0.431 beta=0.855 alpha=-0.004 t_alpha=-0.136 n=930.585 win=0.416 media_win=0.080 media_loss=-0.044 pf=1.234 exp=0.007 durata=18.519 serie_win=11.285 serie_loss=23.915 esposizione=0.947 turnover=26.145 anno_max=0.333 anno_min=-0.099 freq=0.052 batte_cagr=0.640 batte_sharpe=0.700 p95_cagr=0.131
+  SPY cagr=0.114 vol=0.149 sharpe=0.775 sortino=1.084 mdd=-0.193 calmar=0.590 anno_max=0.323 anno_min=-0.046
+  PANIERE cagr=0.129 vol=0.160 sharpe=0.816 sortino=1.150 mdd=-0.221 calmar=0.584 beta=1.056 alpha=0.009 t_alpha=0.915 anno_max=0.370 anno_min=-0.074
+PORT OOS 2019-2026 cagr=0.054 cagr_min=-0.005 cagr_max=0.129 vol=0.165 sharpe=0.231 sortino=0.323 mdd=-0.322 calmar=0.181 beta=0.552 alpha=-0.038 t_alpha=-0.861 n=860.760 win=0.380 media_win=0.107 media_loss=-0.057 pf=1.097 exp=0.006 durata=18.220 serie_win=9.400 serie_loss=22.120 esposizione=0.935 turnover=25.939 anno_max=0.362 anno_min=-0.187
+  CASO cagr=0.071 cagr_min=-0.026 cagr_max=0.164 vol=0.163 sharpe=0.329 sortino=0.456 mdd=-0.289 calmar=0.260 beta=0.577 alpha=-0.026 t_alpha=-0.626 n=874.915 win=0.386 media_win=0.104 media_loss=-0.055 pf=1.138 exp=0.007 durata=18.274 serie_win=9.860 serie_loss=21.965 esposizione=0.938 turnover=26.484 anno_max=0.290 anno_min=-0.132 freq=0.051 batte_cagr=0.290 batte_sharpe=0.290 p95_cagr=0.128
+  SPY cagr=0.159 vol=0.193 sharpe=0.718 sortino=1.012 mdd=-0.337 calmar=0.471 anno_max=0.311 anno_min=-0.182
+  PANIERE cagr=0.144 vol=0.201 sharpe=0.634 sortino=0.894 mdd=-0.400 calmar=0.360 beta=0.964 alpha=-0.006 t_alpha=-0.238 anno_max=0.308 anno_min=-0.106
+PORT 2000-2026 cagr=0.041 cagr_min=0.008 cagr_max=0.079 vol=0.159 sharpe=0.211 sortino=0.295 mdd=-0.501 calmar=0.084 beta=0.567 alpha=-0.010 t_alpha=-0.434 n=2702.080 win=0.388 media_win=0.098 media_loss=-0.055 pf=1.100 exp=0.004 durata=19.448 serie_win=12.600 serie_loss=36.540 esposizione=0.927 turnover=24.239 anno_max=0.392 anno_min=-0.370
+  CASO cagr=0.048 cagr_min=0.006 cagr_max=0.092 vol=0.162 sharpe=0.248 sortino=0.343 mdd=-0.509 calmar=0.095 beta=0.583 alpha=-0.004 t_alpha=-0.191 n=2833.855 win=0.389 media_win=0.097 media_loss=-0.054 pf=1.127 exp=0.005 durata=18.924 serie_win=12.610 serie_loss=35.540 esposizione=0.930 turnover=25.104 anno_max=0.370 anno_min=-0.373 freq=0.052 batte_cagr=0.350 batte_sharpe=0.350 p95_cagr=0.078
+  SPY cagr=0.080 vol=0.193 sharpe=0.396 sortino=0.558 mdd=-0.552 calmar=0.145 anno_max=0.323 anno_min=-0.368
+  PANIERE cagr=0.122 vol=0.203 sharpe=0.574 sortino=0.818 mdd=-0.560 calmar=0.218 beta=0.997 alpha=0.040 t_alpha=3.198 anno_max=0.470 anno_min=-0.336
+costi_port IS 2000-2018 ottimistico cagr=0.061 sharpe=0.355 mdd=-0.483
+costi_port IS 2000-2018 base cagr=0.045 sharpe=0.259 mdd=-0.487
+costi_port IS 2000-2018 stress cagr=0.002 sharpe=-0.012 mdd=-0.570
+costi_port OOS 2019-2026 ottimistico cagr=0.064 sharpe=0.291 mdd=-0.309
+costi_port OOS 2019-2026 base cagr=0.054 sharpe=0.234 mdd=-0.319
+costi_port OOS 2019-2026 stress cagr=0.028 sharpe=0.078 mdd=-0.347
+tbill IS 2000-2018 cagr=0.045 sharpe=0.255 mdd=-0.490
+tbill OOS 2019-2026 cagr=0.054 sharpe=0.231 mdd=-0.320
+rischio 0.5% tetto 20% posizioni 10 cagr=0.051 vol=0.128 sharpe=0.328 mdd=-0.402 esposizione=0.850 n=2162.550
+rischio 1.0% tetto 20% posizioni 10 cagr=0.045 vol=0.156 sharpe=0.259 mdd=-0.487 esposizione=0.923 n=1845.800
+rischio 2.0% tetto 20% posizioni 10 cagr=0.028 vol=0.171 sharpe=0.151 mdd=-0.576 esposizione=0.931 n=1696.600
+rischio 1.0% tetto 20% posizioni 5 cagr=0.049 vol=0.138 sharpe=0.302 mdd=-0.416 esposizione=0.825 n=1124.100
+rischio 1.0% tetto 10% posizioni 10 cagr=0.040 vol=0.150 sharpe=0.228 mdd=-0.487 esposizione=0.911 n=2211.000
+rischio 1.0% tetto 5% posizioni 20 cagr=0.034 vol=0.143 sharpe=0.196 mdd=-0.492 esposizione=0.904 n=4393.900
+rischio 5.0% tetto 100% posizioni 10 cagr=0.015 vol=0.231 sharpe=0.108 mdd=-0.722 esposizione=0.939 n=510.200
+rischio 10.0% tetto 100% posizioni 10 cagr=-0.001 vol=0.276 sharpe=0.078 mdd=-0.765 esposizione=0.941 n=411.000
+VAR centrale=0 n=49351.000 win=0.400 R=0.139 extra=0.018 t_extra=2.076 cagr=0.045 sharpe=0.259 mdd=-0.487
+VAR fast=20 n=51798.000 win=0.402 R=0.144 extra=0.018 t_extra=2.145 cagr=0.036 sharpe=0.202 mdd=-0.541
+VAR fast=40 n=52334.000 win=0.401 R=0.141 extra=0.017 t_extra=1.931 cagr=0.043 sharpe=0.243 mdd=-0.541
+VAR fast=60 n=45249.000 win=0.402 R=0.141 extra=0.023 t_extra=2.377 cagr=0.037 sharpe=0.211 mdd=-0.514
+VAR slow=150 n=47741.000 win=0.403 R=0.146 extra=0.019 t_extra=2.041 cagr=0.045 sharpe=0.258 mdd=-0.540
+VAR slow=250 n=50662.000 win=0.400 R=0.137 extra=0.021 t_extra=2.396 cagr=0.047 sharpe=0.270 mdd=-0.494
+VAR rsi=10 n=52843.000 win=0.398 R=0.131 extra=0.013 t_extra=1.531 cagr=0.033 sharpe=0.183 mdd=-0.525
+VAR rsi=21 n=42129.000 win=0.403 R=0.148 extra=0.022 t_extra=2.340 cagr=0.053 sharpe=0.306 mdd=-0.479
+VAR soglia=45 n=37827.000 win=0.403 R=0.148 extra=-0.001 t_extra=-0.049 cagr=0.036 sharpe=0.205 mdd=-0.542
+VAR soglia=55 n=44094.000 win=0.397 R=0.130 extra=0.024 t_extra=2.689 cagr=0.052 sharpe=0.306 mdd=-0.517
+VAR atr=10 n=49352.000 win=0.402 R=0.143 extra=0.020 t_extra=2.288 cagr=0.035 sharpe=0.195 mdd=-0.504
+VAR atr=20 n=49340.000 win=0.401 R=0.139 extra=0.020 t_extra=2.240 cagr=0.037 sharpe=0.207 mdd=-0.507
+VAR k=1.5 n=49351.000 win=0.386 R=0.080 extra=0.013 t_extra=1.585 cagr=0.012 sharpe=0.053 mdd=-0.552
+VAR k=2.5 n=49351.000 win=0.415 R=0.192 extra=0.020 t_extra=2.297 cagr=0.044 sharpe=0.258 mdd=-0.486
+VAR k=3.0 n=49351.000 win=0.431 R=0.248 extra=0.024 t_extra=2.544 cagr=0.056 sharpe=0.340 mdd=-0.495
+VAR rr=1.5 n=49351.000 win=0.460 R=0.090 extra=0.008 t_extra=1.109 cagr=0.027 sharpe=0.147 mdd=-0.521
+VAR rr=2.5 n=49351.000 win=0.359 R=0.189 extra=0.027 t_extra=2.714 cagr=0.030 sharpe=0.166 mdd=-0.527
+VAR rr=3.0 n=49351.000 win=0.327 R=0.238 extra=0.030 t_extra=2.695 cagr=0.045 sharpe=0.260 mdd=-0.505
+VAR finestra=5 n=49078.000 win=0.401 R=0.139 extra=0.019 t_extra=2.113 cagr=0.040 sharpe=0.225 mdd=-0.509
+VAR finestra=20 n=49733.000 win=0.400 R=0.139 extra=0.018 t_extra=2.077 cagr=0.037 sharpe=0.210 mdd=-0.508
+VAR tol=0.0 n=43454.000 win=0.401 R=0.140 extra=0.022 t_extra=2.291 cagr=0.042 sharpe=0.238 mdd=-0.520
+VAR tol=1.0 n=52049.000 win=0.400 R=0.138 extra=0.015 t_extra=1.785 cagr=0.041 sharpe=0.232 mdd=-0.511
+PEZZO solo trend (prezzo > EMA200, EMA50 > EMA200) n=930388.000 win=0.400 R=0.135 t_R=4.133 extra=0.000 t_extra=0.826 pf=1.206 durata=19.928 R_base=0.135 win_base=0.400
+PEZZO trend + RSI che risale sopra 50 n=56429.000 win=0.401 R=0.140 t_R=3.925 extra=0.015 t_extra=1.899 pf=1.214 durata=20.421 R_base=0.135 win_base=0.400
+PEZZO trend + RSI <= 50 (compra in discesa) n=266236.000 win=0.412 R=0.174 t_R=4.547 extra=0.002 t_extra=0.236 pf=1.271 durata=20.332 R_base=0.135 win_base=0.400
+PEZZO regola completa n=49351.000 win=0.400 R=0.139 t_R=3.802 extra=0.018 t_extra=2.076 pf=1.212 durata=20.618 R_base=0.135 win_base=0.400
+MIG centrale n=49351.000 win=0.400 R=0.139 t_R=3.802 extra=0.018 t_extra=2.076 pf=1.212 durata=20.618 R_base=0.135 win_base=0.400 | cagr=0.045 sharpe=0.259 mdd=-0.487 win=0.395
+MIG M1 SPY sopra SMA200 n=40282.000 win=0.410 R=0.166 t_R=4.233 extra=0.019 t_extra=1.791 pf=1.257 durata=20.069 R_base=0.135 win_base=0.400 | cagr=0.042 sharpe=0.263 mdd=-0.284 win=0.403
+MIG M2 senza target, esce sotto EMA200 n=49351.000 win=0.262 R=0.719 t_R=7.822 extra=0.003 t_extra=0.143 pf=2.029 durata=72.196 R_base=0.776 win_base=0.251 | cagr=0.052 sharpe=0.292 mdd=-0.479 win=0.220
+MIG M3 precedenza ai piu' forti a 6 mesi n=49351.000 win=0.400 R=0.139 t_R=3.802 extra=0.018 t_extra=2.076 pf=1.212 durata=20.618 R_base=0.135 win_base=0.400 | cagr=0.050 sharpe=0.278 mdd=-0.501 win=0.384
+MIG M4 uscita a 60 giorni n=49351.000 win=0.409 R=0.130 t_R=3.611 extra=0.019 t_extra=2.291 pf=1.204 durata=19.459 R_base=0.127 win_base=0.406 | cagr=0.035 sharpe=0.198 mdd=-0.481 win=0.400
+rialzista semestri=30.000 spy_medio=0.117 strategia_medio=0.085 n=48069.000 win=0.442 R=0.268 extra=0.022
+laterale semestri=14.000 spy_medio=0.005 strategia_medio=-0.026 n=18199.000 win=0.341 R=-0.048 extra=0.004
+ribassista semestri=10.000 spy_medio=-0.118 strategia_medio=-0.076 n=10371.000 win=0.282 R=-0.208 extra=0.011
+{'2000': [0.056, -0.097], '2001': [-0.119, -0.118], '2002': [-0.086, -0.216], '2003': [0.183, 0.282], '2004': [0.133, 0.107], '2005': [0.045, 0.048], '2006': [0.057, 0.158], '2007': [0.034, 0.051], '2008': [-0.37, -0.368], '2009': [0.135, 0.264], '2010': [0.193, 0.151], '2011': [-0.043, 0.019], '2012': [0.164, 0.16], '2013': [0.316, 0.323], '2014': [0.213, 0.135], '2015': [-0.045, 0.012], '2016': [0.024, 0.12], '2017': [0.268, 0.217], '2018': [-0.084, -0.046], '2019': [0.204, 0.312], '2020': [0.108, 0.183], '2021': [0.323, 0.287], '2022': [-0.168, -0.182], '2023': [-0.015, 0.262], '2024': [0.049, 0.249], '2025': [0.002, 0.177], '2026': [-0.074, 0.073]}
+urth cagr=0.112 vol=0.170 sharpe=0.613 sortino=0.862 mdd=-0.340 calmar=0.330 anno_max=0.281 anno_min=-0.180
+spy cagr=0.140 vol=0.167 sharpe=0.770 sortino=1.085 mdd=-0.337 calmar=0.416 anno_max=0.323 anno_min=-0.182
+strategia cagr=0.075 cagr_min=0.035 cagr_max=0.123 vol=0.153 sharpe=0.436 sortino=0.611 mdd=-0.313 calmar=0.244 beta=0.626 alpha=-0.014 t_alpha=-0.474 n=1551.800 win=0.402 media_win=0.093 media_loss=-0.051 pf=1.140 exp=0.007 durata=18.376 serie_win=11.550 serie_loss=23.550 esposizione=0.937 turnover=25.944 anno_max=0.391 anno_min=-0.176
+2007 [55.0, 3.0, 3.0] R_allenamento=0.345 R_prova=-0.257 extra_prova=-0.013 n=2531.000 R_centrale=-0.038
+2008 [55.0, 3.0, 3.0] R_allenamento=0.388 R_prova=-0.832 extra_prova=-0.001 n=972.000 R_centrale=-0.528
+2009 [55.0, 3.0, 3.0] R_allenamento=0.326 R_prova=1.075 extra_prova=0.107 n=1339.000 R_centrale=0.570
+2010 [55.0, 3.0, 3.0] R_allenamento=0.416 R_prova=0.664 extra_prova=-0.049 n=2658.000 R_centrale=0.319
+2011 [45.0, 3.0, 3.0] R_allenamento=0.331 R_prova=-0.024 extra_prova=0.047 n=2349.000 R_centrale=-0.032
+2012 [45.0, 3.0, 3.0] R_allenamento=0.236 R_prova=0.830 extra_prova=0.053 n=2150.000 R_centrale=0.287
+2013 [45.0, 3.0, 3.0] R_allenamento=0.223 R_prova=1.392 extra_prova=0.163 n=2644.000 R_centrale=0.483
+2014 [45.0, 3.0, 3.0] R_allenamento=0.462 R_prova=0.435 extra_prova=0.010 n=2970.000 R_centrale=0.169
+2015 [45.0, 3.0, 3.0] R_allenamento=0.630 R_prova=-0.201 extra_prova=0.042 n=2759.000 R_centrale=-0.153
+2016 [45.0, 3.0, 3.0] R_allenamento=0.592 R_prova=0.432 extra_prova=-0.034 n=2277.000 R_centrale=0.063
+2017 [45.0, 3.0, 3.0] R_allenamento=0.473 R_prova=1.029 extra_prova=0.060 n=2551.000 R_centrale=0.502
+2018 [45.0, 3.0, 3.0] R_allenamento=0.527 R_prova=-0.004 extra_prova=0.001 n=2871.000 R_centrale=-0.078
+2019 [45.0, 3.0, 3.0] R_allenamento=0.509 R_prova=0.437 extra_prova=0.052 n=2281.000 R_centrale=0.339
+2020 [45.0, 3.0, 3.0] R_allenamento=0.482 R_prova=0.466 extra_prova=-0.091 n=2064.000 R_centrale=0.269
+2021 [45.0, 3.0, 3.0] R_allenamento=0.296 R_prova=0.486 extra_prova=0.125 n=4144.000 R_centrale=0.250
+2022 [45.0, 3.0, 3.0] R_allenamento=0.371 R_prova=-0.273 extra_prova=-0.016 n=1952.000 R_centrale=-0.243
+2023 [50.0, 3.0, 3.0] R_allenamento=0.373 R_prova=0.244 extra_prova=0.009 n=2873.000 R_centrale=-0.057
+2024 [45.0, 3.0, 3.0] R_allenamento=0.328 R_prova=0.386 extra_prova=-0.011 n=3002.000 R_centrale=0.189
+2025 [45.0, 3.0, 3.0] R_allenamento=0.280 R_prova=0.361 extra_prova=0.080 n=2755.000 R_centrale=-0.013
+2026 [45.0, 3.0, 3.0] R_allenamento=0.272 R_prova=0.088 extra_prova=0.095 n=2885.000 R_centrale=0.001
+[0.3605547467765775, 7.171183883467305] [0.035213205044641836, 2.651211296974489]
+montecarlo IS 2000-2018 {"1000": {"perdita": 0.192, "raddoppio": 0.39, "dimezza": 0.066, "finale_5_50_95": [0.6044625026529266, 1.6937678063479116, 3.9235324155169975], "dd_mediano": -0.3365882863469738, "dd_5": -0.6075724235817951, "dd_peggiore": -0.7845237645965029}, "5000": {"perdita": 0.1758, "raddoppio": 0.3658, "dimezza": 0.0538, "finale_5_50_95": [0.6515607226391359, 1.6655705516241934, 3.952456964288292], "dd_mediano": -0.33572968980496637, "dd_5": -0.5982249849619232, "dd_peggiore": -0.843617645723935}, "10000": {"perdita": 0.1733, "raddoppio": 0.3715, "dimezza": 0.0511, "finale_5_50_95": [0.6616014720054063, 1.682266887051667, 3.933722092007465], "dd_mediano": -0.3335846906894244, "dd_5": -0.5922040186123739, "dd_peggiore": -0.8531750788372447}}
+montecarlo 2000-2026 {"1000": {"perdita": 0.19, "raddoppio": 0.296, "dimezza": 0.044, "finale_5_50_95": [0.6420494245106109, 1.5686493365796133, 3.347637334373473], "dd_mediano": -0.32613770992987673, "dd_5": -0.5688985624642532, "dd_peggiore": -0.7463235663799825}, "5000": {"perdita": 0.1752, "raddoppio": 0.312, "dimezza": 0.0362, "finale_5_50_95": [0.6954686324889313, 1.5941646459150687, 3.3636612907705863], "dd_mediano": -0.31731282878554257, "dd_5": -0.5557581612855249, "dd_peggiore": -0.8659758527224536}, "10000": {"perdita": 0.171, "raddoppio": 0.3213, "dimezza": 0.0364, "finale_5_50_95": [0.6947903175966116, 1.6076016424008406, 3.3847539805213094], "dd_mediano": -0.3150853457217999, "dd_5": -0.5557581612855248, "dd_peggiore": -0.8659758527224536}}

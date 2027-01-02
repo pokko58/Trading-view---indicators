@@ -1,0 +1,1259 @@
+orig,company,start_date,end_date,ticker
+A,Agilent Technologies,2000-06-05,,A
+AA,Alcoa Inc.,1996-01-02,2016-11-01,HWM
+AAL,American Airlines Group,2015-03-23,2024-09-23,AAL
+AAP,Advance Auto Parts,2015-07-09,2023-08-25,AAP
+AAPL,Apple Inc.,1996-01-02,,AAPL
+ABBV,AbbVie,2013-01-02,,ABBV
+ABC,AmerisourceBergen,2001-08-30,2023-08-30,COR
+ABI,Applied Biosystems Group (Applera),2000-11-30,2008-11-24,ABI
+ABK,Ambac Financial Group,2000-12-11,2008-06-11,ABK
+ABMD,Abiomed,2018-05-31,2022-12-22,ABMD
+ABNB,Airbnb,2023-09-18,,ABNB
+ABS,Albertsons,1996-01-02,2006-06-02,ABS
+ABT,Abbott Laboratories,1996-01-02,,ABT
+ABX,Barrick Gold,1996-01-02,2002-07-22,ABX
+ACAS,American Capital,2007-07-09,2009-03-04,ACAS
+ACE,ACE Limited,2002-01-30,2008-07-18,ACE
+ACE,ACE Limited,2010-07-15,2016-01-15,ACE
+ACGL,Arch Capital Group,2022-11-01,,ACGL
+ACK,Armstrong Holdings,1996-01-02,2000-11-17,ACK
+ACN,Accenture,2011-07-06,,ACN
+ACS,Affiliated Computer Services,2004-04-02,2010-02-08,ACS
+ACT,Actavis,2013-01-24,2015-06-15,AGN
+ACV,Alberto-Culver,1996-01-02,2006-11-17,ACV
+ADBE,Adobe Systems,1997-05-06,,ADBE
+ADCT,ADC Telecommunications,1999-08-02,2007-07-02,ADCT
+ADI,Analog Devices,1999-10-12,,ADI
+ADM,Archer Daniels Midland,1996-01-02,,ADM
+ADP,Automatic Data Processing,1996-01-02,,ADP
+ADPT,Adaptec,1999-10-01,2001-05-14,ADPT
+ADS,Alliance Data Systems,2013-12-23,2020-06-22,ADS
+ADSK,Autodesk,1996-01-02,,ADSK
+ADT,The ADT Corporation,2012-10-01,2016-05-03,ADT
+AEE,Ameren,1998-01-02,,AEE
+AEP,American Electric Power,1996-01-02,,AEP
+AES,AES Corporation,1998-10-02,2026-12-02,AES
+AET,Aetna,1996-01-02,2018-12-03,AET
+AFL,AFLAC,1999-05-28,,AFL
+AFS,Associates First Capital,1998-04-08,2000-12-01,AFS
+AGC,American General,1996-01-02,2001-08-29,AGC
+AGL,AGL Resources,2011-12-13,2011-12-16,GAS
+AGN,Allergan Inc.,1996-01-02,2015-03-23,AGN
+AGN,Allergan plc,2015-06-15,2020-05-12,AGN
+AHC,Amerada Hess,1996-01-02,2006-05-09,HES
+AHP,American Home Products,1996-01-02,2002-03-11,WYE
+AIG,American International Group,1996-01-02,,AIG
+AIV,Apartment Investment and Management,2003-03-14,2020-12-21,AIV
+AIZ,Assurant,2007-04-10,,AIZ
+AJG,Arthur J. Gallagher & Co.,2016-05-31,,AJG
+AKAM,Akamai Technologies,2007-07-12,,AKAM
+AKS,AK Steel,2008-07-01,2011-12-19,AKS
+AL,Alcan,1996-01-02,2002-07-22,AL
+ALB,Albemarle,2016-07-01,,ALB
+ALGN,Align Technology,2017-06-19,,ALGN
+ALK,Alaska Air Group,2016-05-13,2023-12-18,ALK
+ALL,Allstate,1996-01-02,,ALL
+ALLE,Allegion,2013-12-02,,ALLE
+ALTR,Altera,2000-04-18,2015-12-29,ALTR
+ALXN,Alexion Pharmaceuticals,2012-05-25,2021-07-21,ALXN
+AM,American Greetings,1998-02-11,2004-05-03,AM
+AMAT,Applied Materials,1996-01-02,,AMAT
+AMCC,Applied Micro Circuits,2001-01-02,2006-05-18,AMCC
+AMCR,Amcor,2019-06-11,,AMCR
+AMD,Advanced Micro Devices,1996-01-02,2013-09-23,AMD
+AMD,Advanced Micro Devices,2017-03-20,,AMD
+AME,Ametek,2013-09-23,,AME
+AMG,Affiliated Managers Group,2014-07-01,2019-12-23,AMG
+AMGN,Amgen,1996-01-02,,AMGN
+AMP,Ameriprise Financial,2005-10-03,,AMP
+AMR,AMR Corporation,1996-01-02,2003-03-14,AMR
+AMT,American Tower,2007-11-19,,AMT
+AMTM,Amentum,2024-09-30,2024-12-23,AMTM
+AMZN,Amazon.com,2005-11-21,,AMZN
+AN,AutoNation,2003-02-24,2017-08-08,AN
+ANDV,Andeavor,2017-08-01,2018-10-01,ANDV
+ANDW,Andrew Corporation,1996-01-02,2006-10-02,ANDW
+ANET,Arista Networks,2018-08-28,,ANET
+ANF,Abercrombie & Fitch,2007-03-29,2013-12-23,ANF
+ANR,Alpha Natural Resources,2011-06-02,2012-10-02,ANR
+ANSS,ANSYS,2017-06-19,2025-07-18,ANSS
+ANTM,Anthem,2014-12-03,2022-06-28,ELV
+AOC,Aon Corporation,1996-04-23,2009-12-01,AON
+AOL,America Online,1999-01-04,2003-10-16,TWX
+AON,Aon Corporation,2009-12-01,,AON
+AOS,A. O. Smith,2017-07-26,,AOS
+APA,Apache,1997-07-28,,APA
+APC,Anadarko Petroleum,1997-07-28,2019-08-09,APC
+APCC,American Power Conversion,2000-06-01,2007-02-15,APCC
+APD,Air Products,1996-01-02,,APD
+APH,Amphenol,2008-09-30,,APH
+APO,Apollo Global Management,2024-12-23,,APO
+APOL,Apollo Group,2002-05-15,2013-07-01,APOL
+APP,AppLovin,2025-09-22,,APP
+APTV,Aptiv,2017-12-05,,APTV
+ARC,Atlantic Richfield,1996-01-02,2000-04-18,ARC
+ARE,Alexandria Real Estate Equities,2017-03-20,2026-12-21,ARE
+ARES,Ares Management,2025-12-11,,ARES
+ARG,Airgas,2009-09-09,2016-05-23,ARG
+ARNC,Arconic,2016-11-01,2020-04-01,HWM
+ASD,American Standard Companies,2002-05-13,2007-11-28,TT
+ASH,Ashland,1996-01-02,2008-11-14,ASH
+ASN,Archstone-Smith Trust,2004-12-20,2007-10-08,ASN
+ASO,AmSouth Bancorporation,1999-03-10,2006-11-06,ASO
+AT,Alltel,1996-01-02,2007-11-19,AT
+ATH,Anthem,2002-07-25,2004-12-01,ATH
+ATI,Allegheny Technologies,1999-11-29,2015-07-02,ATI
+ATO,Atmos Energy,2019-02-15,,ATO
+ATVI,Activision Blizzard,2015-08-31,2023-10-18,ATVI
+AV,Avaya,2000-10-02,2007-10-26,AV
+AVB,AvalonBay Communities,2007-01-10,2026-08-18,AVB
+AVGO,Avago Technologies,2014-05-08,,AVGO
+AVP,Avon Products,1996-01-02,2015-03-23,AVP
+AVY,Avery Dennison,1996-01-02,,AVY
+AW,Allied Waste Industries,1999-08-02,2008-12-05,AW
+AWE,AT&T Wireless Services,2001-07-09,2004-10-27,AWE
+AWK,American Water Works,2016-03-04,,AWK
+AXON,Axon Enterprise,2023-05-04,,AXON
+AXP,American Express,1996-01-02,,AXP
+AYE,Allegheny Energy,2000-12-11,2011-02-28,AYE
+AYI,Acuity Brands,2016-05-03,2018-06-18,AYI
+AZA,Alza,1996-01-02,2001-06-25,AZA
+AZO,AutoZone,1997-01-02,,AZO
+BA,Boeing,1996-01-02,,BA
+BAC,Bank of America,1996-01-02,,BAC
+BALL,Ball Corporation,2022-05-10,,BALL
+BAX,Baxter International,1996-01-02,,BAX
+BBBY,Bed Bath & Beyond,1999-10-01,2017-07-26,BBBY
+BBT,BB&T Corporation,1999-01-13,2019-12-09,TFC
+BBWI,Bath & Body Works,2021-08-03,2024-10-01,BBWI
+BBY,Best Buy,1999-06-30,,BBY
+BC,Brunswick Corporation,1996-01-02,2008-06-23,BC
+BCC,Boise Cascade,1996-01-02,2004-11-01,OMX
+BCR,CR Bard,1996-01-02,2018-01-03,BCR
+BDK,The Black & Decker Corporation,1996-01-02,2010-03-15,BDK
+BDX,Becton Dickinson,1996-01-02,,BDX
+BE,Bloom Energy,2026-09-21,,BE
+BEAM,Beam Inc.,2011-10-04,2014-05-01,BEAM
+BEL,Bell Atlantic,1996-01-02,2000-07-03,VZ
+BEN,Franklin Resources,1998-04-29,,BEN
+BF.B,Brown–Forman,1996-01-02,,BF.B
+BFO,Bestfoods,1998-01-05,2000-10-03,BFO
+BG,Bunge Global,2023-03-15,,BG
+BGEN,Biogen,2000-01-31,2003-11-13,BGEN
+BGG,Briggs & Stratton,1996-01-02,2001-04-03,BGG
+BHF,Brighthouse Financial,2017-08-07,2019-04-02,BHF
+BHGE,Baker Hughes a GE Company,2017-07-05,2019-10-18,BKR
+BHI,Baker Hughes,1996-01-02,2017-07-05,BKR
+BIG,Big Lots,2006-08-18,2013-02-14,BIG
+BIIB,Biogen Idec,2003-11-13,,BIIB
+BIO,Bio-Rad Laboratories,2020-06-22,2024-09-23,BIO
+BJS,BJ Services,2002-05-15,2010-04-29,BJS
+BK,BNY,1996-01-02,2026-05-21,BNY
+BKNG,Booking Holdings,2018-02-27,,BKNG
+BKR,Baker Hughes,2019-10-18,,BKR
+BLDR,Builders FirstSource,2023-12-18,2026-09-21,BLDR
+BLI,Big Lots,2001-05-16,2006-08-18,BIG
+BLK,BlackRock,2011-04-04,,BLK
+BLL,Ball Corporation,1996-01-02,2022-05-10,BALL
+BLS,BellSouth,1996-01-02,2007-01-04,BLS
+BMC,BMC Software,2001-03-13,2013-09-11,BMC
+BMCS,BMC Software,1998-10-01,2001-03-13,BMC
+BMET,Biomet,1996-01-02,2007-07-12,BMET
+BMS,Bemis Company,1996-01-02,2014-12-05,BMS
+BMS,Bemis,2019-06-07,2019-06-11,AMCR
+BMY,Bristol Myers Squibb,1996-01-02,,BMY
+BNI,Burlington Northern Santa Fe,1996-01-02,2010-02-16,BNI
+BNY,BNY,2026-05-21,,BNY
+BOL,Bausch & Lomb,1996-01-02,2007-10-29,BOL
+BR,Burlington Resources,1996-01-02,2006-04-03,BR
+BR,Broadridge Financial Solutions,2018-06-18,,BR
+BRCM,Broadcom,2000-07-03,2016-02-01,BRCM
+BRK.B,Berkshire Hathaway,2010-02-16,,BRK.B
+BRL,Barr Pharmaceuticals,2006-02-27,2008-12-23,BRL
+BRO,Brown & Brown,2021-09-20,,BRO
+BS,Bethlehem Steel,1996-01-02,2000-12-11,BS
+BSC,Bear Stearns,1998-07-01,2008-06-02,BSC
+BSX,Boston Scientific,1996-01-02,,BSX
+BTU,Peabody Energy,2006-11-20,2014-09-22,BTU
+BUD,Anheuser-Busch,1996-01-02,2008-11-19,BUD
+BVSN,BroadVision,2000-11-06,2001-09-04,BVSN
+BWA,BorgWarner,2011-12-19,2025-03-24,BWA
+BX,Blackstone,2023-09-18,,BX
+BXLT,Baxalta,2015-07-01,2016-06-03,BXLT
+BXP,Boston Properties,2006-04-03,,BXP
+C,Citigroup,1998-12-04,,C
+CA,CA Technologies,1996-01-02,2018-11-06,CA
+CAG,Conagra Brands,1996-01-02,2026-06-30,CAG
+CAH,Cardinal Health,1997-05-27,,CAH
+CAM,Cameron International,2008-01-29,2016-04-04,CAM
+CARR,Carrier,2020-04-03,,CARR
+CASY,Casey's,2026-04-09,,CASY
+CAT,Caterpillar Inc.,1996-01-02,,CAT
+CB,Chubb Limited,1996-01-02,,CB
+CBE,Cooper Industries,1996-01-02,2009-09-09,CBE
+CBE,Cooper Industries,2011-11-23,2012-12-03,CBE
+CBG,CB Richard Ellis Group,2006-11-10,2018-03-19,CBRE
+CBH,Commerce Bancorp,2006-06-06,2008-03-31,CBH
+CBOE,CBOE Holdings,2017-03-01,,CBOE
+CBRE,CBRE Group,2018-03-19,,CBRE
+CBS,CBS Corporation,1997-12-01,2000-05-04,CBS
+CBS,CBS Corporation,2006-01-03,2019-12-05,SKYD
+CBSS,Compass Bancshares,2004-12-20,2007-09-07,CBSS
+CC,Circuit City,1996-01-02,2008-03-31,CC
+CCE,Coca-Cola Enterprises,1998-10-08,2016-05-31,CCE
+CCI,Crown Castle International,2012-03-14,,CCI
+CCK,Crown Cork & Seal,1996-01-02,2000-12-11,CCK
+CCL,Carnival,1998-12-22,,CCL
+CCR,Countrywide Credit Industries,1997-06-18,2002-11-13,CFC
+CCU,Clear Channel Communications,1997-09-02,2008-07-31,CCU
+CD,Cendant,1997-12-18,2006-08-01,CD
+CDAY,Ceridian,2021-09-20,2024-02-01,DAY
+CDNS,Cadence Design Systems,2017-09-18,,CDNS
+CDW,CDW,2019-09-23,,CDW
+CE,Concord EFS,2002-11-07,2004-02-27,CE
+CE,Celanese,2018-12-24,2025-03-24,CE
+CEFT,Concord EFS,2001-04-02,2002-11-07,CE
+CEG,Constellation Energy Group,1999-04-30,2012-03-14,CEG
+CEG,Constellation Energy,2022-02-02,,CEG
+CELG,Celgene,2006-11-06,2019-11-21,CELG
+CEN,Ceridian,1996-01-02,2001-04-02,CEN
+CEPH,Cephalon,2008-11-17,2011-10-14,CEPH
+CERN,Cerner,2010-04-30,2022-06-08,CERN
+CF,Charter One Financial,2000-06-19,2004-09-01,CF
+CF,CF Industries,2008-08-27,,CF
+CFC,Countrywide Financial,2002-11-13,2008-07-01,CFC
+CFG,Citizens Financial Group,2016-02-01,,CFG
+CFN,CareFusion,2009-09-01,2015-03-18,CFN
+CG,Columbia Energy Group,1996-01-02,2000-11-02,CG
+CGP,Coastal Corporation,1996-01-02,2001-01-30,CGP
+CHA,Champion International,1996-01-02,2000-06-19,CHA
+CHD,Church & Dwight,2015-12-29,,CHD
+CHIR,Chiron,2000-11-24,2006-04-20,CHIR
+CHK,Chesapeake Energy,2006-03-03,2018-03-19,CHK
+CHRW,C.H. Robinson Worldwide,2007-03-02,,CHRW
+CHTR,Charter Communications,2016-09-08,,CHTR
+CHV,Chevron,1996-01-02,2001-10-10,CVX
+CI,Cigna,1996-01-02,,CI
+CIEN,Ciena,2001-08-30,2009-12-21,CIEN
+CIEN,Ciena,2026-02-09,,CIEN
+CIN,Cinergy,1996-01-02,2006-04-03,CIN
+CINF,Cincinnati Financial,1997-12-18,,CINF
+CIT,CIT Group,2000-07-17,2001-06-04,CIT
+CIT,CIT Group,2004-10-27,2009-07-27,CIT
+CL,Colgate-Palmolive,1996-01-02,,CL
+CLF,Cliffs Natural Resources,2009-12-21,2014-04-02,CLF
+CLX,Clorox,1996-01-02,,CLX
+CMA,Comerica,1996-01-02,2024-06-24,CMA
+CMB,Chase Manhattan,1996-01-02,2001-01-02,CMB
+CMCSA,Comcast,2002-11-19,,CMCSA
+CMCSK,Comcast (Class A Special),1996-01-02,2002-11-19,CMCSA
+CMCSK,Comcast (Class A Special),2015-09-21,2015-12-14,CMCSK
+CME,Chicago Mercantile Exchange Holdings,2006-08-11,,CME
+CMG,Chipotle Mexican Grill,2011-04-28,,CMG
+CMI,Cummins,2003-12-11,,CMI
+CMS,CMS Energy,1999-05-03,,CMS
+CMVT,Comverse Technology,1999-10-27,2007-02-01,CMVT
+CMX,Caremark Rx,2004-03-25,2007-03-23,CMX
+CNC,Conseco,1997-01-15,2002-07-25,CNC
+CNC,Centene,2016-03-30,,CNC
+CNG,Consolidated Natural Gas,1996-01-02,2000-01-31,CNG
+CNP,CenterPoint Energy,2002-10-01,,CNP
+CNS,Consolidated Stores,1998-01-20,2001-05-16,BIG
+CNX,CONSOL Energy,2006-06-28,2016-03-04,CNX
+CNXT,Conexant Systems,2000-01-31,2002-06-26,CNXT
+COC,Conoco,2001-10-08,2002-09-03,COC
+COC.B,Conoco,1999-08-09,2001-10-08,COC
+COF,Capital One Financial,1998-07-01,,COF
+COG,Cabot Oil & Gas,2008-06-23,2021-10-04,CTRA
+COH,Coach,2004-09-01,2017-10-31,TPR
+COHR,Coherent Corp.,2026-03-23,,COHR
+COIN,Coinbase,2025-05-19,,COIN
+COL,Columbia/HCA Healthcare,1996-01-02,2000-05-30,HCA
+COL,Rockwell Collins,2001-07-02,2018-12-03,COL
+COMS,3Com,1996-01-02,2000-07-28,COMS
+COO,The Cooper Companies,2016-09-23,,COO
+COP,ConocoPhillips,2002-09-03,,COP
+COR,Cencora,2023-08-30,,COR
+COST,Costco Companies,1997-01-29,,COST
+COTY,Coty,2016-10-03,2020-09-21,COTY
+COV,Covidien,2007-07-02,2009-06-05,COV
+COV,Covidien,2011-03-01,2015-01-27,COV
+CPAY,Corpay,2024-03-25,,CPAY
+CPB,Campbell's,1996-01-02,2026-06-22,CPB
+CPGX,Columbia Pipeline Group,2015-07-02,2016-07-06,CPGX
+CPL,CP&L Energy,1996-01-02,2000-12-11,PGN
+CPN,Calpine,2000-12-01,2005-12-02,CPN
+CPQ,Compaq Computer,1996-01-02,2002-05-06,CPQ
+CPRI,Capri Holdings,2019-01-02,2020-05-12,CPRI
+CPRT,Copart,2018-07-02,,CPRT
+CPT,Camden Property Trust,2022-04-04,,CPT
+CPWR,Compuware,1999-01-04,2012-01-03,CPWR
+CR,Crane,1996-01-02,2004-12-20,CR
+CRH,CRH,2025-12-22,,CRH
+CRL,Charles River Laboratories,2021-05-14,,CRL
+CRM,Salesforce,2008-09-15,,CRM
+CRWD,CrowdStrike,2024-06-24,,CRWD
+CS,Cabletron Systems,1996-01-02,2001-08-06,CS
+CSC,Computer Sciences,1996-01-02,2015-12-01,CSC
+CSCO,Cisco,1996-01-02,,CSCO
+CSGP,CoStar Group,2022-09-19,,CSGP
+CSR,Central and South West,1996-01-02,2000-06-16,CSR
+CSRA,CSRA,2015-11-30,2018-04-04,CSRA
+CSX,CSX Corporation,1996-01-02,,CSX
+CTAS,Cintas,2001-03-01,,CTAS
+CTB,Cooper Tire & Rubber,1996-01-02,2006-07-18,CTB
+CTL,CenturyTel,1999-03-25,2020-09-18,LUMN
+CTLT,Catalent,2020-09-21,2024-12-23,CTLT
+CTRA,Coterra Energy,2021-10-04,2026-05-07,CTRA
+CTSH,Cognizant Technology Solutions,2006-11-17,,CTSH
+CTVA,Corteva,2019-06-03,2026-10-06,CTVA
+CTX,Centex,1996-01-02,2009-08-19,CTX
+CTXS,Citrix Systems,1999-12-01,2022-10-03,CTXS
+CUM,Cummins,1996-01-02,2003-12-11,CMI
+CVC,Cablevision Systems,2010-12-20,2016-06-24,CVC
+CVG,Convergys,2000-06-13,2009-12-21,CVG
+CVH,Coventry Health Care,2005-08-30,2013-05-09,CVH
+CVNA,Carvana,2025-12-22,,CVNA
+CVS,CVS Corporation,1996-10-16,,CVS
+CVX,ChevronTexaco,2001-10-10,,CVX
+CXO,Concho Resources,2016-02-22,2021-01-21,CXO
+CZN,Citizens Communications,2001-02-27,2008-07-31,FTR
+CZR,Caesars Entertainment,2021-03-22,2025-09-22,CZR
+D,Dominion Energy,1996-01-02,,D
+DAL,Delta Air Lines,1996-01-02,2005-08-19,DAL
+DAL,Delta Air Lines,2013-09-11,,DAL
+DASH,DoorDash,2025-03-24,,DASH
+DAY,Dayforce,2024-02-01,2026-02-09,DAY
+DCN,Dana Corporation,1996-01-02,2006-03-03,DCN
+DD,DuPont,1996-01-02,2017-09-01,DD
+DD,DuPont,2019-06-03,,DD
+DDOG,Datadog,2025-07-09,,DDOG
+DDR,Developers Diversified Realty,2007-03-23,2009-03-30,DDR
+DDS,Dillard's,1996-01-02,2008-10-22,DDS
+DE,Deere & Company,1996-01-02,,DE
+DECK,Deckers Brands,2024-03-18,,DECK
+DELL,Dell Computer,1996-09-06,2013-10-29,DELL
+DELL,Dell Technologies,2024-09-23,,DELL
+DF,Dean Foods,2006-04-03,2013-05-24,DF
+DFS,Discover Financial Services,2007-07-02,2025-05-19,DFS
+DG,Dollar General,1998-07-16,2007-07-09,DG
+DG,Dollar General,2012-12-03,,DG
+DGX,Quest Diagnostics,2002-12-12,,DGX
+DH,Dayton Hudson,1996-01-02,2000-01-31,TGT
+DHI,D.R. Horton,2005-07-05,,DHI
+DHR,Danaher,1998-11-18,,DHR
+DIS,Walt Disney Company (The),1996-01-02,,DIS
+DISCA,Discovery Communications,2010-03-01,2022-04-11,DISCA
+DISCK,Discovery Communications (Class C),2014-08-07,2022-04-11,DISCK
+DISH,DISH Network,2017-03-13,2023-06-20,DISH
+DJ,Dow Jones & Company,1996-01-02,2007-12-14,DJ
+DLPH,Delphi Automotive,2012-12-24,2017-12-05,APTV
+DLR,Digital Realty Trust,2016-05-18,,DLR
+DLTR,Dollar Tree,2011-12-19,,DLTR
+DLX,Deluxe,1996-01-02,2004-12-20,DLX
+DNB,Dun & Bradstreet,1996-01-02,2000-10-03,MCO
+DNB,Dun & Bradstreet,2008-12-02,2017-04-05,DNB
+DNR,Denbury Resources,2009-04-02,2015-03-23,DNR
+DO,Diamond Offshore Drilling,2009-02-26,2016-10-03,DO
+DOC,Healthpeak Properties,2024-03-04,,DOC
+DOV,Dover Corporation,1996-01-02,,DOV
+DOW,The Dow Chemical Company,1996-01-02,2017-09-01,DD
+DOW,Dow,2019-04-02,,DOW
+DPH,Delphi Automotive Systems,1999-05-28,2005-10-11,DPH
+DPS,Dr Pepper Snapple Group,2008-10-07,2018-07-02,DPS
+DPZ,Domino's Pizza,2020-05-12,,DPZ
+DRE,Duke Realty,2017-07-26,2022-10-03,DRE
+DRI,Darden Restaurants,1996-01-02,,DRI
+DTE,DTE Energy,1996-01-02,,DTE
+DTV,The DIRECTV Group,2006-12-04,2015-07-29,DTV
+DUK,Duke Energy,1996-01-02,,DUK
+DV,DeVry,2009-06-09,2012-10-01,DV
+DVA,DaVita,2008-07-31,,DVA
+DVN,Devon Energy,2000-08-30,,DVN
+DWDP,DowDuPont,2017-09-01,2019-06-03,DD
+DXC,DXC Technology,2017-04-04,2023-10-03,DXC
+DXCM,Dexcom,2020-05-12,,DXCM
+DYN,Dynegy,2000-10-03,2009-12-21,DYN
+EA,Electronic Arts,2011-12-20,2026-08-05,EA
+EBAY,eBay,2002-07-22,,EBAY
+EC,Engelhard,1996-01-02,2006-06-06,EC
+ECHO,EchoStar,2026-06-24,,ECHO
+ECL,Ecolab,1996-01-02,,ECL
+ED,Consolidated Edison,1996-01-02,,ED
+EDS,Electronic Data Systems,1998-08-11,2008-08-27,EDS
+EFU,Eastern Enterprises,1996-01-02,2000-11-02,EFU
+EFX,Equifax,1997-06-19,,EFX
+EG,Everest Group,2023-07-10,,EG
+EIX,Edison International,1996-02-05,,EIX
+EK,Eastman Kodak,1996-01-02,2010-12-20,EK
+EL,The Estee Lauder Companies,2006-01-05,,EL
+ELV,Elevance Health,2022-06-28,,ELV
+EMC,EMC Corporation,1996-03-28,2016-09-08,EMC
+EME,Emcor,2025-09-22,,EME
+EMN,Eastman Chemical Co.,1996-01-02,2025-11-04,EMN
+EMR,Emerson Electric,1996-01-02,,EMR
+ENDP,Endo International,2015-01-27,2017-03-02,ENDP
+ENE,Enron,1996-01-02,2001-11-30,ENE
+ENPH,Enphase Energy,2021-01-07,2025-09-22,ENPH
+EOG,EOG Resources,2000-11-02,,EOG
+EOP,Equity Office Properties,2001-10-10,2007-02-12,EOP
+EP,El Paso Corporation,2001-12-31,2012-05-25,EP
+EPAM,EPAM Systems,2021-12-14,2026-06-02,EPAM
+EPG,El Paso Energy,1999-10-26,2001-12-31,EP
+EQ,Embarq,2006-05-18,2009-07-01,EQ
+EQIX,Equinix,2015-03-23,,EQIX
+EQR,Equity Residential,2001-12-03,2026-08-18,VMRK
+EQT,EQT Corporation,2008-12-19,2018-11-13,EQT
+EQT,EQT Corporation,2022-10-03,,EQT
+ERIE,Erie Indemnity,2024-09-23,,ERIE
+ERTS,Electronic Arts,2002-07-22,2011-12-20,EA
+ES,Eversource Energy,2015-02-19,,ES
+ESRX,Express Scripts,2003-09-26,2018-12-24,ESRX
+ESS,Essex Property Trust,2014-04-02,,ESS
+ESV,ENSCO International,2007-01-04,2009-12-23,ESV
+ESV,Ensco,2012-07-31,2016-03-30,ESV
+ET,E*TRADE Financial,2004-04-01,2006-12-27,ETFC
+ETFC,E*TRADE Financial,2006-12-27,2020-10-07,ETFC
+ETN,Eaton Corporation,1996-01-02,,ETN
+ETR,Entergy,1996-01-02,,ETR
+ETSY,Etsy,2020-09-21,2024-09-23,ETSY
+EVHC,Envision Healthcare,2016-12-02,2018-10-11,EVHC
+EVRG,Evergy,2018-06-05,,EVRG
+EW,Edwards Lifesciences,2011-04-01,,EW
+EXC,Exelon,2000-10-23,,EXC
+EXE,Expand Energy,2025-03-24,,EXE
+EXPD,Expeditors International,2007-10-10,,EXPD
+EXPE,Expedia,2007-10-02,,EXPE
+EXR,Extra Space Storage,2016-01-19,,EXR
+F,Ford Motor Company,1996-01-02,,F
+FANG,Diamondback Energy,2018-12-03,,FANG
+FAST,Fastenal,2008-09-15,,FAST
+FB,Facebook,2013-12-23,2022-06-09,META
+FBF,FleetBoston Financial,1999-11-22,2004-04-01,FBF
+FBHS,Fortune Brands Home & Security,2016-06-24,2022-12-15,FBIN
+FBIN,Fortune Brands Innovations,2022-12-15,2022-12-19,FBIN
+FCPT,Four Corners Property Trust,2015-11-10,2015-11-11,FCPT
+FCX,Freeport-McMoRan,1996-01-02,,FCX
+FD,Federated Department Stores,1996-01-02,2007-06-01,M
+FDC,First Data,1996-01-02,2007-09-25,FDC
+FDO,Family Dollar Stores,2001-08-06,2015-07-09,FDO
+FDS,FactSet,2021-12-20,,FDS
+FDX,FedEx,1996-01-02,,FDX
+FDXF,FedEx Freight,2026-06-01,,FDXF
+FE,FirstEnergy,1997-11-10,,FE
+FERG,Ferguson Enterprises,2026-08-05,,FERG
+FFIV,F5 Networks,2010-12-20,,FFIV
+FHN,First Horizon National,2004-04-21,2013-06-24,FHN
+FI,Fiserv,2023-06-07,2025-11-11,FISV
+FICO,Fair Isaac,2023-03-20,,FICO
+FII,Federated Investors,2003-04-16,2013-01-02,FII
+FIS,Fidelity National Information Services,2006-11-10,,FIS
+FISV,Fiserv,2001-04-02,2023-06-07,FISV
+FISV,Fiserv,2025-11-11,,FISV
+FITB,Fifth Third Bancorp,1996-03-08,,FITB
+FIX,Comfort Systems USA,2025-12-22,,FIX
+FJ,Fort James,1997-08-14,2000-11-24,FJ
+FL,Foot Locker,2016-04-04,2019-08-09,FL
+FLE,Fleetwood Enterprises,1996-01-02,2000-01-31,FLE
+FLEX,Flex Ltd.,2026-06-22,,FLEX
+FLIR,FLIR Systems,2009-01-02,2021-05-14,FLIR
+FLR,Fluor (old),1996-01-02,2000-12-01,MEE
+FLR,Fluor,2000-12-22,2019-06-03,FLR
+FLS,Flowserve,2008-10-02,2021-03-22,FLS
+FLT,FleetCor Technologies,2018-06-20,2024-03-25,CPAY
+FMC,FMC Corporation,1996-01-02,2002-01-02,FMC
+FMC,FMC Corporation,2009-08-19,2025-03-24,FMC
+FNM,Fannie Mae,1996-01-02,2008-09-11,FNM
+FO,Fortune Brands,1997-06-02,2011-10-04,BEAM
+FON,Sprint Corporation,1996-01-02,2005-08-15,S
+FOSL,Fossil,2012-04-04,2016-01-05,FOSL
+FOX,Twenty-First Century Fox (Class B),2015-09-21,,FOX
+FOXA,Twenty-First Century Fox,2013-07-01,,FOXA
+FPC,Florida Progress,1999-06-22,2000-12-01,FPC
+FPL,FPL Group,1996-01-02,2010-06-23,NEE
+FRC,First Republic Bank,2019-01-02,2023-05-04,FRC
+FRE,Freddie Mac,1996-01-02,2008-09-11,FRE
+FRT,Federal Realty Investment Trust,2016-02-01,,FRT
+FRX,Forest Laboratories,2000-11-22,2014-07-01,FRX
+FSH,Fisher Scientific International,2004-08-03,2006-11-10,FSH
+FSL,Freescale Semiconductor,2004-12-03,2006-12-04,FSL
+FSLR,First Solar,2009-10-16,2017-03-20,FSLR
+FSLR,First Solar,2022-12-19,,FSLR
+FSR,Firstar,1999-01-04,2001-02-27,USB
+FTI,FMC Technologies,2009-06-05,2021-02-12,FTI
+FTN,First Tennessee National,2002-05-06,2004-04-21,FHN
+FTNT,Fortinet,2018-10-11,,FTNT
+FTR,Frontier Communications,2008-07-31,2017-03-20,FTR
+FTU,First Union,1996-01-02,2001-09-04,FTU
+FTV,Fortive,2016-07-05,,FTV
+FWC,Foster Wheeler,1996-01-02,2000-01-31,FWC
+G,The Gillette Company,1996-01-02,2005-10-03,G
+GAP,Great Atlantic & Pacific Tea,1996-01-02,2000-08-30,GAP
+GAS,Nicor,1996-01-02,2011-12-13,GAS
+GAS,AGL Resources,2011-12-16,2016-07-01,GAS
+GBLX,Global Crossing,1999-09-29,2000-11-06,GX
+GCI,Gannett,1996-01-02,2015-06-29,TGNA
+GD,General Dynamics,1996-01-02,,GD
+GDDY,GoDaddy,2024-06-24,,GDDY
+GDT,Guidant,1996-12-19,2006-04-24,GDT
+GDW,Golden West Financial,1996-01-02,2006-10-02,GDW
+GE,GE Aerospace,1996-01-02,,GE
+GEHC,GE HealthCare,2023-01-04,,GEHC
+GEN,Gen Digital,2022-11-08,,GEN
+GENZ,Genzyme,2001-12-14,2011-04-04,GENZ
+GEV,GE Vernova,2024-04-02,,GEV
+GGP,General Growth Properties,2007-07-02,2008-11-13,GGP
+GGP,General Growth Properties,2013-12-10,2018-08-28,GGP
+GHC,Graham Holdings,2013-11-29,2014-09-22,GHC
+GIC,General Instrument,1998-02-02,2000-01-06,GIC
+GILD,Gilead Sciences,2004-07-01,,GILD
+GIS,General Mills,1996-01-02,,GIS
+GL,Globe Life,2019-08-08,,GL
+GLK,Great Lakes Chemical,1996-01-02,2005-07-05,GLK
+GLW,Corning Inc.,1996-01-02,,GLW
+GM,General Motors,1996-01-02,2009-06-03,GM
+GM,General Motors,2013-06-07,,GM
+GMCR,Keurig Green Mountain,2014-03-24,2016-03-07,GMCR
+GME,GameStop,2007-12-14,2016-04-25,GME
+GNRC,Generac Holdings,2021-03-22,,GNRC
+GNW,Genworth Financial,2005-12-02,2015-11-18,GNW
+GOOG,Google,2006-04-03,,GOOG
+GOOGL,Google (Class A),2014-04-03,,GOOGL
+GP,Georgia-Pacific,1996-01-02,2005-12-20,GP
+GPC,Genuine Parts Company,1996-01-02,,GPC
+GPN,Global Payments,2016-04-25,,GPN
+GPS,Gap,1996-01-02,2022-02-03,GPS
+GPU,GPU Inc.,1996-01-02,2001-11-07,GPU
+GR,Goodrich,1996-01-02,2012-07-31,GR
+GRA,W. R. Grace,1996-01-02,2000-12-11,GRA
+GRMN,Garmin,2012-12-12,,GRMN
+GS,Goldman Sachs Group,2002-07-22,,GS
+GT,The Goodyear Tire & Rubber Company,1996-01-02,2019-02-27,GT
+GTE,GTE,1996-01-02,2000-07-03,GTE
+GTW,Gateway 2000,1998-04-27,2006-08-01,GTW
+GWW,W. W. Grainger,1996-01-02,,GWW
+GX,Global Crossing,2000-11-06,2001-10-10,GX
+H,Harcourt General,1996-01-02,2001-06-29,H
+H,Realogy,2006-08-01,2007-04-10,H
+HAL,Halliburton,1996-01-02,,HAL
+HAR,Harman International Industries,2006-02-01,2017-03-16,HAR
+HAS,Hasbro,1996-01-02,,HAS
+HBAN,Huntington Bancshares,1997-08-06,,HBAN
+HBI,Hanesbrands,2015-03-23,2021-12-20,HBI
+HCA,HCA - The Healthcare Company,2000-05-30,2006-11-20,HCA
+HCA,HCA Holdings,2015-01-27,,HCA
+HCBK,Hudson City Bancorp,2007-02-15,2015-11-03,HCBK
+HCN,Health Care REIT,2009-01-30,2018-02-28,WELL
+HCP,HCP Inc.,2008-03-31,2019-11-05,DOC
+HCR,HCR Manor Care,1998-09-28,2007-11-09,HCR
+HD,Home Depot (The),1996-01-02,,HD
+HDI,Harley-Davidson,2000-01-31,2006-08-15,HOG
+HES,Hess Corporation,2006-05-09,2025-07-23,HES
+HET,Harrah's Entertainment,1996-01-02,2008-01-29,HET
+HFC,HollyFrontier,2018-06-18,2021-06-04,HFC
+HI,Household International,1996-01-02,2003-03-31,HI
+HIG,Hartford (The),1996-01-02,,HIG
+HII,Huntington Ingalls Industries,2018-01-03,,HII
+HLT,Hilton Hotels,1996-01-02,2007-10-25,HLT
+HLT,Hilton Worldwide Holdings,2017-06-19,,HLT
+HM,Homestake Mining,1996-01-02,2001-12-17,HM
+HMA,Health Management Associates,2001-11-07,2007-03-02,HMA
+HNZ,H. J. Heinz,1996-01-02,2013-06-07,HNZ
+HOG,Harley-Davidson,2006-08-15,2020-06-22,HOG
+HOLX,Hologic,2016-03-30,2026-04-09,HOLX
+HON,Honeywell Technologies,1996-01-02,,HON
+HONA,Honeywell Aerospace,2026-06-29,,HONA
+HOOD,Robinhood Markets,2025-09-22,,HOOD
+HOT,Starwood Hotels & Resorts,2000-11-17,2016-09-23,HOT
+HP,Helmerich & Payne,2010-03-01,2020-05-22,HP
+HPC,Hercules,1996-01-02,2008-11-14,HPC
+HPE,Hewlett Packard Enterprise,2015-11-02,,HPE
+HPQ,Hewlett-Packard,2002-05-06,,HPQ
+HRB,H&R Block,1996-01-02,2020-09-21,HRB
+HRC,HealthSouth,1997-01-08,2003-03-21,HRC
+HRL,Hormel Foods,2009-03-04,,HRL
+HRS,Harris Corporation,2008-09-22,2019-07-01,LHX
+HSIC,Henry Schein,2015-03-18,,HSIC
+HSP,Hospira,2004-05-03,2015-09-03,HSP
+HST,Host Hotels & Resorts,2007-03-20,,HST
+HSY,Hershey Company (The),1996-01-02,,HSY
+HUBB,Hubbell,2023-10-18,,HUBB
+HUM,Humana,1996-01-02,,HUM
+HWM,Howmet Aerospace,2020-04-01,,HWM
+HWP,Hewlett-Packard,1996-01-02,2002-05-06,HPQ
+IACI,IAC/InterActiveCorp,2006-12-01,2008-08-21,IACI
+IBKR,Interactive Brokers,2025-08-28,,IBKR
+IBM,IBM,1996-01-02,,IBM
+ICE,IntercontinentalExchange,2007-09-26,,ICE
+IDXX,IDEXX Laboratories,2017-01-05,,IDXX
+IEX,IDEX Corporation,2019-08-09,,IEX
+IFF,International Flavors & Fragrances,1996-01-02,,IFF
+IGT,International Game Technology,2001-09-04,2014-06-23,IGT
+IIN,ITT Industries,1996-01-02,2000-09-05,ITT
+IKN,IKON Office Solutions,1997-01-27,2000-06-29,IKN
+ILMN,Illumina,2015-11-19,2024-06-24,ILMN
+ILMN,"Illumina, Inc.",2026-09-21,,ILMN
+IMNX,Immunex,2001-09-21,2002-07-17,IMNX
+INCY,Incyte,2017-02-28,,INCY
+INFO,IHS Markit,2017-06-02,2022-03-02,INFO
+INTC,Intel,1996-01-02,,INTC
+INTU,Intuit,2000-12-11,,INTU
+INVH,Invitation Homes,2022-09-19,,INVH
+IP,International Paper,1996-01-02,,IP
+IPG,Interpublic Group,1996-01-02,2025-11-28,IPG
+IPGP,IPG Photonics,2018-03-07,2022-06-21,IPGP
+IQV,IQVIA Holdings,2017-11-15,,IQV
+IR,Ingersoll-Rand,1996-01-02,2009-07-01,IR
+IR,Ingersoll-Rand,2010-11-17,,IR
+IRM,Iron Mountain,2009-01-06,,IRM
+ISRG,Intuitive Surgical,2008-06-02,,ISRG
+IT,Gartner,2017-04-05,,IT
+ITT,ITT Industries,2000-09-05,2011-11-01,ITT
+ITW,Illinois Tool Works,1996-01-02,,ITW
+IVZ,Invesco,2008-08-21,,IVZ
+J,Jacobs Engineering Group,2019-12-10,,J
+JAVA,Sun Microsystems,2007-08-27,2010-01-29,JAVA
+JBHT,J.B. Hunt Transport Services,2015-07-01,,JBHT
+JBL,Jabil Circuit,2001-01-30,2014-11-05,JBL
+JBL,Jabil,2023-12-18,,JBL
+JCI,Johnson Controls,1996-01-02,,JCI
+JCP,J. C. Penney,1996-01-02,2013-12-02,JCP
+JDSU,JDS Uniphase,2000-07-27,2013-12-23,JDSU
+JEC,Jacobs Engineering Group,2007-10-26,2019-12-10,J
+JEF,Jefferies Financial Group,2018-05-24,2019-09-26,JEF
+JHF,John Hancock Financial Services,2001-06-29,2004-04-29,JHF
+JKHY,Jack Henry & Associates,2018-11-13,,JKHY
+JNJ,Johnson & Johnson,1996-01-02,,JNJ
+JNPR,Juniper Networks,2006-06-02,2025-07-09,JNPR
+JNS,Janus Capital Group,2003-01-02,2011-11-23,JNS
+JNY,Jones Apparel Group,2001-12-17,2009-03-04,JNY
+JOS,Jostens,1996-01-02,2000-05-10,JOS
+JOY,Joy Global,2011-12-06,2015-10-08,JOY
+JOYG,Joy Global,2011-02-28,2011-12-06,JOY
+JP,Jefferson-Pilot,1996-01-02,2006-04-03,JP
+JPM,JPMorgan Chase,1996-01-02,,JPM
+JWN,Nordstrom,1999-06-10,2020-06-22,JWN
+K,Kellanova,1996-01-02,2025-12-11,K
+KBH,KB Home,1996-01-02,2009-12-21,KBH
+KDP,Keurig Dr Pepper,2022-06-21,,KDP
+KEY,KeyCorp,1996-01-02,,KEY
+KEYS,Keysight,2018-11-06,,KEYS
+KFT,Kraft Foods,2007-04-02,2012-10-02,MDLZ
+KG,King Pharmaceuticals,2000-10-03,2010-12-20,KG
+KHC,Kraft Heinz,2015-07-06,,KHC
+KIM,Kimco Realty,2006-04-03,,KIM
+KKR,KKR,2024-06-24,,KKR
+KLAC,KLA-Tencor,1997-09-15,,KLAC
+KM,Kmart,1996-01-02,2002-01-17,KM
+KMB,Kimberly-Clark,1996-01-02,,KMB
+KMG,Kerr-McGee,1996-01-02,2006-08-11,KMG
+KMI,Kinder Morgan,2000-12-12,2007-05-31,KMI
+KMI,Kinder Morgan,2012-05-25,,KMI
+KMX,CarMax,2010-06-28,2025-10-31,KMX
+KO,Coca-Cola Company (The),1996-01-02,,KO
+KORS,Michael Kors,2013-11-13,2019-01-02,CPRI
+KR,Kroger,1996-01-02,,KR
+KRB,MBNA,1996-01-02,2006-01-03,KRB
+KRFT,Kraft Foods Group,2012-10-02,2015-07-06,KRFT
+KRI,Knight Ridder,1996-01-02,2006-06-28,KRI
+KSE,KeySpan,2000-08-21,2007-08-27,KSE
+KSS,Kohl's,1998-08-14,2020-09-21,KSS
+KSU,Kansas City Southern Industries,1999-04-05,2000-07-13,KSU
+KSU,Kansas City Southern,2013-05-24,2021-12-14,KSU
+KVUE,Kenvue,2023-08-25,2026-11-04,KVUE
+L,Loews Corporation,2008-06-23,,L
+LB,L Brands,2013-12-02,2021-08-03,BBWI
+LDG,Longs Drug Stores,1996-01-02,2001-07-02,LDG
+LDOS,Leidos,2019-08-09,,LDOS
+LEG,Leggett & Platt,1999-10-18,2021-12-20,LEG
+LEH,Lehman Brothers,1998-01-12,2008-09-17,LEH
+LEN,Lennar,2005-10-04,,LEN
+LH,Laboratory Corp. of America,2004-11-01,,LH
+LHX,L3Harris Technologies,2019-07-01,,LHX
+LIFE,Life Technologies,2008-11-24,2014-01-24,LIFE
+LII,Lennox International,2024-12-23,,LII
+LIN,Linde plc,2018-11-06,,LIN
+LITE,Lumentum,2026-03-23,,LITE
+LIZ,Liz Claiborne,1996-01-02,2008-12-02,LIZ
+LKQ,LKQ Corporation,2016-05-23,2025-12-22,LKQ
+LLL,L-3 Communications,2004-12-01,2019-07-01,LLL
+LLTC,Linear Technology,2000-04-03,2017-03-13,LLTC
+LLY,Lilly (Eli),1996-01-02,,LLY
+LM,Legg Mason,2006-04-24,2016-12-02,LM
+LMT,Lockheed Martin,1996-01-02,,LMT
+LNC,Lincoln National Corporation,1996-01-02,2023-09-18,LNC
+LNG,Cheniere Energy,2026-12-21,,LNG
+LNT,Alliant Energy,2016-07-01,,LNT
+LO,Lorillard,2008-06-11,2015-06-12,LO
+LOW,Lowe's,1996-01-02,,LOW
+LPX,Louisiana-Pacific,1996-01-02,2006-11-10,LPX
+LRCX,Lam Research,2012-06-05,,LRCX
+LSI,LSI Corporation,1996-01-02,2014-05-08,LSI
+LTD,L Brands,1996-01-02,2013-12-02,BBWI
+LTR,Loews Corporation,1996-01-02,2008-06-23,L
+LU,Lucent Technologies,1996-10-01,2006-12-01,LU
+LUK,Leucadia National,2007-08-27,2018-05-24,JEF
+LULU,Lululemon Athletica,2023-10-18,,LULU
+LUMN,Lumen Technologies,2020-09-18,2023-03-20,LUMN
+LUV,Southwest Airlines,1996-01-02,,LUV
+LVLT,Level 3 Communications,2014-11-05,2017-10-13,LVLT
+LVS,Las Vegas Sands,2019-10-03,,LVS
+LW,Lamb Weston,2018-12-03,2026-03-23,LW
+LXK,Lexmark International,1999-08-13,2012-10-01,LXK
+LYB,LyondellBasell Industries,2012-09-05,,LYB
+LYV,Live Nation Entertainment,2019-12-23,,LYV
+M,Macy's,2007-06-01,2020-04-06,M
+MA,Mastercard,2008-07-18,,MA
+MAA,Mid-America Apartment Communities,2016-12-02,,MAA
+MAC,Macerich,2013-05-09,2019-12-23,MAC
+MAR,Marriott International,1996-01-02,,MAR
+MAS,Masco,1996-01-02,,MAS
+MAT,Mattel,1996-01-02,2019-06-07,MAT
+MAY,The May Department Stores Company,1996-01-02,2005-08-30,MAY
+MBC,MasterBrand,2022-12-15,2022-12-19,MBC
+MBI,MBIA,1996-12-03,2009-12-21,MBI
+MCD,McDonald's,1996-01-02,,MCD
+MCHP,Microchip Technology,2007-09-07,,MCHP
+MCK,McKesson HBOC,1999-01-13,,MCK
+MCO,Moody's,2000-10-03,,MCO
+MDLZ,Mondelez International,2012-10-02,,MDLZ
+MDP,Meredith Corporation,1996-01-02,2011-01-04,MDP
+MDR,McDermott International,1996-01-02,2003-08-20,MDR
+MDT,Medtronic,1996-01-02,,MDT
+MEA,Mead Corporation,1996-01-02,2002-01-30,MEA
+MEDI,MedImmune,2000-06-16,2007-06-01,MEDI
+MEE,Massey Energy,2000-12-01,2000-12-22,MEE
+MEE,Massey Energy,2008-06-23,2011-06-02,MEE
+MEL,Mellon Financial,1996-01-02,2007-07-02,MEL
+MER,Merrill Lynch,1996-01-02,2009-01-02,MER
+MERQ,Mercury Interactive,2000-06-29,2006-01-04,MERQ
+MET,MetLife,2000-12-11,,MET
+META,Meta Platforms,2022-06-09,,META
+MFE,McAfee,2008-12-23,2011-03-01,MFE
+MGM,MGM Resorts International,2017-07-26,,MGM
+MHFI,McGraw Hill Financial,2013-05-14,2016-04-28,SPGI
+MHK,Mohawk Industries,2013-12-23,2025-12-22,MHK
+MHP,McGraw-Hill,1996-01-02,2013-05-14,SPGI
+MHS,Medco Health Solutions,2003-08-20,2012-04-02,MHS
+MI,Marshall & Ilsley,2002-02-11,2011-07-06,MI
+MIL,Millipore,1996-01-02,2010-07-15,MIL
+MIR,Mirage Resorts,1997-08-07,2000-06-01,MIR
+MIR,Mirant,2001-04-03,2003-07-17,MIR
+MJN,Mead Johnson Nutrition,2009-12-21,2017-06-19,MJN
+MKC,McCormick & Company,2003-03-21,,MKC
+MKG,Mallinckrodt,1996-01-02,2000-10-18,MKG
+MKTX,MarketAxess,2019-07-01,2025-09-22,MKTX
+MLM,Martin Marietta Materials,2014-07-02,,MLM
+MMC,Marsh McLennan,1996-01-02,2026-01-14,MRSH
+MMI,Motorola Mobility,2011-01-04,2012-05-25,MMI
+MMM,3M,1996-01-02,,MMM
+MNK,Mallinckrodt,2014-08-19,2017-07-26,MNK
+MNST,Monster Worldwide,2003-05-01,2008-11-10,MWW
+MNST,Monster Beverage,2012-06-29,,MNST
+MO,Altria,1996-01-02,,MO
+MOH,Molina Healthcare,2022-03-02,2026-03-23,MOH
+MOLX,Molex,1999-12-01,2013-12-10,MOLX
+MON,Monsanto,2002-08-14,2018-06-07,MON
+MOS,The Mosaic Company,2011-09-26,2026-12-21,MOS
+MOT,Motorola,1996-01-02,2011-01-04,MSI
+MPC,Marathon Petroleum,2011-07-01,,MPC
+MPWR,Monolithic Power Systems,2021-02-12,,MPWR
+MRK,Merck & Co.,1996-01-02,,MRK
+MRNA,Moderna,2021-07-21,,MRNA
+MRO,Marathon Oil,1996-01-02,2024-11-26,MRO
+MRSH,Marsh McLennan,2026-01-14,,MRSH
+MRVL,Marvell Technology,2026-06-22,,MRVL
+MS,Morgan Stanley,2006-01-17,,MS
+MSCI,MSCI,2018-04-04,,MSCI
+MSFT,Microsoft,1996-01-02,,MSFT
+MSI,Motorola Solutions,2011-01-04,,MSI
+MTB,M&T Bank,2004-02-27,,MTB
+MTC,Monsanto,1996-01-02,2000-04-03,PHA
+MTCH,Match Group,2021-09-20,2026-03-23,MTCH
+MTD,Mettler-Toledo International,2016-09-06,,MTD
+MTG,MGIC Investment,1996-07-19,2008-10-31,MTG
+MTW,The Manitowoc Company,2007-11-16,2009-09-01,MTW
+MU,Micron Technology,1996-01-02,,MU
+MUR,Murphy Oil,2005-08-15,2017-07-26,MUR
+MWD,"Morgan Stanley, Dean Witter, Discover & Co.",1997-06-02,2006-01-17,MS
+MWV,MeadWestvaco,2002-01-30,2015-07-02,SW
+MWW,Monster Worldwide,2008-11-10,2011-12-19,MWW
+MXIM,Maxim Integrated Products,2000-05-10,2007-09-27,MXIM
+MXIM,Maxim Integrated,2018-12-03,2021-08-30,MXIM
+MYG,Maytag,1996-01-02,2006-04-03,MYG
+MYL,Mylan Laboratories,2004-04-23,2020-11-17,VTRS
+MZ,Milacron,1996-01-02,2000-06-29,MZ
+N,Inco,1996-01-02,2002-07-22,N
+NAV,Navistar International,1996-01-02,2006-12-20,NAV
+NAVI,Navient,2014-05-01,2018-06-05,NAVI
+NBL,Noble Energy,2007-10-08,2020-10-12,NBL
+NBR,Nabors Industries,2000-10-18,2015-03-23,NBR
+NC,NACCO Industries,1996-01-02,2000-06-05,NC
+NCC,National City Corporation,1996-01-02,2009-01-02,NCC
+NCE,New Century Energies,1998-11-03,2000-08-21,NCE
+NCLH,Norwegian Cruise Line Holdings,2017-10-13,,NCLH
+NCR,NCR,2000-01-04,2007-10-01,NCR
+NDAQ,Nasdaq OMX Group,2008-10-22,,NDAQ
+NDSN,Nordson Corporation,2022-02-15,,NDSN
+NE,Noble Drilling,2001-01-16,2009-03-27,NE
+NE,Noble Corporation,2011-01-18,2015-07-20,NE
+NEE,NextEra Energy,2010-06-23,,NEE
+NEM,Newmont,1996-01-02,,NEM
+NFB,North Fork Bancorporation,2002-07-17,2006-12-01,NFB
+NFLX,Netflix,2010-12-20,,NFLX
+NFX,Newfield Exploration,2010-12-20,2019-02-15,NFX
+NGH,Nabisco Group Holdings,1999-06-15,2000-12-12,NGH
+NI,NiSource,2000-11-02,,NI
+NKE,"Nike, Inc.",1996-01-02,,NKE
+NKTR,Nektar Therapeutics,2018-03-19,2019-10-03,NKTR
+NLOK,NortonLifeLock,2019-11-05,2022-11-08,GEN
+NLSN,Nielsen Holdings,2013-07-09,2022-10-12,NLSN
+NMK,Niagara Mohawk Holdings,1996-01-02,2002-02-01,NMK
+NOC,Northrop Grumman,1996-01-02,,NOC
+NOV,National Oilwell Varco,2005-03-14,2021-09-20,NOV
+NOVL,Novell,1996-01-02,2011-04-28,NOVL
+NOW,ServiceNow,2019-11-21,,NOW
+NRG,NRG Energy,2010-01-29,,NRG
+NSC,Norfolk Southern,1996-01-02,,NSC
+NSI,National Service Industries,1996-01-02,2001-12-03,NSI
+NSM,National Semiconductor,1996-01-02,2011-09-26,NSM
+NSP,Northern States Power,1996-01-02,2000-08-21,XEL
+NT,Nortel Networks,1996-01-02,2002-07-22,NT
+NTAP,Network Appliance,1999-06-25,,NTAP
+NTRS,Northern Trust,1998-01-30,,NTRS
+NU,Northeast Utilities,2009-03-17,2015-02-19,ES
+NUE,Nucor,1996-01-02,,NUE
+NVDA,Nvidia,2001-11-30,,NVDA
+NVLS,Novellus Systems,2000-06-19,2012-06-05,NVLS
+NVR,NVR,2019-09-26,,NVR
+NWL,Newell Brands,1996-01-02,2023-09-18,NWL
+NWS,News Corp (Class B),2015-09-21,,NWS
+NWS.A,News Corporation,2004-12-20,2008-12-29,NWSA
+NWSA,News Corporation,2008-12-29,,NWSA
+NXPI,NXP,2021-03-22,,NXPI
+NXTL,Nextel Communications,1998-04-01,2005-08-15,NXTL
+NYT,The New York Times Company,1996-01-02,2010-12-20,NYT
+NYX,NYSE Euronext,2007-10-25,2013-11-13,NYX
+O,Realty Income,2015-04-07,,O
+OAT,Quaker Oats,1996-01-02,2001-08-03,OAT
+ODFL,Old Dominion Freight Line,2019-12-09,,ODFL
+ODP,Office Depot,1999-06-24,2010-12-20,ODP
+OGN,Organon & Co.,2021-06-03,2023-10-18,OGN
+OI,Owens-Illinois,1997-08-04,2000-12-11,OI
+OI,Owens-Illinois,2009-01-02,2016-12-02,OI
+OK,Old Kent Financial,1999-12-02,2001-04-02,OK
+OKE,ONEOK,1996-01-02,2001-08-30,OKE
+OKE,ONEOK,2010-03-15,,OKE
+OKTA,"Okta, Inc.",2026-11-04,,OKTA
+OMC,Omnicom Group,1997-12-24,,OMC
+OMX,OfficeMax,2004-11-01,2008-06-23,OMX
+ON,ON Semiconductor,2022-06-21,,ON
+ONE,Bank One,1996-01-02,2004-07-01,ONE
+ORCL,Oracle Corporation,1996-01-02,,ORCL
+ORLY,O'Reilly Automotive,2009-03-27,,ORLY
+OTIS,Otis Worldwide,2020-04-03,,OTIS
+OWC,Owens Corning,1996-01-02,2000-10-02,OWC
+OXY,Occidental Petroleum,1996-01-02,,OXY
+P,Phillips Petroleum,1996-01-02,2002-09-03,COP
+P,Everpure,2026-09-21,,P
+PALM,Palm,2000-07-28,2002-08-14,PALM
+PANW,Palo Alto Networks,2023-06-20,,PANW
+PARA,Paramount Global,2022-02-17,2025-08-08,SKYD
+PAYC,Paycom,2020-01-28,2026-03-23,PAYC
+PAYX,Paychex,1998-10-01,,PAYX
+PBCT,People's United Financial,2008-11-13,2022-04-04,PBCT
+PBG,Pepsi Bottling Group,2001-05-14,2010-03-01,PBG
+PBI,Pitney Bowes,1996-01-02,2017-03-01,PBI
+PBY,Pep Boys,1996-01-02,2000-04-03,PBY
+PCAR,Paccar,1996-01-02,,PCAR
+PCG,Pacific Gas & Electric Company,1996-01-02,2019-01-18,PCG
+PCG,PG&E,2022-10-03,,PCG
+PCH,Potlatch,1996-01-02,2001-07-09,PCH
+PCL,Plum Creek Timber,2002-01-17,2016-02-22,PCL
+PCLN,Priceline.com,2009-11-06,2018-02-27,BKNG
+PCP,Precision Castparts,2007-06-01,2016-02-01,PCP
+PCS,Sprint PCS Group,1998-11-24,2004-04-23,PCS
+PCS,MetroPCS Communications,2009-06-30,2013-05-01,PCS
+PD,Phelps Dodge,1996-01-02,2007-03-20,PD
+PDCO,Patterson Companies,2005-10-11,2018-03-19,PDCO
+PDG,Placer Dome,1996-01-02,2002-07-22,PDG
+PE,PECO Energy,1996-01-02,2000-10-23,EXC
+PEAK,Healthpeak Properties,2019-11-05,2024-03-04,DOC
+PEB,PE Biosystems Group,1999-05-06,2000-11-30,ABI
+PEG,Public Service Enterprise Group,1996-01-02,,PEG
+PENN,Penn National Gaming,2021-03-22,2022-09-19,PENN
+PEP,PepsiCo,1996-01-02,,PEP
+PETM,PetSmart,2012-10-05,2015-03-12,PETM
+PFE,Pfizer,1996-01-02,,PFE
+PFG,Principal Financial Group,2002-07-22,,PFG
+PG,Procter & Gamble,1996-01-02,,PG
+PGL,Peoples Energy,1996-01-02,2007-02-22,PGL
+PGN,Progress Energy,2000-12-11,2012-07-02,PGN
+PGR,Progressive Corporation,1997-08-04,,PGR
+PH,Parker Hannifin,1996-01-02,,PH
+PHA,Pharmacia,2000-04-03,2003-04-16,PHA
+PHM,PulteGroup,1996-01-02,,PHM
+PKG,Packaging Corporation of America,2017-07-26,,PKG
+PKI,PerkinElmer,1999-10-26,2023-05-16,RVTY
+PLD,ProLogis,2003-07-17,,PLD
+PLL,Pall Corporation,1996-01-02,2015-08-31,PLL
+PLTR,Palantir Technologies,2024-09-23,,PLTR
+PM,Philip Morris International,2008-03-31,,PM
+PMCS,PMC-Sierra,2001-08-03,2007-07-02,PMCS
+PMTC,Parametric Technology,1997-04-03,2007-01-03,PMTC
+PNC,PNC Financial Services,1996-01-02,,PNC
+PNR,Pentair,2012-10-01,,PNR
+PNU,Pharmacia & Upjohn,1996-01-02,2000-04-03,PNU
+PNW,Pinnacle West Capital,1999-10-04,,PNW
+PODD,Insulet,2023-03-15,,PODD
+POM,Pepco Holdings,2007-11-09,2016-03-30,POM
+POOL,Pool Corporation,2020-10-07,2026-06-22,POOL
+PPG,PPG Industries,1996-01-02,,PPG
+PPL,PPL Corporation,1996-01-02,,PPL
+PRD,Polaroid,1996-01-02,2000-12-12,PRD
+PRGO,Perrigo,2011-12-19,2021-09-20,PRGO
+PRU,Prudential Financial,2002-07-22,,PRU
+PSA,Public Storage,2005-08-19,,PSA
+PSFT,PeopleSoft,1998-10-02,2004-12-29,PSFT
+PSKY,Paramount Skydance,2025-08-08,2026-10-06,SKYD
+PSX,Phillips 66,2012-05-01,,PSX
+PTC,PTC,2021-04-20,,PTC
+PTV,Pactiv,1999-11-05,2010-11-17,PTV
+PVH,PVH,2013-02-14,2022-09-19,PVH
+PVN,Providian Financial,1996-01-02,2005-10-03,PVN
+PWER,Power-One,2000-10-23,2005-03-14,PWER
+PWJ,PaineWebber Group,1999-06-04,2000-11-06,PWJ
+PWR,Quanta Services,2009-07-01,,PWR
+PX,Praxair,1996-01-02,2018-10-31,PX
+PXD,Pioneer Natural Resources,2008-09-24,2024-05-08,PXD
+PYPL,PayPal Holdings,2015-07-20,,PYPL
+Q,Qwest Communications,2000-07-06,2011-04-01,Q
+Q,Quintiles IMS Holdings,2017-08-29,2017-11-15,IQV
+Q,Qnity Electronics,2025-11-03,,Q
+QCOM,Qualcomm,1999-07-22,,QCOM
+QEP,QEP Resources,2010-07-01,2015-07-01,QEP
+QLGC,QLogic,2000-12-12,2011-01-18,QLGC
+QRVO,Qorvo,2015-06-12,2024-12-23,QRVO
+QTRN,Quintiles Transnational,1999-11-16,2003-09-26,QTRN
+R,Ryder System,1996-01-02,2017-06-19,R
+RAD,Rite Aid,1996-01-02,2000-07-27,RAD
+RAI,Reynolds American,2004-08-02,2017-07-26,RAI
+RAL,Ralston Purina,1996-01-02,2001-12-13,RAL
+RATL,Rational Software,2002-02-01,2003-02-21,RATL
+RBK,Reebok International,1996-01-02,2006-02-01,RBK
+RCL,Royal Caribbean Cruises,2014-12-05,,RCL
+RD,Royal Dutch Petroleum,1996-01-02,2002-07-22,RD
+RDC,Rowan Companies,1996-01-02,2014-08-19,RDC
+RDDT,Reddit,2026-08-18,,RDDT
+RE,Everest Re Group,2017-06-19,2023-07-10,EG
+REG,Regency Centers,2017-03-02,,REG
+REGN,Regeneron Pharmaceuticals,2013-05-01,,REGN
+REI,Reliant Energy,1999-02-08,2002-10-01,CNP
+RF,Regions Financial,2002-05-03,,RF
+RGBK,Regions Financial,1998-08-28,2002-05-03,RF
+RHI,Robert Half International,2000-12-05,2024-06-24,RHI
+RHT,Red Hat,2009-07-27,2019-07-15,RHT
+RIG,Transocean Sedco Forex,1999-12-31,2008-12-19,RIG
+RIG,Transocean,2013-10-29,2017-07-26,RIG
+RJF,Raymond James Financial,2017-03-20,,RJF
+RJR,R.J. Reynolds Tobacco Holdings,2002-09-04,2004-08-02,RAI
+RKT,Rocket Companies,2026-12-04,,RKT
+RKY,Adolph Coors Company,1999-03-11,2005-02-09,TAP
+RL,Polo Ralph Lauren,2007-02-02,,RL
+RLM,Reynolds Metals,1996-01-02,2000-05-04,RLM
+RMD,ResMed,2017-07-26,,RMD
+RML,Russell Corporation,1996-01-02,2000-12-12,RML
+RNB,Republic New York,1996-01-02,2000-01-03,RNB
+ROH,Rohm and Haas,1996-01-02,2009-04-02,ROH
+ROIV,Roivant Sciences,2026-12-21,,ROIV
+ROK,Rockwell Automation,1996-01-02,,ROK
+ROL,Rollins,2018-10-01,,ROL
+ROP,Roper Industries,2009-12-23,,ROP
+ROST,Ross Stores,2009-12-21,,ROST
+RRC,Range Resources,2007-12-21,2018-06-18,RRC
+RRD,R. R. Donnelley,1996-01-02,2012-12-12,RRD
+RSG,Republic Services,2008-12-05,,RSG
+RSH,RadioShack,2000-05-31,2011-07-01,RSH
+RTN,Raytheon Company,2001-05-15,2020-04-06,RTN
+RTN.B,Raytheon Company (Class B),1997-12-18,2001-05-15,RTN
+RTX,Raytheon Technologies,2020-04-03,,RTX
+RVTY,Revvity,2023-05-16,,RVTY
+RX,IMS Health,1998-07-01,2010-03-01,RX
+S,"Sears, Roebuck and Co.",1996-01-02,2005-03-28,S
+S,Sprint Nextel,2005-08-15,2013-07-09,S
+SAF,Safeco,2006-11-30,2008-09-23,SAF
+SAFC,Safeco,1996-01-02,2006-11-30,SAF
+SAI,SAIC,2009-12-21,2013-09-23,SAI
+SANM,Sanmina,2000-06-21,2007-07-02,SANM
+SAPE,Sapient,2000-05-05,2002-05-13,SAPE
+SATS,EchoStar,2026-03-23,2026-06-24,ECHO
+SBAC,SBA Communications,2017-09-01,,SBAC
+SBC,SBC Communications,1996-01-02,2005-12-01,T
+SBL,Symbol Technologies,2000-12-11,2007-01-10,SBL
+SBNY,Signature Bank,2021-12-20,2023-03-15,SBNY
+SBUX,Starbucks,2000-06-08,,SBUX
+SCG,SCANA,2009-01-02,2019-01-02,SCG
+SCH,Charles Schwab,1997-06-02,2005-12-20,SCHW
+SCHW,The Charles Schwab Corporation,2005-12-20,,SCHW
+SDS,SunGard Data Systems,2002-07-22,2005-08-12,SDS
+SE,Spectra Energy,2007-01-03,2017-02-28,SE
+SEBL,Siebel Systems,2000-05-05,2006-02-01,SEBL
+SEDG,SolarEdge,2021-12-20,2023-12-18,SEDG
+SEE,Sealed Air,1998-04-01,2023-12-18,SEE
+SEG,Seagate Technology,1996-08-16,2000-11-22,SEG
+SFA,Scientific-Atlanta,1996-01-02,2006-02-27,SFA
+SGI,Silicon Graphics,1996-01-02,2000-06-21,SGI
+SGP,Schering-Plough,1996-01-02,2009-11-04,SGP
+SHLD,Sears Holdings,2005-03-28,2012-09-05,SHLD
+SHW,Sherwin-Williams,1996-01-02,,SHW
+SIAL,Sigma-Aldrich,1996-01-02,2015-11-19,SIAL
+SIG,Signet Jewelers,2015-07-29,2018-03-19,SIG
+SII,Smith International,2006-10-02,2010-08-27,SII
+SIVB,SVB Financial Group,2018-03-19,2023-03-15,SIVB
+SJM,The J.M. Smucker Company,2008-11-06,,SJM
+SKYD,Skydance,2026-10-06,,SKYD
+SLB,Schlumberger,1996-01-02,,SLB
+SLE,Sara Lee,1996-01-02,2012-06-29,SLE
+SLG,SL Green Realty,2015-03-23,2021-03-22,SLG
+SLM,SLM Holding,1998-07-01,2014-05-01,SLM
+SLR,Solectron,1998-12-31,2007-10-02,SLR
+SMCI,Supermicro,2024-03-18,,SMCI
+SMI,Springs Industries,1996-01-02,2000-12-12,SMI
+SMS,Shared Medical Systems,1997-09-18,2000-06-08,SMS
+SN,SharkNinja,2026-12-02,,SN
+SNA,Snap-on,1996-01-02,,SNA
+SNDK,SanDisk,2006-04-20,2016-05-13,SNDK
+SNDK,Sandisk,2025-11-28,,SNDK
+SNI,Scripps Networks Interactive,2008-07-01,2018-03-07,SNI
+SNPS,Synopsys,2017-03-16,,SNPS
+SNV,Synovus Financial,1997-12-01,2008-01-02,SNV
+SO,Southern Company,1996-01-02,,SO
+SOLS,Solstice Advanced Materials,2025-10-30,2025-12-22,SOLS
+SOLV,Solventum,2024-04-01,,SOLV
+SOTR,SouthTrust,1999-03-01,2004-11-01,SOTR
+SOV,Sovereign Bancorp,2004-07-01,2009-01-30,SOV
+SPC,The St. Paul Companies,1996-01-02,2004-04-02,TRV
+SPG,Simon Property Group,2002-06-26,,SPG
+SPGI,S&P Global,2016-04-28,,SPGI
+SPLS,Staples,1998-10-07,2017-09-18,SPLS
+SRCL,Stericycle,2008-11-19,2018-12-03,SRCL
+SRE,Sempra Energy,1998-06-29,,SRE
+SRV,Service Corporation International,1996-01-02,2000-03-16,SRV
+SSP,The E.W. Scripps Company,2005-12-20,2008-07-01,SSP
+STA,The St. Paul Travelers Companies,2004-04-02,2007-02-27,TRV
+STE,Steris,2019-12-23,,STE
+STI,SunTrust Banks,1996-01-02,2019-12-09,STI
+STJ,St. Jude Medical,1996-01-02,2017-01-05,STJ
+STLD,Steel Dynamics,2022-12-22,,STLD
+STR,Questar,2006-12-01,2010-07-01,STR
+STT,State Street,1997-08-18,,STT
+STX,Seagate Technology,2012-07-02,,STX
+STZ,Constellation Brands,2005-07-05,,STZ
+SUB,Summit Bancorp,1998-01-28,2001-03-01,SUB
+SUN,Sunoco,1996-01-02,2012-10-05,SUN
+SUNW,Sun Microsystems,1996-01-02,2007-08-27,JAVA
+SV,Stilwell Financial,2000-07-13,2003-01-02,JNS
+SVU,Supervalu,1996-01-02,2012-05-01,SVU
+SW,Smurfit Westrock,2024-07-08,,SW
+SWK,Stanley Black & Decker,1996-01-02,,SWK
+SWKS,Skyworks Solutions,2015-03-12,,SWKS
+SWN,Southwestern Energy,2008-06-06,2017-04-04,SWN
+SWY,Safeway,1998-11-13,2015-01-27,SWY
+SYF,Synchrony Financial,2015-11-18,,SYF
+SYK,Stryker,2000-12-12,,SYK
+SYMC,Symantec,2003-03-31,2019-11-05,GEN
+SYY,Sysco,1996-01-02,,SYY
+T,AT&T Corp.,1996-01-02,2005-11-21,T
+T,AT&T Inc.,2005-12-01,,T
+TAN,Tandy,1996-01-02,2000-05-31,RSH
+TAP,Molson Coors Brewing Company,2005-02-09,2026-09-21,TAP
+TAP.B,Travelers Property Casualty (Class B),2002-08-21,2004-04-02,TAP.B
+TDC,Teradata,2007-10-01,2017-06-19,TDC
+TDG,TransDigm Group,2016-06-03,,TDG
+TDY,Teledyne,2020-06-22,,TDY
+TE,TECO Energy,2001-10-10,2016-07-01,TE
+TECH,Bio-Techne,2021-08-30,2026-12-04,TECH
+TEG,Integrys Energy Group,2007-02-22,2015-07-01,TEG
+TEK,Tektronix,1996-01-02,2007-11-16,TEK
+TEL,Tyco Electronics,2007-07-02,2009-06-26,TEL
+TEL,TE Connectivity,2011-10-17,,TEL
+TER,Teradyne,1999-11-15,2013-12-23,TER
+TER,Teradyne,2020-09-21,,TER
+TEX,Terex,2006-12-20,2008-11-06,TEX
+TFC,Truist Financial,2019-12-09,,TFC
+TFCF,Twenty-First Century Fox (Class B),2019-03-19,2019-03-20,TFCF
+TFCFA,Twenty-First Century Fox (Class A),2019-03-19,2019-03-20,TFCFA
+TFX,Teleflex,2019-01-18,2025-03-24,TFX
+TGNA,TEGNA,2015-06-29,2017-06-02,TGNA
+TGT,Target Corporation,2000-01-31,,TGT
+THC,Tenet Healthcare,1996-01-02,2016-04-18,THC
+TIE,Titanium Metals,2007-10-29,2012-12-24,TIE
+TIF,Tiffany & Co.,2000-06-21,2021-01-07,TIF
+TIN,Temple-Inland,1996-01-02,2007-12-31,TIN
+TJX,TJX Companies,1996-01-02,,TJX
+TKO,TKO Group Holdings,2025-03-24,,TKO
+TKR,Timken,1996-01-02,2001-08-07,TKR
+TLAB,Tellabs,1996-01-02,2011-12-21,TLAB
+TMC,Times Mirror,1996-01-02,2000-06-13,TMC
+TMK,Torchmark,1996-01-02,2019-08-08,GL
+TMO,Thermo Electron,1997-01-02,,TMO
+TMPW,TMP Worldwide,2001-06-04,2003-05-01,MWW
+TMUS,T-Mobile US,2019-07-15,,TMUS
+TNB,Thomas & Betts,1996-01-02,2004-08-03,TNB
+TOS,Tosco,1999-09-20,2001-09-21,TOS
+TOY,"Toys ""R"" Us",1996-01-02,2005-07-22,TOY
+TPL,Texas Pacific Land Corporation,2024-11-26,,TPL
+TPR,Tapestry,2017-10-31,,TPR
+TRB,Tribune Company,1996-01-02,2007-12-21,TRB
+TRGP,Targa Resources,2022-10-12,,TRGP
+TRIP,TripAdvisor,2011-12-21,2019-12-23,TRIP
+TRMB,Trimble,2021-01-21,,TRMB
+TROW,T. Rowe Price Associates,1999-10-13,,TROW
+TRV,The Travelers Companies,2007-02-27,,TRV
+TRW,TRW Inc.,1996-01-02,2002-12-12,TRW
+TSCO,Tractor Supply,2014-01-24,,TSCO
+TSG,Sabre Holdings,2000-03-16,2007-04-02,TSG
+TSLA,Tesla,2020-12-21,,TSLA
+TSN,Tyson Foods,2005-08-11,,TSN
+TSO,Tesoro,2007-09-27,2017-08-01,ANDV
+TSS,Total System Services,2008-01-02,2019-09-23,TSS
+TT,Trane,2007-11-28,2008-06-06,TT
+TT,Trane Technologies,2020-03-03,,TT
+TTD,The Trade Desk,2025-07-18,2026-09-21,TTD
+TTWO,Take-Two Interactive,2018-03-19,,TTWO
+TUP,Tupperware,1996-05-31,2004-03-25,TUP
+TWC,Time Warner Cable,2009-03-30,2016-05-18,TWC
+TWLO,Twilio,2026-10-06,,TWLO
+TWTR,Twitter,2018-06-07,2022-11-01,TWTR
+TWX,Time Warner,1996-01-02,2001-01-12,TWX
+TWX,Time Warner,2003-10-16,2018-06-20,TWX
+TX,Texaco,1996-01-02,2001-10-10,TX
+TXN,Texas Instruments,1996-01-02,,TXN
+TXT,Textron,1996-01-02,,TXT
+TXU,TXU Corporation,1996-01-02,2007-10-10,TXU
+TYC,Tyco International,1996-01-02,2009-03-17,TYC
+TYC,Tyco International,2010-08-27,2016-09-06,TYC
+TYL,Tyler Technologies,2020-06-22,,TYL
+U,US Airways Group,1996-01-02,2002-05-15,U
+UA,Under Armour,2014-05-01,2022-06-21,UA
+UA.C,Under Armour (Class C),2016-04-08,2016-12-07,UA.C
+UAA,Under Armour (Class A),2016-12-07,2022-06-21,UAA
+UAL,United Continental Holdings,2015-09-03,,UAL
+UBER,Uber,2023-12-18,,UBER
+UCL,Unocal,1996-01-02,2005-08-11,UCL
+UCM,Unicom,1996-01-02,2000-10-23,UCM
+UDR,UDR,2016-03-07,,UDR
+UHS,Universal Health Services,2014-09-22,,UHS
+UIS,Unisys,1996-01-02,2008-11-11,UIS
+UK,Union Carbide,1996-01-02,2001-02-07,UK
+ULTA,Ulta Salon Cosmetics & Fragrance,2016-04-18,,ULTA
+UMG,MediaOne Group,1996-01-02,2000-06-15,UMG
+UN,Unilever N.V.,1996-01-02,2002-07-22,UN
+UNH,UnitedHealth Group,1996-01-02,,UNH
+UNM,Unum,1996-01-02,2021-09-20,UNM
+UNP,Union Pacific Corporation,1996-01-02,,UNP
+UPC,Union Planters,1998-10-01,2004-07-01,UPC
+UPR,Union Pacific Resources,1996-10-16,2000-07-17,UPR
+UPS,United Parcel Service,2002-07-22,,UPS
+URBN,Urban Outfitters,2010-02-08,2017-03-20,URBN
+URI,United Rentals,2014-09-22,,URI
+USB,U.S. Bancorp,1997-08-04,2001-02-26,USB
+USB,U.S. Bancorp,2001-02-27,,USB
+UST,UST Inc.,1996-01-02,2009-01-06,UST
+USW,US West,1996-01-02,2000-07-03,USW
+UTX,United Technologies,1996-01-02,2020-04-03,RTX
+UVN,Univision Communications,2001-02-07,2007-03-29,UVN
+V,Visa,2009-12-21,,V
+VAR,Varian Medical Systems,2007-02-12,2021-04-20,VAR
+VC,Visteon,2000-06-29,2006-01-03,VC
+VEEV,Veeva Systems,2026-05-07,,VEEV
+VFC,VF Corporation,1996-01-02,2024-04-03,VFC
+VIA.B,Viacom,1996-01-02,2011-12-01,VIAB
+VIAB,Viacom,2011-12-01,2019-12-05,VIAB
+VIAC,ViacomCBS,2019-12-05,2022-02-17,SKYD
+VICI,Vici Properties,2022-06-08,,VICI
+VLO,Valero Energy,2004-04-29,,VLO
+VLTO,Veralto,2023-10-02,,VLTO
+VMC,Vulcan Materials,1999-07-01,,VMC
+VMRK,Vivmark Residential,2026-08-18,,VMRK
+VNO,Vornado Realty Trust,2005-08-12,2023-01-05,VNO
+VNT,Vontier,2020-10-09,2021-03-22,VNT
+VO,Seagram,1996-01-02,2000-12-11,VO
+VRSK,Verisk Analytics,2015-10-08,,VRSK
+VRSN,VeriSign,2006-02-01,,VRSN
+VRT,Vertiv,2026-03-23,,VRT
+VRTS,Veritas Software,2000-04-03,2005-07-05,VRTS
+VRTX,Vertex Pharmaceuticals,2013-09-23,,VRTX
+VST,Vistra,2024-05-08,,VST
+VTR,Ventas,2009-03-04,,VTR
+VTRS,Viatris,2020-11-17,,VTRS
+VTSS,Vitesse Semiconductor,2000-12-12,2002-08-21,VTSS
+VYLR,Vylor,2026-10-01,,VYLR
+VZ,Verizon Communications,2000-07-03,,VZ
+W,Westvaco,1996-01-02,2002-01-30,SW
+WAB,Wabtec,2019-02-27,,WAB
+WAG,Walgreen Co.,1996-01-02,2014-12-31,WBA
+WAT,Waters Corporation,2002-01-02,,WAT
+WB,Wachovia,1996-01-02,2009-01-02,WB
+WBA,Walgreens Boots Alliance,2014-12-31,2025-08-28,WBA
+WBD,Warner Bros. Discovery,2022-04-11,2026-10-06,WBD
+WCG,WellCare,2018-09-17,2020-01-28,WCG
+WCOM,WorldCom,1996-04-01,2002-05-15,WCOM
+WDAY,"Workday, Inc.",2024-12-23,,WDAY
+WDC,Western Digital,2009-07-01,,WDC
+WEC,Wisconsin Energy,2008-10-31,,WEC
+WELL,Welltower,2018-02-28,,WELL
+WEN,Wendy's International,1996-01-02,2008-09-30,WEN
+WFC,Wells Fargo,1996-01-02,,WFC
+WFM,Whole Foods Market,2011-05-06,2017-08-29,WFM
+WFMI,Whole Foods Market,2006-01-03,2011-05-06,WFM
+WFR,MEMC Electronic Materials,2007-05-31,2011-12-19,WFR
+WFT,Weatherford International,2005-07-22,2009-02-26,WFT
+WHR,Whirlpool Corporation,1996-01-02,2024-03-18,WHR
+WIN,Winn-Dixie Stores,1996-01-02,2004-12-03,WIN
+WIN,Windstream,2006-07-18,2015-04-07,WIN
+WLA,Warner-Lambert,1996-01-02,2000-06-20,WLA
+WLL,Willamette Industries,1996-12-31,2002-02-11,WLL
+WLP,WellPoint Health Networks,1999-06-09,2014-12-03,ELV
+WLTW,Willis Towers Watson,2016-01-05,2022-01-10,WLTW
+WM,Washington Mutual,1998-12-09,2008-09-30,WM
+WM,Waste Management,2009-08-05,,WM
+WMB,Williams Companies,1996-01-02,,WMB
+WMI,Waste Management,1998-07-17,2009-08-05,WM
+WMT,Walmart,1996-01-02,,WMT
+WOR,Worthington Industries,2000-04-19,2004-12-20,WOR
+WPI,Watson Pharmaceuticals,1999-04-12,2013-01-24,AGN
+WPO,The Washington Post Company,2007-12-31,2013-11-29,GHC
+WPX,WPX Energy,2012-01-03,2014-03-24,WPX
+WRB,W. R. Berkley Corporation,2019-12-05,,WRB
+WRK,WestRock,2015-07-02,2024-07-08,SW
+WSM,"Williams-Sonoma, Inc.",2025-03-24,,WSM
+WST,West Pharmaceutical Services,2020-05-22,,WST
+WTHG,Worthington Industries,1996-01-02,2000-04-19,WOR
+WTW,Willis Towers Watson,2022-01-10,,WTW
+WU,Western Union,2006-10-02,2021-12-20,WU
+WWY,Wm. Wrigley Jr. Company,1996-01-02,2008-10-07,WWY
+WY,Weyerhaeuser,1996-01-02,,WY
+WYE,Wyeth,2002-03-11,2009-10-16,WYE
+WYN,Wyndham Worldwide,2006-08-01,2018-05-31,WYN
+WYNN,Wynn Resorts,2008-11-14,,WYNN
+X,United States Steel,1996-01-02,2014-07-02,X
+XEC,Cimarex Energy,2014-06-23,2020-03-03,XEC
+XEL,Xcel Energy,2000-08-21,,XEL
+XL,XL Capital,2001-09-04,2018-09-17,XL
+XLNX,Xilinx,1999-11-08,2022-02-15,XLNX
+XOM,Exxon Mobil,1999-12-01,,XOM
+XRAY,Dentsply International,2008-11-14,2024-04-03,XRAY
+XRX,Xerox,1996-01-02,2021-03-22,XRX
+XTO,XTO Energy,2004-12-29,2010-06-28,XTO
+XYL,Xylem,2011-11-01,,XYL
+XYZ,"Block, Inc.",2025-07-23,,XYZ
+YHOO,Yahoo!,1999-12-08,2017-06-19,YHOO
+YNR,Young & Rubicam,2000-01-06,2000-10-03,YNR
+YUM,Tricon Global Restaurants,1997-10-07,,YUM
+ZBH,Zimmer Biomet Holdings,2015-06-29,,ZBH
+ZBRA,Zebra Technologies,2019-12-23,,ZBRA
+ZION,Zions Bancorporation,2001-06-25,2024-03-18,ZION
+ZMH,Zimmer Holdings,2001-08-07,2015-06-29,ZBH
+ZTS,Zoetis,2013-06-24,,ZTS
