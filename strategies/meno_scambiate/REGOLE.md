@@ -36,5 +36,5 @@ Se passa una versione, diventa una strategia con ordini e si prova **una volta s
 I portafogli a caso cambiano poco e pagano meno costi: il confronto e' severo. Il 30% di perdita alla sparizione e' una stima. I costi sono stime, non prezzi denaro/lettera reali. Il settore puo' essere quello attribuito oggi.
 
 ## Controlli sul codice (dati finti, non provano l'idea)
-`controlli/prova.py SEME VANTAGGIO`: 700 titoli finti, 2001-2018, circa 115 spariti. Senza vantaggio: 2 serie, 4 giudizi, nessuna promossa. Con un vantaggio del 12% l'anno inserito apposta: promosse entrambe le versioni. Misura ricalcolata a parte: uguale. Titoli spariti: tutti chiusi.
+`controlli/prova.py SEME VANTAGGIO`: 700 titoli finti, 2001-2018, circa 115 spariti. Senza vantaggio: 3 serie, 6 giudizi, nessuna promossa. Con un vantaggio del 12% l'anno inserito apposta: promosse entrambe le versioni. Misura ricalcolata a parte: uguale. Titoli spariti: tutti chiusi.
 Il file usa gli stessi comandi di QuantConnect di `gara_quantconnect.py`, che la' ha gia' funzionato, ma non e' ancora stato eseguito su QuantConnect.
